@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>产品说明书预览</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#f7f5f1;color:#27394a;font:15px/1.55 "Microsoft YaHei","PingFang SC",sans-serif}header{position:sticky;top:0;z-index:2;background:#fffdf9;border-bottom:1px solid #e5e0d8}.bar{max-width:1080px;margin:auto;padding:11px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 16px}h1{flex:1 1 290px;margin:0;font-size:17px;line-height:1.45;overflow-wrap:anywhere}.links,.paging{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.links a,.paging button{background:#fff;border:1px solid #cfdae6;border-radius:6px;padding:7px 12px;color:#173e70;min-height:38px;text-decoration:none;font:inherit}.links a.primary{background:#173e70;color:white;border-color:#173e70}.paging{margin:0}.paging input{width:64px;min-height:38px;padding:6px;border:1px solid #cfdae6;border-radius:6px;font:inherit}.paging button{cursor:pointer}.paging button:disabled{opacity:.45;cursor:default}.paging :focus-visible,.links :focus-visible{outline:2px solid #457aa8;outline-offset:2px}.paging .total{white-space:nowrap;color:#52667b}.wrap{width:min(100%,960px);margin:18px auto;padding:0 16px 30px}.status{margin:0 auto 10px;text-align:center;color:#52667b;padding:8px}.error{color:#8c3333}.paper{width:100%;min-height:30px}.paper canvas{display:block;width:100%;height:auto;background:white;box-shadow:0 1px 16px #26374a25}.note{text-align:center;color:#52667b;font-size:13px}@media(max-width:640px){.bar{padding:8px 12px;gap:7px}.wrap{margin:12px auto;padding:0 10px 20px}h1{font-size:16px}.links a,.paging button{padding:6px 8px}.paging input{width:54px}}
+</style></head>
+<body>
+<header><div class="bar"><h1 id="title">产品说明书预览</h1><div class="links" aria-label="文件操作"><a id="pdf" target="_blank" rel="noopener noreferrer" hidden>打开 PDF</a><a id="download" class="primary" hidden>下载 Word</a></div><form id="paging" class="paging" aria-label="分页" novalidate hidden><button id="prev" type="button">上一页</button><label for="page">页码</label><input id="page" type="number" inputmode="numeric" min="1" step="1" value="1"><span id="total" class="total"></span><button type="submit">跳转</button><button id="next" type="button">下一页</button></form></div></header>
+<main class="wrap"><p id="status" class="status" role="status" aria-live="polite">正在加载说明书预览…</p><div id="paper" class="paper" aria-label="说明书 PDF 页面" aria-busy="true"></div><p class="note">预览按页显示，可打开 PDF 连续浏览，也可下载 Word 原文件。</p></main>
+<script type="module">
+const $=s=>document.querySelector(s);
+const title=$('#title'),pdfLink=$('#pdf'),word=$('#download'),paging=$('#paging'),prev=$('#prev'),next=$('#next'),pageField=$('#page'),total=$('#total'),status=$('#status'),paper=$('#paper');
+let doc,number=1,serial=0,pending=null,resize;
+function showStatus(message,error=false){status.hidden=false;status.textContent=message;status.classList.toggle('error',error)}
+async function showPage(value,goTop=false){
+ if(!doc)return;
+ const request=++serial;
+ pending?.cancel();
+ const nextPage=Math.min(doc.numPages,Math.max(1,Number.isFinite(value)?Math.trunc(value):number));number=nextPage;
+ pageField.value=String(number);prev.disabled=number===1;next.disabled=number===doc.numPages;
+ paper.setAttribute('aria-busy','true');showStatus('正在加载第 '+number+' 页…');
+ if(goTop)window.scrollTo(0,0);
+ try{
+  const p=await doc.getPage(nextPage);
+  if(request!==serial)return;
+  const base=p.getViewport({scale:1}),ratio=Math.min(window.devicePixelRatio||1,2),viewport=p.getViewport({scale:Math.max(32,paper.clientWidth)*ratio/base.width});
+  const canvas=document.createElement('canvas');
+  canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
+  canvas.setAttribute('role','img');canvas.setAttribute('aria-label','说明书第 '+nextPage+' 页，共 '+doc.numPages+' 页');
+  const render=p.render({canvasContext:canvas.getContext('2d'),viewport});pending=render;
+  await render.promise;
+  if(request!==serial)return;
+  paper.replaceChildren(canvas);status.hidden=true;
+ }catch(error){
+  if(request!==serial||error.name==='RenderingCancelledException')return;
+  paper.replaceChildren();showStatus('此页暂时无法显示，可使用上方「打开 PDF」或下载 Word。',true);
+ }finally{if(request===serial){pending=null;paper.setAttribute('aria-busy','false')}}
+}
+prev.addEventListener('click',()=>showPage(number-1,true));next.addEventListener('click',()=>showPage(number+1,true));
+paging.addEventListener('submit',e=>{e.preventDefault();showPage(pageField.valueAsNumber,true)});
+window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>showPage(number),180)});
+try{
+ const id=new URLSearchParams(location.search).get('id')||'';
+ if(!/^(storage|hydrogen)-[0-9]{2}$/.test(id))throw Error('资料地址无效。');
+ const result=await fetch('./product-manuals/index.json',{cache:'no-cache'});
+ if(!result.ok)throw Error('资料目录暂时无法加载，请刷新页面。');
+ const manual=(await result.json()).find(row=>row.id===id);
+ if(!manual||manual.url!=='./product-manuals/'+id+'.docx')throw Error('未找到该说明书。');
+ title.textContent=manual.title;document.title=manual.title+' - 预览';
+ word.href=manual.url;word.download=manual.filename;word.hidden=false;
+ const pdfUrl='./product-manuals/pdf/'+id+'.pdf';
+ pdfLink.href=pdfUrl;pdfLink.hidden=false;
+ const pdfjs=await import('./pdfjs/pdf.min.mjs');
+ pdfjs.GlobalWorkerOptions.workerSrc='./pdfjs/pdf.worker.min.mjs';
+ doc=await pdfjs.getDocument({url:pdfUrl,cMapUrl:'./pdfjs/cmaps/',cMapPacked:true,standardFontDataUrl:'./pdfjs/standard_fonts/',isEvalSupported:false}).promise;
+ pageField.max=String(doc.numPages);total.textContent='共 '+doc.numPages+' 页';paging.hidden=false;
+ await showPage(1);
+}catch(error){paper.setAttribute('aria-busy','false');showStatus(word.hidden?error.message:'预览暂时无法加载，可直接打开 PDF 或下载 Word。',true)}
+</script></body></html>

@@ -1,0 +1,363 @@
+[
+  {
+    "id": "shanghai-ldes",
+    "title": "上海 LDES 长时储能展",
+    "date": "2026.06.03–06.05",
+    "place": "上海新国际博览中心 · N3-838",
+    "role": "参展单位",
+    "materialIntro": "作品集收录的是公开设计预览与实拍图，不是可编辑源文件。",
+    "materials": [
+      {
+        "title": "展位整体与业务展示",
+        "phase": "展台与现场",
+        "kind": "作品集",
+        "note": "展墙、品牌标识与屏幕的整体呈现。",
+        "image": "./event-archive/portfolio/exhibition/booth.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/exhibition-event.html"
+      },
+      {
+        "title": "展馆现场",
+        "phase": "展台与现场",
+        "kind": "作品集",
+        "note": "记录展会现场环境与展位展示场景。",
+        "image": "./event-archive/portfolio/exhibition/hall.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/exhibition-event.html"
+      },
+      {
+        "title": "液流电池产线模型",
+        "phase": "产品与交流",
+        "kind": "作品集",
+        "note": "记录用产线模型向观众介绍制造方案的现场。",
+        "image": "./event-archive/portfolio/exhibition/model.jpg",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/exhibition-event.html"
+      },
+      {
+        "title": "现场产品方案讲解",
+        "phase": "产品与交流",
+        "kind": "作品集",
+        "note": "记录展位内的产品展示与讲解。",
+        "image": "./event-archive/portfolio/exhibition/talk.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/exhibition-event.html"
+      },
+      {
+        "title": "展位客户交流",
+        "phase": "产品与交流",
+        "kind": "作品集",
+        "note": "记录业务展示区的现场交流。",
+        "image": "./event-archive/portfolio/exhibition/guests.jpg",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/exhibition-event.html"
+      },
+      {
+        "title": "展位商务洽谈",
+        "phase": "产品与交流",
+        "kind": "作品集",
+        "note": "记录展位洽谈场景。",
+        "image": "./event-archive/portfolio/exhibition/meeting.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/exhibition-event.html"
+      },
+      {
+        "title": "展前邀约图与展台效果",
+        "phase": "展前",
+        "kind": "公开配图",
+        "note": "保留原展位号 N3-838。用于回看展台识别和邀约信息的排布，不用于下一场直接出图。",
+        "image": "./wechat-covers/m2ODSKJc_aOUov44y2Qr6w.webp",
+        "url": "https://mp.weixin.qq.com/s/m2ODSKJc_aOUov44y2Qr6w",
+        "group": "报道配图"
+      },
+      {
+        "title": "LDES 参展邀请函",
+        "phase": "展前",
+        "kind": "已发布图文",
+        "note": "6 月 1 日公开发布。可回查展会名称、场馆和展位等邀约口径。",
+        "url": "https://mp.weixin.qq.com/s/m2ODSKJc_aOUov44y2Qr6w"
+      },
+      {
+        "title": "展后新品首秀报道",
+        "phase": "展后",
+        "kind": "已发布图文",
+        "note": "6 月 7 日公开发布，用于回查上海亮相现场和极板、全链智造方案的对外表述。",
+        "url": "https://mp.weixin.qq.com/s/5CqzUMWWDRFtD8fxbLvtRA"
+      }
+    ],
+    "nextAssets": [
+      [
+        "展前",
+        "展台设计与布展",
+        "展台定稿、展墙文案、点位图、进场验收表",
+        "保留供应商出图文件；下届换展位号、日期与主推内容。"
+      ],
+      [
+        "展中",
+        "产品与技术接待",
+        "产品单页、样件展签、离线演示视频、岗位讲解卡",
+        "产品参数须使用确认版本；扫码入口在开展前实测。"
+      ],
+      [
+        "展后",
+        "影像、传播与返运",
+        "可公开照片、展后报道链接、物料回收与返运单",
+        "照片按授权状态分档；含客户信息的文件留内部。"
+      ]
+    ],
+    "verdict": "公开材料能证实展台落地、核心展品展示和展前展后传播。它们不能证明到场人数、有效线索或成交。",
+    "stages": [
+      [
+        "展前",
+        "聚焦一个部件和一条方案主线",
+        "以一体化复合石墨双极板吸引关注，同时在展示墙和内容中呈现液流电池全链智造方案；6 月 1 日发出带展位号的邀请函。",
+        "把展位与主题提前统一，避免邀请函和现场导览采用两套口径。"
+      ],
+      [
+        "展中",
+        "在同一展位展示部件和制造能力",
+        "现场图可核对展位识别、展墙与视频屏；这为样件解释与产线交流提供了两条入口。",
+        "现场照片支持核查展示落地；接待效果仍以现场记录为准。"
+      ],
+      [
+        "展后",
+        "用报道保留可回查的展会内容",
+        "6 月 7 日公开发布新品首秀报道，记录两条业务主线和上海展示现场。",
+        "展前邀约与展后回顾形成 2 条公开内容，不能用篇数代替阅读或转化。"
+      ]
+    ],
+    "evidence": [
+      [
+        "展前邀约",
+        "6 月 1 日公开邀请函 1 篇",
+        "https://mp.weixin.qq.com/s/m2ODSKJc_aOUov44y2Qr6w"
+      ],
+      [
+        "展台落地",
+        "N3-838，品牌标识、业务墙和屏幕可从公开画面核对",
+        "https://mp.weixin.qq.com/s/5CqzUMWWDRFtD8fxbLvtRA"
+      ],
+      [
+        "展后传播",
+        "6 月 7 日公开展后报道 1 篇",
+        "https://mp.weixin.qq.com/s/5CqzUMWWDRFtD8fxbLvtRA"
+      ]
+    ],
+    "gaps": [
+      [
+        "展位接待与到场",
+        "以预约、签到和现场记录去重核对。主办方全展流量不计作本展位成效。"
+      ],
+      [
+        "有效线索和转化",
+        "有效线索至少要有明确需求和约定动作；技术会、送样、方案评审、报价、成交分别记。"
+      ],
+      [
+        "活动投入",
+        "搭建、运输、影像和差旅按结算记录汇总；没有财务实数不填写投入回报率。"
+      ]
+    ],
+    "improvements": [
+      [
+        "保留",
+        "展前效果图与现场实拍配对留档，下一场可直接核对哪些要素须前置验收。"
+      ],
+      [
+        "改进",
+        "把极板与装备接待分流写进讲解卡，准备离线演示作为备份。"
+      ],
+      [
+        "记录",
+        "开馆前统一线索去重规则。撤展后由销售与技术明确责任人、下一步和复查日期。"
+      ]
+    ],
+    "portfolioUrl": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/exhibition-event.html"
+  },
+  {
+    "id": "weinan-launch",
+    "title": "渭南行业标准讨论会与新品发布",
+    "date": "2026.04.23",
+    "place": "陕西渭南 · 会议与研发生产基地",
+    "role": "顺天装备承办标准讨论会",
+    "materialIntro": "作品集收录的是公开设计预览与实拍图，不是可编辑源文件。",
+    "materials": [
+      {
+        "title": "会议主视觉设计",
+        "phase": "主视觉",
+        "kind": "作品集",
+        "note": "会议名称、组织信息及蓝色视觉系统的完整设计稿预览。",
+        "image": "./event-archive/portfolio/event-weinan-2026/main.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "会场主背景实拍",
+        "phase": "主视觉",
+        "kind": "作品集",
+        "note": "从会场全景核对主视觉在主屏上的实际应用。",
+        "image": "./event-archive/portfolio/event-weinan-2026/photo-conference.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "会议中心入口",
+        "phase": "签到与导视",
+        "kind": "作品集",
+        "note": "从入口实拍查看签到导视的设置位置。",
+        "image": "./event-archive/portfolio/event-weinan-2026/photo-entrance.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "签到指引牌",
+        "phase": "签到与导视",
+        "kind": "作品集",
+        "note": "记录签到处指引的文字、箭头与版式。",
+        "image": "./event-archive/portfolio/event-weinan-2026/photo-sign.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "签到背景板",
+        "phase": "签到与导视",
+        "kind": "作品集",
+        "note": "记录签到区的全幅背景板和实际摆放。",
+        "image": "./event-archive/portfolio/event-weinan-2026/photo-checkin.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "会场楼层指引",
+        "phase": "签到与导视",
+        "kind": "作品集",
+        "note": "记录从签到区进入会场的转场指引。",
+        "image": "./event-archive/portfolio/event-weinan-2026/photo-hallway.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "参会证",
+        "phase": "会务物料",
+        "kind": "作品集",
+        "note": "会议参会证及蓝色挂绳的实物展示。",
+        "image": "./event-archive/portfolio/event-weinan-2026/photo-badges.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "会议桌牌",
+        "phase": "会务物料",
+        "kind": "作品集",
+        "note": "蓝色桌牌在会场座席上的应用。",
+        "image": "./event-archive/portfolio/event-weinan-2026/photo-seating.webp",
+        "url": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+      },
+      {
+        "title": "一体化复合石墨双极板发布现场",
+        "phase": "会中",
+        "kind": "公开配图",
+        "note": "官网公开现场图。用于回查企业发布环节；不等同于发布 PPT 源稿。",
+        "image": "./activity-assets/weinan-launch.webp",
+        "url": "https://www.cnshuntian.com/news/xinpinfabu-shuntianzhuangbeizhongbangfabuyeliudianchiyitihuafuheshimoshuangjiban.html",
+        "group": "报道配图"
+      },
+      {
+        "title": "研发生产基地参观配图",
+        "phase": "会中",
+        "kind": "公开配图",
+        "note": "官网报道配图。用于活动档案，不能据图推断参观人数或来宾名单。",
+        "image": "./activity-assets/weinan-factory.webp",
+        "url": "https://www.cnshuntian.com/news/xinpinfabu-shuntianzhuangbeizhongbangfabuyeliudianchiyitihuafuheshimoshuangjiban.html",
+        "group": "报道配图"
+      },
+      {
+        "title": "官网活动与新品报道",
+        "phase": "会后",
+        "kind": "已发布图文",
+        "note": "4 月 24 日公司官网发布。可核对主承办分工、正式发布和基地参观。",
+        "url": "https://www.cnshuntian.com/news/xinpinfabu-shuntianzhuangbeizhongbangfabuyeliudianchiyitihuafuheshimoshuangjiban.html"
+      },
+      {
+        "title": "公众号新品发布报道",
+        "phase": "会后",
+        "kind": "已发布图文",
+        "note": "4 月 28 日公司公众号发布。用于核对产品对外介绍及后续传播引用。",
+        "url": "https://mp.weixin.qq.com/s/Q7_3YYqwQm7qCe5SF2B2Ag"
+      }
+    ],
+    "nextAssets": [
+      [
+        "会前",
+        "会务和转场",
+        "确认版议程、主持串词、席位图、签到和转场表",
+        "主办标准议程与企业活动分列，定稿后再制作导视。"
+      ],
+      [
+        "会中",
+        "产品发布与基地参观",
+        "主屏文件、发布讲稿、样件展签、参观路线和拍摄点位表",
+        "与会务、技术、基地分别核对；未公开参数、访客信息不入公共页面。"
+      ],
+      [
+        "会后",
+        "内容确认与归档",
+        "官网及微信链接、已获许可的现场照片、交接清单",
+        "公开报道与未公开纪要分开保存；不要把行业讨论写成标准已通过。"
+      ]
+    ],
+    "verdict": "同一天完成标准讨论、新品发布和基地参观。可核实的是这三项工作及两条公开报道，不是标准发布数量或业务转化。",
+    "stages": [
+      [
+        "会前",
+        "明确主办与承办关系",
+        "NEA/TC23 主办标准讨论，顺天装备承办，临渭区相关单位及临渭高新区协办；企业发布和基地参观是另行组织的环节。",
+        "对外标题按角色分开，不把企业发布写成标准议程结论。"
+      ],
+      [
+        "会中",
+        "从讨论到发布，再到基地参观",
+        "工作组围绕 5 项液流电池行业标准开展讨论；顺天装备正式发布一体化复合石墨双极板，与会代表随后参观研发生产基地。",
+        "活动有明确的产品发布节点，也有实际参观环节；5 项是讨论范围，不是标准发布数量。"
+      ],
+      [
+        "会后",
+        "分渠道留档，方便后续查证",
+        "4 月 24 日官网报道，4 月 28 日公众号报道；会议、发布和基地配图分别保留。",
+        "形成 2 条对外记录，为 6 月上海展示建立可回查的首次发布背景。"
+      ]
+    ],
+    "evidence": [
+      [
+        "行业交流",
+        "组织分工与 5 项标准讨论可核查",
+        "https://www.cnshuntian.com/news/xinpinfabu-shuntianzhuangbeizhongbangfabuyeliudianchiyitihuafuheshimoshuangjiban.html"
+      ],
+      [
+        "新品发布与参观",
+        "4 月 23 日完成正式发布与基地参观",
+        "https://www.cnshuntian.com/news/xinpinfabu-shuntianzhuangbeizhongbangfabuyeliudianchiyitihuafuheshimoshuangjiban.html"
+      ],
+      [
+        "对外传播",
+        "官网与公众号各 1 篇公开报道",
+        "https://mp.weixin.qq.com/s/Q7_3YYqwQm7qCe5SF2B2Ag"
+      ]
+    ],
+    "gaps": [
+      [
+        "签到与参观人数",
+        "按实际签到或接待记录去重；不从照片估算。"
+      ],
+      [
+        "议题与产品反馈",
+        "标准议题反馈与企业产品反馈分别统计，由对应团队归集。"
+      ],
+      [
+        "技术验证与合作",
+        "技术会、样件寄送、验证启动和合作按内部记录分项核对，不用报道用语推算。"
+      ]
+    ],
+    "improvements": [
+      [
+        "保留",
+        "标准讨论、企业新品发布和基地参观分段归档，保持名义和口径清晰。"
+      ],
+      [
+        "改进",
+        "把发布试播、转场和基地接待纳入同一次联排，分别列出串词和备用方案。"
+      ],
+      [
+        "记录",
+        "会后把标准讨论待办交主办方，把产品验证意向交技术与销售；只在受控台账保留内部信息。"
+      ]
+    ],
+    "portfolioUrl": "https://personal-portfolio-sun-2026.artfulhull1.chatgpt.site/event-visual-preview.html"
+  }
+]

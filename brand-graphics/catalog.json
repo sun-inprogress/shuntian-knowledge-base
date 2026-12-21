@@ -1,0 +1,152 @@
+{
+  "palette": [
+    [
+      "顺天绿",
+      "#00432B",
+      "品牌主色"
+    ],
+    [
+      "顺天橙",
+      "#E84812",
+      "品牌点缀"
+    ],
+    [
+      "浅灰",
+      "#EEF0EE",
+      "中性底色"
+    ],
+    [
+      "白",
+      "#FFFFFF",
+      "留白"
+    ],
+    [
+      "氢燃料电池装备",
+      "#0E7C6B",
+      "产品线辅助色"
+    ],
+    [
+      "液流电池装备",
+      "#1D6FA5",
+      "产品线辅助色"
+    ],
+    [
+      "PEM/AEM 制氢装备",
+      "#1593A6",
+      "产品线辅助色"
+    ],
+    [
+      "膜电极装备",
+      "#5B5EA6",
+      "产品线辅助色"
+    ],
+    [
+      "双极板装备",
+      "#4A5560",
+      "产品线辅助色"
+    ],
+    [
+      "自动化与非标定制",
+      "#C25E1E",
+      "产品线辅助色"
+    ]
+  ],
+  "entries": [
+    {
+      "id": "icon-building",
+      "title": "企业与厂区",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。可用于标识功能或内容分类。",
+      "svg": "icon-building.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-lab",
+      "title": "研发与试验",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。可用于标识功能或内容分类。",
+      "svg": "icon-lab.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-inspection",
+      "title": "质量与检测",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。可用于标识功能或内容分类。",
+      "svg": "icon-inspection.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-factory",
+      "title": "生产与制造",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。可用于标识功能或内容分类。",
+      "svg": "icon-factory.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-document",
+      "title": "资料与规范",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。可用于标识功能或内容分类。",
+      "svg": "icon-document.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-service",
+      "title": "服务与交付",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。可用于标识功能或内容分类。",
+      "svg": "icon-service.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-fuel-cell",
+      "title": "氢燃料电池装备",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。搭配文字类别标签使用。",
+      "svg": "icon-fuel-cell.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-flow-battery",
+      "title": "液流电池装备",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。搭配文字类别标签使用。",
+      "svg": "icon-flow-battery.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-electrolysis",
+      "title": "PEM/AEM 制氢装备",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。搭配文字类别标签使用。",
+      "svg": "icon-electrolysis.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-mea",
+      "title": "膜电极装备",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。搭配文字类别标签使用。",
+      "svg": "icon-mea.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-bipolar-plate",
+      "title": "双极板装备",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。搭配文字类别标签使用。",
+      "svg": "icon-bipolar-plate.svg",
+      "format": "24 × 24"
+    },
+    {
+      "id": "icon-automation",
+      "title": "自动化与非标定制",
+      "kind": "线性图标",
+      "note": "24 px 网格、2 px 圆角描边。搭配文字类别标签使用。",
+      "svg": "icon-automation.svg",
+      "format": "24 × 24"
+    }
+  ]
+}

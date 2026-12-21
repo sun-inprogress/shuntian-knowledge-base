@@ -1,0 +1,40 @@
+/* 产品参数查询，局部样式。 */
+.pp-page{--pp-ink:#243447;--pp-navy:#173e70;--pp-muted:#56616e;--pp-line:#ded7cc;--pp-tint:#eaf0f7;color:var(--pp-ink);max-width:1120px;min-width:0;container:pp-workspace / inline-size}
+.pp-page .pp-heading{margin:0 0 24px}
+.pp-page .pp-heading h2{margin:0 0 5px;color:var(--pp-navy);font-size:clamp(24px,2.2vw,30px);line-height:1.3}
+.pp-page .pp-heading p{margin:0;color:var(--pp-muted);font-size:15px;line-height:1.6}
+.pp-page .pp-workspace{display:grid;grid-template-columns:minmax(226px,min(29%,288px)) minmax(0,1fr);align-items:start;gap:clamp(22px,3vw,42px)}
+.pp-page .pp-picker{position:sticky;top:20px;min-width:0;margin:0;padding-inline-end:16px;border-inline-end:1px solid var(--pp-line)}
+.pp-page .pp-picker-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 9px}
+.pp-page .pp-picker-head h3{margin:0;color:var(--pp-navy);font-size:17px;line-height:1.4}
+.pp-page .pp-result-count{color:var(--pp-muted);font-size:14px;font-variant-numeric:tabular-nums}
+.pp-page .pp-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.pp-page .pp-search{display:block;margin:0 0 9px}
+.pp-page .pp-search input{box-sizing:border-box;width:100%;min-width:0;min-height:42px;padding:8px 10px;border:1px solid #cdd4dd;border-radius:6px;background:#fff;color:var(--pp-ink);font:inherit;font-size:16px}
+.pp-page .pp-search input::placeholder{color:#626e79}
+.pp-page .pp-filters{display:flex;flex-wrap:wrap;gap:3px;margin:0 0 8px}
+.pp-page .pp-filters button{min-height:36px;padding:4px 5px;border:0;border-radius:4px;background:none;color:var(--pp-muted);font:inherit;font-size:14px;line-height:1.35;cursor:pointer}
+.pp-page .pp-filters button:hover,.pp-page .pp-result:hover{background:#eeeae3;color:var(--pp-navy)}
+.pp-page .pp-filters button[aria-pressed=true],.pp-page .pp-result[aria-current=true]{background:var(--pp-tint);color:var(--pp-navy);font-weight:650}
+.pp-page .pp-results{position:relative;display:grid;align-content:start;gap:2px;max-height:min(56vh,480px);padding:4px 4px 4px 2px;border-top:1px solid var(--pp-line);overflow:auto;overscroll-behavior:contain;scrollbar-color:#b9ac99 transparent}
+.pp-page .pp-result{display:block;width:100%;min-height:44px;min-width:0;padding:7px 8px;border:0;border-inline-start:3px solid transparent;border-radius:4px;background:transparent;color:var(--pp-ink);font:inherit;font-size:15px;line-height:1.45;text-align:start;overflow-wrap:anywhere;cursor:pointer}
+.pp-page .pp-result[aria-current=true]{border-inline-start-color:#28598c}
+.pp-page :is(button,input,.pp-view):focus-visible{outline:2px solid #346d9e;outline-offset:2px}
+.pp-page .pp-result:focus-visible{outline-offset:-3px}
+.pp-page .pp-view{min-width:0;scroll-margin-top:20px}
+.pp-page .pp-detail{min-width:0;margin:0}
+.pp-page .pp-detail-head{margin:0 0 19px}
+.pp-page .pp-kicker{margin:0 0 5px;color:var(--pp-muted);font-size:14px;line-height:1.4}
+.pp-page .pp-detail-head h3{margin:0;color:var(--pp-navy);font-size:clamp(21px,2.1vw,28px);line-height:1.35;overflow-wrap:anywhere}
+.pp-page .pp-spec-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:0 0 8px;border-bottom:1px solid var(--pp-line);color:var(--pp-navy);font-size:16px}
+.pp-page .pp-spec-head span{color:var(--pp-muted);font-size:14px}
+.pp-page .pp-specs{margin:0}
+.pp-page .pp-spec-row{display:grid;grid-template-columns:minmax(116px,29%) minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--pp-line);line-height:1.55}
+.pp-page .pp-spec-row :is(dt,dd){min-width:0;margin:0;overflow-wrap:anywhere;white-space:pre-line}
+.pp-page .pp-spec-row dt{color:var(--pp-muted);font-size:14px;font-weight:540}
+.pp-page .pp-spec-row dd{color:var(--pp-ink);font-size:16px;font-variant-numeric:tabular-nums}
+.pp-page .pp-note,.pp-page .pp-empty{margin:12px 0 0;color:var(--pp-muted);font-size:14px;line-height:1.55}
+.pp-page .pp-results .pp-empty{margin:8px 4px}
+@container pp-workspace (max-width:680px){.pp-page .pp-workspace{grid-template-columns:minmax(0,1fr);gap:22px}.pp-page .pp-picker{position:static;padding-inline-end:0;border-inline-end:0}.pp-page .pp-results{max-height:min(25vh,190px);border-bottom:1px solid var(--pp-line)}}
+@container pp-workspace (max-width:480px){.pp-page .pp-heading{margin-bottom:17px}.pp-page .pp-detail-head{margin-bottom:14px}.pp-page .pp-spec-row{grid-template-columns:minmax(0,1fr);gap:3px;padding:8px 0}}
+@supports not (container-type:inline-size){@media (max-width:980px){.pp-page .pp-workspace{grid-template-columns:minmax(0,1fr);gap:22px}.pp-page .pp-picker{position:static;padding-inline-end:0;border-inline-end:0}.pp-page .pp-results{max-height:min(25vh,190px);border-bottom:1px solid var(--pp-line)}}@media (max-width:520px){.pp-page .pp-spec-row{grid-template-columns:minmax(0,1fr);gap:3px}}}

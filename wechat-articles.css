@@ -1,0 +1,21 @@
+.wechat-articles{margin:0 0 28px;min-width:0}
+.wechat-article-count{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 15px;padding-bottom:9px;border-bottom:1px solid #e2d8ca;color:#505d68;font-size:.9rem}
+.wechat-article-count span{color:#264f77;background:#e7edf3;border-radius:999px;padding:4px 10px}
+.wechat-article-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.wechat-article-filters button{display:inline-flex;align-items:center;gap:.45rem;border:1px solid #ded4c6;border-radius:7px;background:#f7f2e9;color:#244c73;padding:6px 10px;font:inherit;font-size:.875rem;cursor:pointer}
+.wechat-article-filters button[aria-pressed=true]{background:#21496e;border-color:#21496e;color:#fff}
+.wechat-article-filters button:focus-visible{outline:2px solid #284e78;outline-offset:2px}
+.wechat-article-filters button span{font-variant-numeric:tabular-nums}
+.wechat-article-list{margin:0;padding:0;list-style:none;border-top:1px solid #e2d8ca}
+.wechat-article-item{margin:0;border-bottom:1px solid #e2d8ca}
+.wechat-article-row{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) 10.75rem max-content;align-items:center;gap:8px 20px;padding:13px 10px;color:#173b64;text-decoration:none}
+.wechat-article-row:hover,.wechat-article-row:focus-visible{background:#f1ede5}
+.wechat-article-row:focus-visible{outline:2px solid #284e78;outline-offset:-2px}
+.wechat-article-body{min-width:0}
+.wechat-article-body h3{margin:0;font-size:1rem;line-height:1.5;overflow-wrap:anywhere}
+.wechat-article-summary{margin:4px 0 0;color:#465565;font-size:.9rem;line-height:1.5;overflow-wrap:anywhere}
+.wechat-article-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;color:#505965;font-size:.875rem}
+.wechat-article-meta span{display:inline-block;background:#eaf0f6;color:#254e78;padding:2px 7px;border-radius:4px}
+.wechat-article-meta time{font-variant-numeric:tabular-nums;white-space:nowrap}
+.wechat-article-action{font-size:.875rem;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:780px){.wechat-article-row{grid-template-columns:minmax(0,1fr) max-content;gap:7px 10px;padding:12px 5px}.wechat-article-body{grid-column:1/-1}}

@@ -1,0 +1,27 @@
+.company-gallery{--cg-blue:#173d66;--cg-border:#ded4c7;--cg-paper:#fdfaf5;color:#233545;margin:0 0 28px}
+.cg-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:13px 0 16px}
+.cg-filters{display:flex;gap:7px;flex-wrap:wrap}
+.cg-filter,.cg-close{border:1px solid var(--cg-border);border-radius:7px;background:var(--cg-paper);color:var(--cg-blue);min-height:40px;padding:6px 13px;font:inherit;font-size:.94rem;cursor:pointer}
+.cg-filter[aria-pressed=true]{background:var(--cg-blue);border-color:var(--cg-blue);color:#fff}
+.cg-count,.cg-note,.cg-meta{color:#4f6172;font-size:.9rem;margin:0}
+.cg-note{line-height:1.65;margin-top:15px}
+.cg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cg-card{margin:0;border:1px solid var(--cg-border);border-radius:12px;min-width:0;overflow:hidden;background:var(--cg-paper)}
+.cg-image-button{border:0;padding:0;display:block;width:100%;background:#eeebe5;cursor:zoom-in}
+.cg-image-button img{width:100%;height:auto;aspect-ratio:1.48;object-fit:contain;display:block}
+.cg-card figcaption{display:grid;gap:7px;padding:13px 15px 14px}
+.cg-card h3{font-size:1.05rem;color:var(--cg-blue);margin:0;line-height:1.4}
+.cg-card p:not(.cg-meta),.cg-dialog p{margin:0;line-height:1.5}
+.cg-links{display:flex;flex-wrap:wrap;gap:7px 16px;align-items:center;font-size:.9rem}
+.cg-links a,.cg-open{color:var(--cg-blue);text-decoration:underline;text-underline-offset:.18em}
+.cg-open{font:inherit;background:none;border:0;padding:0;cursor:pointer;min-height:32px}
+.company-gallery :is(a,button):focus-visible{outline:2px solid var(--cg-blue);outline-offset:-2px}
+.cg-dialog{width:min(900px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;margin:auto;border:0;border-radius:13px;background:var(--cg-paper);color:#203444}
+.cg-dialog::backdrop{background:#0b192bba}
+.cg-dialog header,.cg-dialog section{position:static;height:auto;background:none;box-shadow:none;border:0;min-height:0;padding:12px 16px}
+.cg-dialog header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cg-dialog h3{margin:0;font-size:1.12rem}
+.cg-dialog img{display:block;width:100%;max-height:60dvh;object-fit:contain;background:#f0ede8}
+.cg-dialog section{display:grid;gap:8px}
+@media(max-width:1120px){.cg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.cg-grid{grid-template-columns:1fr}.cg-toolbar{align-items:flex-start}}

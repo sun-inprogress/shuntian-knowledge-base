@@ -1,0 +1,12 @@
+:root {
+  --st-green: #00432B;
+  --st-orange: #E84812;
+  --st-light-gray: #EEF0EE;
+  --st-white: #FFFFFF;
+  --st-fuel-cell: #0E7C6B;
+  --st-flow-battery: #1D6FA5;
+  --st-electrolysis: #1593A6;
+  --st-mea: #5B5EA6;
+  --st-bipolar-plate: #4A5560;
+  --st-automation: #C25E1E;
+}

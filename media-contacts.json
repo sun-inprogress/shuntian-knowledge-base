@@ -1,0 +1,30 @@
+{
+  "checked":"2026-12-18",
+  "groups":[
+    {"id":"flow","label":"液流储能垂直","description":"液流电池、复合石墨双极板与电堆制造",
+      "entries":[
+        {"name":"艾邦液流电池网","kind":"企业报道征集","tone":"editorial","angle":"一体化与分体式双极板对比、成型与检测、电堆装配产线。","note":"官网公开征集系列企业报道；按原页说明备注「企业报道」，先提交选题和可对外使用的图片。","links":[["查看企业报道对接方式","https://www.aibangfb.com/a/733"],["媒体官网","https://www.aibangfb.com/"]]}
+      ]},
+    {"id":"hydrogen","label":"氢能垂直","description":"燃料电池零部件、电解槽与氢能装备",
+      "entries":[
+        {"name":"氢能前沿","kind":"新闻联系","tone":"editorial","angle":"PEM、ALK 或 AEM 电解槽装备，关键工序、验证方法与交付案例。","note":"官网将此邮箱标为「新闻」。产品宣传、联动报道等商业需求应与新闻线索分开沟通。","links":[["Michael@h2-frontier.cn","mailto:Michael@h2-frontier.cn"],["查看官网公示","https://www.h2-frontier.com/?m1145page=712"]]},
+        {"name":"艾邦氢能源技术网","kind":"系列报道对接","tone":"editorial","angle":"燃料电池双极板、膜电极、制氢装备及相关制造工艺。","note":"官网曾公开征集氢能企业系列报道，联系人以该站公示为准，不沿用艾邦液流站的对接方式。","links":[["查看系列报道对接方式","https://www.htech360.com/a/26806"],["媒体官网","https://www.htech360.com/"]]}
+      ]},
+    {"id":"energy","label":"综合能源平台","description":"储能与氢能跨赛道选题、产业资讯和项目案例",
+      "entries":[
+        {"name":"新能源网","kind":"公开投稿入口","tone":"editorial","angle":"储能装备科普、企业技术应用案例、项目落地观察。","note":"进入资讯文章，点击标题附近的「我要投稿」，以站内提示为准。","links":[["打开含「我要投稿」的资讯页","https://www.china-nengyuan.com/news/254290.html"],["媒体官网","https://www.china-nengyuan.com/"]]},
+        {"name":"国际能源网 · 国际氢能网","kind":"集团客服转接","tone":"contact","angle":"长时储能与绿氢项目、设备交付，以及电解槽与燃料电池产业分析。","note":"国际氢能网是氢能垂直频道。集团官方公开的是客服邮箱，可先询问对应栏目编辑，不当作专用投稿邮箱。","links":[["inencom@in-en.com","mailto:inencom@in-en.com"],["集团官网联系方式","https://www.in-en.com/about/contact.html"],["氢能频道","https://mh2.in-en.com/"]]}
+      ]},
+    {"id":"alliances","label":"产业联盟与协会","description":"研究、政策、标准及行业交流",
+      "entries":[
+        {"name":"中关村储能产业技术联盟（CNESA）","kind":"媒体合作 / 联盟联系","tone":"contact","angle":"长时储能的应用与市场机制、液流电池产业链与标准。","note":"官网单列「媒体合作」联系人。通用邮箱和电话用于联盟咨询，不作为采编邮箱。","links":[["查看媒体合作公示","https://www.cnesa.org/union/?column_id=25"],["member@cnesa.org","mailto:member@cnesa.org"],["010-65667066","tel:+861065667066"]]},
+        {"name":"中国氢能联盟","kind":"联盟联系","tone":"contact","angle":"绿氢示范项目、电解槽产业研究、氢能政策与标准交流。","note":"使用官网公示的通用邮箱，先询问是否有专题征集或交流渠道。","links":[["chinahydrogen@h2cn.org.cn","mailto:chinahydrogen@h2cn.org.cn"],["联盟官网公示","https://h5.h2cn.org.cn/index.html"]]},
+        {"name":"中国产业发展促进会氢能产业分会","kind":"协会联系","tone":"contact","angle":"电氢耦合示范、装备供应链协作、行业交流。","note":"官网公布的是分会联系方式，适合先咨询课题、活动或行业交流，不作直接投稿入口。","links":[["capidhydrogen@163.com","mailto:capidhydrogen@163.com"],["010-56995381","tel:+861056995381"],["协会介绍及公示","https://www.cn-heipa.com/xhjs"]]}
+      ]}
+  ],
+  "guides":[
+    ["双极板与装配工艺","优先看艾邦两家垂直媒体。用结构示意、制造步骤和检测方法说明改进点，避免堆叠广告词。"],
+    ["制氢设备与交付","优先看氢能前沿和国际氢能频道。写清装备适用场景、验收边界和已获授权的项目进展。"],
+    ["产业趋势与政策","用联盟研究、政府原文或科研机构资料撑住结论，再选择能源媒体投递。单篇软文不宜直接投向联盟通用邮箱。"]
+  ]
+}

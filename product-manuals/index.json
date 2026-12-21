@@ -1,0 +1,324 @@
+[
+  {
+    "id": "storage-01",
+    "title": "液流单电池板 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "01 液流单电池板 产品说明书.docx",
+    "url": "./product-manuals/storage-01.docx"
+  },
+  {
+    "id": "storage-02",
+    "title": "柔性石墨双极板生产线 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "02 柔性石墨双极板生产线 产品说明书.docx",
+    "url": "./product-manuals/storage-02.docx"
+  },
+  {
+    "id": "storage-03",
+    "title": "双极板裁切与整形自动化 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "03 双极板裁切与整形自动化 产品说明书.docx",
+    "url": "./product-manuals/storage-03.docx"
+  },
+  {
+    "id": "storage-04",
+    "title": "伺服裁切机 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "04 伺服裁切机 产品说明书.docx",
+    "url": "./product-manuals/storage-04.docx"
+  },
+  {
+    "id": "storage-05",
+    "title": "碳毡裁切自动化 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "05 碳毡裁切自动化 产品说明书.docx",
+    "url": "./product-manuals/storage-05.docx"
+  },
+  {
+    "id": "storage-06",
+    "title": "流道板裁切整平粘贴一体化设备 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "06 流道板裁切整平粘贴一体化设备 产品说明书.docx",
+    "url": "./product-manuals/storage-06.docx"
+  },
+  {
+    "id": "storage-07",
+    "title": "双极板热熔胶裁切热复合一体化设备 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "07 双极板热熔胶裁切热复合一体化设备 产品说明书.docx",
+    "url": "./product-manuals/storage-07.docx"
+  },
+  {
+    "id": "storage-08",
+    "title": "离子膜热熔胶裁切热复合一体化设备 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "08 离子膜热熔胶裁切热复合一体化设备 产品说明书.docx",
+    "url": "./product-manuals/storage-08.docx"
+  },
+  {
+    "id": "storage-09",
+    "title": "循环伺服热冷压机 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "09 循环伺服热冷压机 产品说明书.docx",
+    "url": "./product-manuals/storage-09.docx"
+  },
+  {
+    "id": "storage-10",
+    "title": "多层热冷压机 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "10 多层热冷压机 产品说明书.docx",
+    "url": "./product-manuals/storage-10.docx"
+  },
+  {
+    "id": "storage-11",
+    "title": "多向伺服热冷压机 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "11 多向伺服热冷压机 产品说明书.docx",
+    "url": "./product-manuals/storage-11.docx"
+  },
+  {
+    "id": "storage-12",
+    "title": "伺服热压机 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "12 伺服热压机 产品说明书.docx",
+    "url": "./product-manuals/storage-12.docx"
+  },
+  {
+    "id": "storage-13",
+    "title": "液流电池激光焊接产线／流道板产线 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "13 液流电池激光焊接产线／流道板产线 产品说明书.docx",
+    "url": "./product-manuals/storage-13.docx"
+  },
+  {
+    "id": "storage-14",
+    "title": "液流电池组装生产线 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "14 液流电池组装生产线 产品说明书.docx",
+    "url": "./product-manuals/storage-14.docx"
+  },
+  {
+    "id": "storage-15",
+    "title": "自动拧紧伺服压装模块 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "15 自动拧紧伺服压装模块 产品说明书.docx",
+    "url": "./product-manuals/storage-15.docx"
+  },
+  {
+    "id": "storage-16",
+    "title": "点胶设备 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "16 点胶设备 产品说明书.docx",
+    "url": "./product-manuals/storage-16.docx"
+  },
+  {
+    "id": "storage-17",
+    "title": "液流电池检测台 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "17 液流电池检测台 产品说明书.docx",
+    "url": "./product-manuals/storage-17.docx"
+  },
+  {
+    "id": "storage-18",
+    "title": "电堆气密检测装置 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "18 电堆气密检测装置 产品说明书.docx",
+    "url": "./product-manuals/storage-18.docx"
+  },
+  {
+    "id": "storage-19",
+    "title": "功率箱装配产线 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "19 功率箱装配产线 产品说明书.docx",
+    "url": "./product-manuals/storage-19.docx"
+  },
+  {
+    "id": "storage-20",
+    "title": "容量箱装配产线 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "20 容量箱装配产线 产品说明书.docx",
+    "url": "./product-manuals/storage-20.docx"
+  },
+  {
+    "id": "storage-21",
+    "title": "膜电极／双极板气密检测伺服压机 产品说明书",
+    "group": "储能液流电池行业装备",
+    "filename": "21 膜电极／双极板气密检测伺服压机 产品说明书.docx",
+    "url": "./product-manuals/storage-21.docx"
+  },
+  {
+    "id": "hydrogen-01",
+    "title": "柔性石墨双极板自动化产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "01 柔性石墨双极板自动化产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-01.docx"
+  },
+  {
+    "id": "hydrogen-02",
+    "title": "粉料模压石墨双极板自动化产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "02 粉料模压石墨双极板自动化产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-02.docx"
+  },
+  {
+    "id": "hydrogen-03",
+    "title": "金属双极板自动化产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "03 金属双极板自动化产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-03.docx"
+  },
+  {
+    "id": "hydrogen-04",
+    "title": "阴阳极板点胶粘贴线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "04 阴阳极板点胶粘贴线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-04.docx"
+  },
+  {
+    "id": "hydrogen-05",
+    "title": "膜电极涂布产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "05 膜电极涂布产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-05.docx"
+  },
+  {
+    "id": "hydrogen-06",
+    "title": "精密狭缝挤压片材涂布设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "06 精密狭缝挤压片材涂布设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-06.docx"
+  },
+  {
+    "id": "hydrogen-07",
+    "title": "碳纸裁切／边框裁切设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "07 碳纸裁切／边框裁切设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-07.docx"
+  },
+  {
+    "id": "hydrogen-08",
+    "title": "五合一封装设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "08 五合一封装设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-08.docx"
+  },
+  {
+    "id": "hydrogen-09",
+    "title": "七合一封装设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "09 七合一封装设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-09.docx"
+  },
+  {
+    "id": "hydrogen-10",
+    "title": "热复合自动化产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "10 热复合自动化产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-10.docx"
+  },
+  {
+    "id": "hydrogen-11",
+    "title": "伺服热压机 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "11 伺服热压机 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-11.docx"
+  },
+  {
+    "id": "hydrogen-12",
+    "title": "燃料电池电堆组装生产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "12 燃料电池电堆组装生产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-12.docx"
+  },
+  {
+    "id": "hydrogen-13",
+    "title": "超声清洗设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "13 超声清洗设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-13.docx"
+  },
+  {
+    "id": "hydrogen-14",
+    "title": "双极板视觉检测设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "14 双极板视觉检测设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-14.docx"
+  },
+  {
+    "id": "hydrogen-15",
+    "title": "尺寸／镀层检测设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "15 尺寸／镀层检测设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-15.docx"
+  },
+  {
+    "id": "hydrogen-16",
+    "title": "胶条预粘贴设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "16 胶条预粘贴设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-16.docx"
+  },
+  {
+    "id": "hydrogen-17",
+    "title": "燃料电池系统装配生产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "17 燃料电池系统装配生产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-17.docx"
+  },
+  {
+    "id": "hydrogen-18",
+    "title": "阴阳极板／膜电极点胶设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "18 阴阳极板／膜电极点胶设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-18.docx"
+  },
+  {
+    "id": "hydrogen-19",
+    "title": "燃料电池电堆压堆／气密设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "19 燃料电池电堆压堆／气密设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-19.docx"
+  },
+  {
+    "id": "hydrogen-20",
+    "title": "PEM／AEM 电解槽组装生产线 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "20 PEM／AEM 电解槽组装生产线 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-20.docx"
+  },
+  {
+    "id": "hydrogen-21",
+    "title": "压装机 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "21 压装机 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-21.docx"
+  },
+  {
+    "id": "hydrogen-22",
+    "title": "自动拧紧伺服压装模块 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "22 自动拧紧伺服压装模块 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-22.docx"
+  },
+  {
+    "id": "hydrogen-23",
+    "title": "超塑成型设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "23 超塑成型设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-23.docx"
+  },
+  {
+    "id": "hydrogen-24",
+    "title": "大吨位压装设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "24 大吨位压装设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-24.docx"
+  },
+  {
+    "id": "hydrogen-25",
+    "title": "双极板／膜电极气密检测设备 产品说明书",
+    "group": "氢能燃料电池行业装备",
+    "filename": "25 双极板／膜电极气密检测设备 产品说明书.docx",
+    "url": "./product-manuals/hydrogen-25.docx"
+  }
+]

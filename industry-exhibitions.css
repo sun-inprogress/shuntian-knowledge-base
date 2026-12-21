@@ -1,0 +1,44 @@
+.expo-directory{min-width:0;margin:0 0 28px;color:#263d51}
+.expo-overview,.expo-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;margin:0 0 12px}
+.expo-overview p{margin:0;color:#4c5e6b;font-size:.95rem}
+.expo-overview>span,.expo-tags span{background:#e8eef2;color:#234d72;border-radius:5px;padding:3px 8px;font-size:.875rem}
+.expo-filters{display:flex;gap:7px;flex-wrap:wrap}
+.expo-filters button,.expo-toolbar select{border:1px solid #ded3c3;border-radius:7px;background:#f8f4ed;color:#20496c;padding:7px 11px;font:inherit;font-size:.875rem;cursor:pointer}
+.expo-filters button[aria-pressed=true]{background:#20496c;border-color:#20496c;color:#fff}
+.expo-toolbar label{color:#4c5e6b;font-size:.875rem}
+.expo-method{margin-bottom:14px;padding:9px 12px;border:1px solid #e1d7ca;border-radius:7px;background:#f8f4ed}
+.expo-method summary{cursor:pointer;color:#214a70;font-weight:600;font-size:.9rem}
+.expo-method p{margin:.55rem 0;color:#4e5e69;font-size:.9rem;line-height:1.55}
+.expo-layout{display:grid;grid-template-columns:minmax(235px,.78fr) minmax(0,2fr);align-items:start;gap:16px}
+.expo-index,.expo-detail{min-width:0;border:1px solid #dfd5c7;border-radius:9px;background:#fdfaf4;overflow:hidden}
+.expo-index-head{display:flex;justify-content:space-between;align-items:center;padding:11px 13px;background:#f1ece3;color:#193f63}
+.expo-index-head span{font-size:.875rem;font-weight:400}
+.expo-index ol{list-style:none;padding:0;margin:0;max-height:645px;overflow:auto}
+.expo-index li{margin:0;border-top:1px solid #e5dcd0}
+.expo-index button{border:0;width:100%;display:grid;grid-template-columns:2rem minmax(0,1fr) 2.25rem;align-items:center;gap:7px;padding:10px 11px;text-align:left;background:none;color:#193f63;font:inherit;cursor:pointer}
+.expo-index button[aria-pressed=true]{background:#e7eef4;box-shadow:inset 3px 0 #244e72}
+.expo-index button:hover{background:#eef1f3}
+.expo-rank,.expo-row-score{font-variant-numeric:tabular-nums;text-align:center;font-size:.9rem}
+.expo-row-score{font-weight:700;color:#244e72}
+.expo-row-text{min-width:0}
+.expo-row-text strong,.expo-row-text small{display:block;overflow-wrap:anywhere}
+.expo-row-text strong{font-size:.95rem;line-height:1.45}
+.expo-row-text small{margin-top:4px;color:#52616d;font-size:.875rem}
+.expo-detail-head{position:static;background:#f1ece3;border-bottom:1px solid #e1d7ca;padding:15px 18px}
+.expo-tags,.expo-tracks{display:flex;flex-wrap:wrap;gap:6px 9px}
+.expo-tracks span{font-size:.875rem;color:#496274}
+.expo-detail-head h3{color:#153d64;font-size:clamp(1.25rem,2vw,1.85rem);line-height:1.35;margin:9px 0 5px;overflow-wrap:anywhere;scroll-margin:14px}
+.expo-detail-head p{margin:0 0 6px;color:#4b5c68;font-size:.95rem;line-height:1.5}
+.expo-detail-body{padding:13px 18px 16px}
+.expo-scores,.expo-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,125px),1fr));gap:9px;margin:0 0 12px}
+.expo-scores>div,.expo-metrics>div{min-width:0;border:1px solid #e2d9cb;border-radius:7px;padding:8px 10px;background:#faf7f0;overflow-wrap:anywhere}
+.expo-scores dt,.expo-metrics span,.expo-metrics small{display:block;color:#52616d;font-size:.875rem}
+.expo-scores dd,.expo-metrics strong{display:block;margin:3px 0;color:#174467;font-weight:700;font-size:1.2rem}
+.expo-scores dd small{font-size:.875rem;color:#52616d;font-weight:400}
+.expo-explain h4{margin:8px 0 4px;color:#193f63;font-size:1rem}
+.expo-explain p{margin:0 0 7px;font-size:.95rem;line-height:1.57}
+.expo-action{color:#234e72;background:#e6eef4;border-radius:5px;padding:3px 8px;font-size:.875rem}
+.expo-sources{display:flex;gap:5px 12px;flex-wrap:wrap;border-top:1px solid #e1d7ca;padding-top:9px;margin-top:12px;font-size:.9rem}
+.expo-sources a{color:#214e73;text-underline-offset:3px}
+.expo-directory :is(button,summary,select,a):focus-visible{outline:2px solid #315a80;outline-offset:-2px}
+@media(max-width:780px){.expo-layout{grid-template-columns:minmax(0,1fr)}.expo-index ol{max-height:285px}.expo-detail-head,.expo-detail-body{padding-left:12px;padding-right:12px}}

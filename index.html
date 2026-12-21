@@ -1,0 +1,871 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>企业品牌市场资料资产库</title><link rel="stylesheet" href="./fonts/noto-sans-sc/index.css"><style>
+:root{--ink:#37352f;--muted:#787774;--accent:#2383e2;--panel:#f7f6f3;--line:#e9e8e4}*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:Inter,'Microsoft YaHei','PingFang SC',sans-serif;background:#fff;font-size:15px}button,input{font:inherit}button{cursor:pointer}header{height:70px;background:var(--panel);border-bottom:1px solid #e9e8e4;display:flex;align-items:center;padding:0 max(5%,calc((100% - 1320px)/2));font-size:17px;gap:14px}.brand-logo{display:block;width:150px;max-height:52px;object-fit:contain;object-position:left center}.divider{color:#bbb}.muted{color:var(--muted)}.mark{color:var(--accent);font-size:22px;font-weight:bold}.demo{margin-left:auto;font-size:12px;padding:5px 10px;border:1px solid #e0ded7;border-radius:20px;color:#787774}.hero{background:var(--panel);text-align:center;padding:38px 20px 42px}.hero h1{font-size:clamp(26px,3vw,42px);margin:0 0 12px;letter-spacing:.02em}.hero p{margin:0;color:var(--muted);font-size:15px}.search{display:flex;max-width:660px;margin:25px auto 0;background:white;border:1px solid #dededb;border-radius:8px;padding:4px;box-shadow:0 3px 14px #00000008}.search label{padding:10px;color:#777}.search input{flex:1;min-width:0;border:0;outline:none;background:none;color:var(--ink)}.search button,.primary{border:0;border-radius:6px;background:var(--accent);color:white;padding:10px 23px}.layout{max-width:1320px;margin:28px auto 64px;padding:0 24px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:start}aside{background:var(--panel);border-radius:10px;padding:12px;position:sticky;top:18px}nav button{width:100%;border:0;background:transparent;text-align:left;color:#5d5b56;border-radius:6px;padding:10px 12px;display:flex;justify-content:space-between;gap:12px}nav button:hover{background:#ebeae6}.subnav{padding:2px 0 7px 14px;border-left:1px solid #e0dfdb;margin-left:19px}.subnav button.subitem{font-size:13px;padding:8px 10px;color:#787774;line-height:1.4}.subnav button.subactive{color:#146dc5;background:#e4effb;font-weight:600}nav button.active{color:#146dc5;background:#e4effb;font-weight:600}main{min-height:480px;border:1px solid var(--line);border-radius:10px;padding:28px 32px}.eyebrow{font-size:12px;color:#85847e;margin-bottom:10px}.main-title{font-size:24px;margin:0 0 8px}.intro{color:var(--muted);line-height:1.7;margin:0 0 22px}.section-title{font-size:18px;margin:0 0 16px;display:flex;align-items:center;gap:10px}.section-title:before{content:'';height:19px;width:4px;border-radius:4px;background:var(--accent)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{background:var(--panel);border:1px solid transparent;text-align:left;border-radius:8px;padding:20px;color:var(--ink);min-height:128px}.card:hover{border-color:#cbdff1;transform:translateY(-1px)}.card-icon{font-size:22px;color:#2383e2;display:block;margin-bottom:16px}.card strong{font-size:15px}.card small{display:block;color:var(--muted);margin-top:7px;line-height:1.5}.rule{border:0;border-top:1px solid var(--line);margin:28px 0}.empty{padding:30px;text-align:center;color:#a1a09b;font-size:14px}.empty b{display:block;font-size:26px;margin-bottom:8px;color:#b8b7b1;font-weight:400}.subhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.subhead .section-title{margin:0}.tag{font-size:12px;color:#8c6c19;background:#fbf2d5;border-radius:5px;padding:4px 8px}.back{background:none;border:0;color:var(--accent);padding:0;margin:0 0 24px}.details{width:100%;max-width:none}.info{display:grid;grid-template-columns:110px 1fr;gap:14px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;margin:22px 0;line-height:1.6}.info span:nth-child(odd){color:var(--muted)}.notice{background:#faf6e7;padding:14px;border-radius:6px;font-size:13px;line-height:1.7}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.chip{border:1px solid #e5e4df;background:#fff;border-radius:20px;padding:6px 12px;color:#777}.chip.selected{color:#176dc2;background:#eaf3fd;border-color:#d7e9fb}.row{padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.row button{background:none;border:0;color:var(--ink);text-align:left;font-weight:600}.row button:hover{color:var(--accent)}.row small{display:block;color:var(--muted);font-weight:400;margin-top:6px}.row .arrow{color:#aaa}footer{max-width:1320px;margin:0 auto;padding:0 24px 36px;color:#aaa;font-size:12px}@media(max-width:750px){.subnav{display:flex;flex-direction:column;position:static}.subnav button.subitem{white-space:nowrap}header{padding:0 18px}.hero{padding:30px 18px}.layout{display:block;padding:0 16px;margin-top:18px}aside{position:static;margin-bottom:16px;overflow:auto}nav{display:flex;width:max-content;gap:4px}nav button{width:auto;white-space:nowrap}nav button span:last-child{display:none}main{padding:23px 18px}.cards{grid-template-columns:1fr 1fr}.demo{font-size:11px}.info{grid-template-columns:90px 1fr}}
+.admin-entry{background:white;border:1px solid #deded9;border-radius:7px;padding:8px 14px;color:#37352f}#text-entry,#admin-login{margin-left:auto}#admin-login{text-decoration:none;font-size:14px}[hidden]{display:none!important}.admin-entry:hover{border-color:#2383e2;color:#2383e2}.admin-form{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:20px 0 28px}.admin-form label{display:grid;gap:7px;color:#666;font-size:13px}.admin-form input,.admin-form select,.admin-form textarea{width:100%;border:1px solid #deded9;border-radius:6px;padding:10px;background:#fff;color:#37352f}.admin-form .full{grid-column:1/-1}.file-actions{display:flex;gap:14px;align-items:center}.file-actions a,.file-actions button{color:#2383e2;text-decoration:none;background:none;border:0;padding:4px}.file-actions button{color:#ad5149}.file-actions .move-button{color:#2383e2}.move-form{display:flex;gap:10px;align-items:end;flex-wrap:wrap;padding:14px;margin:8px 0 14px;border-radius:8px;background:#f7f6f3}.move-form label{display:grid;gap:5px;font-size:13px;color:#787774}.move-form select{min-width:150px;max-width:100%;border:1px solid #deded9;border-radius:6px;padding:8px;background:#fff;color:#37352f}.move-form .primary{padding:8px 14px}.move-error{font-size:13px;color:#b44438}.move-note{width:100%;font-size:13px;color:#787774}.file-actions .preview-upload{color:#2383e2}.file-actions{flex-wrap:wrap;justify-content:flex-end}.preview-form{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}.preview-form input{max-width:260px}.preview-form .primary{padding:8px 12px}.preview-help{font-size:12px;color:#787774;width:100%;line-height:1.6}.preview-status{font-size:13px}.error-text{color:#b44438}.success-text{color:#308052}.file-section{margin:24px 0}.file-heading{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.file-heading .section-title{margin:0}.rename-title,.rename-cancel{border:0;background:none;color:#2383e2;padding:6px;cursor:pointer}.rename-form{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.rename-form input{flex:1;min-width:180px;max-width:450px;border:1px solid #deded9;border-radius:6px;padding:9px;color:#37352f}.rename-form .primary{padding:9px 15px}.rename-error{font-size:13px;color:#b44438}.file-section .section-title{margin:0 0 8px}.file-name{font-weight:500;overflow-wrap:anywhere}.item-meta{color:#787774;font-size:12px;line-height:1.7;margin-top:6px}.status-text{min-height:22px;font-size:13px}@media(max-width:750px){.admin-form{grid-template-columns:1fr}.admin-form .full{grid-column:auto}} .page-body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9;font-size:15px;color:#37352f;margin:0 0 26px}.page-body:empty{display:none}.page-body h3{display:flex;align-items:center;gap:10px;font-size:18px;line-height:1.45;margin:24px 0 12px;color:#37352f}.page-body h3::before{content:'';width:4px;height:19px;flex:none;border-radius:4px;background:#2383e2}.page-body .body-text{white-space:pre-wrap;margin:0 0 1em;line-height:1.9}.page-body .body-text:last-child{margin-bottom:0}.title-tools{display:flex;gap:10px;align-items:end}.title-tools label{flex:1}.title-tools button{border:1px solid #d8d8d4;background:white;border-radius:6px;padding:10px 14px;color:#2383e2;white-space:nowrap}.title-tools button:hover{border-color:#2383e2}.text-editor{min-height:260px;resize:vertical;line-height:1.8}.helper-note{color:#787774;font-size:13px;line-height:1.7}.product-catalog{margin:24px 0}.catalog-summary{line-height:1.8;color:#666}.product-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}.product-item{border:1px solid #e9e8e4;border-radius:9px;padding:16px;min-width:0}.product-link{display:block;color:inherit;text-decoration:none}.product-link:hover h4{color:#176dc2}.product-link:focus-visible{outline:3px solid #2383e2;outline-offset:4px}.product-detail{max-width:1100px;margin:auto}.product-detail h2{line-height:1.4}.product-detail-image{display:block;max-width:100%;max-height:760px;margin:20px auto;object-fit:contain}.transcript{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9}.transcript-notice{padding:12px 16px;background:#faf6e7;border-radius:6px;line-height:1.7}.product-item h4{font-size:16px;line-height:1.5;margin:0 0 10px}.product-catalog .product-link h4,.product-catalog .product-link:hover h4{color:#173e70}.product-item img{display:block;width:100%;height:200px;object-fit:contain;object-position:top;background:#f7f8f7;border-radius:6px}.product-item p{line-height:1.75;color:#555;margin:10px 0}.product-item a{color:#176dc2}.catalog-group{margin:30px 0}.legacy-docs{border-top:1px solid #e9e8e4;padding-top:18px;margin-top:20px}.legacy-docs summary{cursor:pointer;color:#176dc2}.catalog-search{width:100%;max-width:500px;border:1px solid #d8d8d4;border-radius:6px;padding:10px;margin:10px 0 4px}.source-note{font-size:13px;color:#666;line-height:1.7}.detail-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:center;margin:16px 0 32px}.detail-photo{width:100%;height:340px;object-fit:contain;background:#f8faf9;border-radius:12px}.detail-copy h2{font-size:clamp(24px,3vw,34px);line-height:1.35;margin:0 0 14px;color:#123e35}.detail-copy p{font-size:16px;line-height:1.85;margin:0;color:#4a5551}.detail-tag{display:inline-block;background:#edf6f2;color:#14634e;font-size:14px;padding:6px 12px;border-radius:6px;margin-bottom:14px}.detail-section{margin:32px 0}.detail-section h3{font-size:20px;color:#103f32;border-left:4px solid #0d7358;padding-left:12px;margin:0 0 18px}.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}.feature-grid div{padding:16px;background:#f1f7f4;border-radius:8px;line-height:1.75}.spec-table{width:100%;border-collapse:collapse;font-size:15px}.spec-table th,.spec-table td{text-align:left;padding:12px 14px;border-bottom:1px solid #e1eae5;line-height:1.6}.spec-table th{width:35%;color:#596862;font-weight:500;background:#f4f8f6}.spec-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}.spec-list li{background:#f4f8f6;padding:10px 14px;border-radius:6px;line-height:1.7}.detail-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px}.detail-gallery img{width:100%;height:150px;object-fit:contain;background:#f8faf9;border-radius:8px}.detail-source{border-top:1px solid #e0e8e3;padding-top:18px;color:#6d7b74;font-size:14px;line-height:1.8}.detail-source a{color:#176c57}.product-item img{object-position:center}@media(max-width:750px){.detail-hero{grid-template-columns:1fr;gap:16px}.detail-photo{height:240px}.spec-table th{width:42%}}.feature-grid.visual-features{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.visual-feature{background:#f1f7f4;border-radius:9px;padding:16px;min-width:0}.visual-feature h4{margin:0 0 5px;color:#105643;font-size:17px;line-height:1.4}.visual-feature p{margin:0 0 12px;color:#4d6059;font-size:14px;line-height:1.6}.visual-feature img{display:block;width:100%;height:165px;object-fit:cover;border-radius:5px}@media(max-width:620px){.feature-grid.visual-features{grid-template-columns:1fr}.visual-feature img{height:auto;max-height:230px}}.report-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}.report-grid figure{margin:0;text-align:center}.report-grid img{width:100%;height:260px;object-fit:contain;background:#fff;border:1px solid #dce7e1;display:block}.report-grid figcaption{font-size:14px;line-height:1.6;font-weight:600;color:#23443a;margin-top:8px}.report-grid .report-pair{grid-column:span 2}.report-pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.application-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.application-card{display:flex;align-items:center;gap:18px;background:#edf6f1;border-radius:7px;padding:16px 20px;min-height:104px}.application-symbol{display:flex;align-items:center;justify-content:center;border:3px solid #183a31;border-radius:5px;min-width:46px;height:54px;font-size:26px;font-weight:700;color:#183a31}.application-symbol.elements{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:4px;font-size:13px;line-height:1}.application-symbol.elements span{border:1px solid #183a31;padding:2px}.application-card h4{margin:0 0 6px;font-size:16px;color:#163d32}.application-card p{margin:0;color:#5a7068;line-height:1.6;font-size:14px}@media(max-width:620px){.report-grid{gap:8px}.report-pages{gap:8px}.report-grid img{height:160px}.report-grid figcaption{font-size:12px}.application-grid{grid-template-columns:1fr}}.plate-specs h3{color:#1769a7;border-left-color:#2383c7}.plate-specs .spec-table th{background:#deeff9;color:#344f60;width:45%;font-weight:400}.plate-specs .spec-table th,.plate-specs .spec-table td{padding:7px 12px;border-bottom:1px solid #d3e0e9}.feature-grid.text-features{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.text-feature{padding:18px;background:#f1f7f4;border-radius:8px;min-width:0}.text-feature h4{color:#105643;font-size:17px;font-weight:700;line-height:1.4;margin:0 0 5px}.text-feature p{font-size:14px;line-height:1.6;color:#4d6059;margin:0}.feature-icon{color:#16755b;font-size:22px;line-height:1;flex:none}@media(max-width:750px){.feature-grid.text-features{grid-template-columns:1fr}}.detail-section:not(.plate-specs) .spec-table th{background:transparent;width:43%;font-weight:400}.detail-section:not(.plate-specs) .spec-table tbody tr:nth-child(odd){background:#f1f6f4}.product-photo-bg{background:#f7f8f7;border-radius:6px;isolation:isolate;overflow:hidden}.product-photo-bg img{mix-blend-mode:multiply;background:transparent}.hydrogen-photo{display:flex;align-items:center;justify-content:center;height:200px}.product-item .hydrogen-photo img,.hydrogen-photo .detail-photo{display:block;width:auto;height:auto;max-width:100%;max-height:200px;clip-path:inset(1% 0 3% 0)}.hydrogen-photo.detail-hydrogen{height:340px}.hydrogen-photo .detail-photo{max-height:340px}@media(max-width:750px){.hydrogen-photo.detail-hydrogen{height:240px}.hydrogen-photo .detail-photo{max-height:240px}}.hydrogen-photo img{transform:scale(1.12)}.product-item .hydrogen-photo img[src*="hydrogen-10-1-"],.product-item .hydrogen-photo img[src*="hydrogen-11-1-"],.product-item .hydrogen-photo img[src*="hydrogen-12-0-"],.product-item .hydrogen-photo img[src*="hydrogen-13-0-"],.product-item .hydrogen-photo img[src*="hydrogen-13-1-"],.product-item .hydrogen-photo img[src*="hydrogen-14-0-"],.product-item .hydrogen-photo img[src*="hydrogen-14-1-"],.product-item .hydrogen-photo img[src*="hydrogen-15-0-"]{transform:scale(1.38)}.product-item .hydrogen-photo img[src*="hydrogen-11-0-"],.product-item .hydrogen-photo img[src*="hydrogen-12-1-"]{transform:scale(1.22)}.competitor-research{margin:8px 0 28px}.research-note{color:#59645f;line-height:1.8;background:#f1f7f4;padding:16px;border-radius:8px}.research-content>h3{margin:28px 0 16px}.research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}.research-card{border:1px solid #dfe9e3;border-radius:8px;padding:17px;line-height:1.75}.research-card h4{margin:8px 0;font-size:17px;color:#154c3c}.research-card p{margin:8px 0}.research-card a{color:#176dc2}.research-tag{background:#e8f4ee;color:#14634e;border-radius:5px;padding:4px 8px;font-size:13px}.research-more{border-top:1px solid #e1e9e4;margin:12px 0;padding-top:10px}.research-more summary{color:#176dc2;cursor:pointer;font-weight:600}.research-more p{padding-top:3px}.company-head{background:#f0f7f4;border-radius:12px;padding:26px;margin-bottom:22px}.company-head h2{font-size:28px;color:#124c3c;margin:12px 0}.company-section{border:1px solid #e3ebe6;border-radius:9px;padding:20px 22px;margin:16px 0}.company-section h3{margin:0 0 12px;color:#135b48;font-size:19px}.company-section p{line-height:1.85;margin:9px 0}.company-source{background:#f6f8f7;padding:14px 18px;border-radius:8px;line-height:1.8}.company-source a{color:#176dc2;overflow-wrap:anywhere}.research-open{display:inline-block;margin:12px 0 4px;color:#176dc2;font-weight:600}.company-section{border:0;border-radius:0;padding:0;margin:30px 0}.company-section h3{border-left:4px solid #147b5b;padding-left:12px}.company-citation:empty{display:none}.knowledge-section{margin:4px 0 28px;max-width:980px}.knowledge-intro{line-height:1.8;color:#66736d}.knowledge-item{padding:18px 0;border-bottom:1px solid #e7eeea}.knowledge-item h3{margin:0 0 8px;color:#135b48;font-size:17px;line-height:1.5}.knowledge-item p{margin:0;line-height:1.85;color:#35463e;white-space:pre-line}.knowledge-item p+p{margin-top:8px}.policy-library{max-width:1000px}.policy-intro{line-height:1.8;color:#596b63}.policy-controls{display:flex;gap:12px;margin:20px 0}.policy-controls input,.policy-controls select{font:inherit;border:1px solid #d8e2dc;border-radius:6px;padding:10px 12px;background:white}.policy-controls input{flex:1;min-width:0}.policy-count{color:#6b7b72;font-size:14px}.policy-item{border-bottom:1px solid #e1ebe5;padding:20px 0;line-height:1.8}.policy-item h3{color:#144f3e;font-size:18px;margin:9px 0}.policy-item p{margin:6px 0}.policy-meta{display:flex;flex-wrap:wrap;gap:8px;color:#487360;font-size:13px}.policy-meta span{background:#edf6f1;padding:3px 8px;border-radius:5px}.policy-item a{color:#176dc2}@media(max-width:620px){.policy-controls{flex-direction:column}}.market-metric{font-size:1.45rem;font-weight:700;color:#07634e;margin:.65rem 0} .market-list .policy-item{margin-bottom:18px}.trend-list .policy-item{margin-bottom:18px}.trend-sources{line-height:1.9;margin-top:12px}.route-list .policy-item{margin-bottom:18px}.route-flow{background:#eef7f3;border-radius:6px;padding:12px;line-height:1.8}
+/* 首页按照确认的暖白纸感与深蓝目录式版式呈现；保留原页面与资料接口。 */
+:root{--ink:#181817;--muted:#5d5a55;--accent:#163b6c;--panel:#f7f2eb;--line:#e6ddd2}
+body{background:#fbf8f3;color:var(--ink);font-family:'Songti SC','SimSun','Microsoft YaHei',serif;font-size:16px;margin-left:255px}body:before{content:'';position:absolute;top:0;right:0;width:min(740px,50vw);height:285px;background:url('./paper-sculpture.png') center right/cover no-repeat;opacity:.7;pointer-events:none;z-index:0;mask-image:linear-gradient(to right,transparent 0%,#000 35%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 35%)}header{height:auto;position:absolute;top:18px;right:28px;z-index:3;padding:0;background:transparent;border:0;gap:8px}.header-spacer{display:none}#admin-login,#text-entry{margin-left:0}.admin-entry{border:1px solid #d8cfc3;background:#fffaf3;color:#163b6c}.admin-entry:hover{border-color:#163b6c;color:#163b6c}.hero{position:relative;z-index:1;background:transparent;text-align:left;padding:30px 4% 24px;max-width:1600px;margin:auto}.hero h1{font-size:clamp(32px,3vw,49px);line-height:1.25;letter-spacing:.02em;margin:0 0 12px}.hero p{font-size:16px;color:#3e3c39;line-height:1.8;padding-right:150px}.search{max-width:100%;width:100%;margin:28px 0 0;border:1px solid #a8a29a;border-radius:40px;background:#faf7f1d9;box-shadow:none;padding:4px}.search label{font-size:24px;line-height:1;padding:4px 12px;color:#26313d}.search input{font-size:16px}.search button{background:#193e6d;border-radius:30px;padding:10px 34px;color:white;font-size:17px}.layout{display:block;max-width:1600px;margin:0 auto 48px;padding:0 4%}aside{position:fixed;z-index:4;left:0;top:0;bottom:0;width:255px;overflow:auto;background:#f8f3ec;border-radius:0;border-right:1px solid #e8dfd5;padding:24px 13px}.sidebar-title{font-size:22px;font-weight:700;color:#171a1d;margin:8px 14px 34px}.sidebar-title span{color:#173e70;font-size:25px}nav button{font-family:'Songti SC','SimSun',serif;min-height:50px;font-size:16px;color:#1b1c1d;padding:12px 14px}nav button.active,nav button.subactive,nav button.subitem.subactive{background:#e4e8ee;color:#173e70;border-left:3px solid #173e70;border-radius:5px;font-weight:700}nav button:hover{background:#ede8e0}.subnav{margin-left:20px;border-color:#d9d2c9}.subnav button.subitem{font-size:14px;line-height:1.5;min-height:38px;color:#4e4d4a}main{background:transparent;border:0;border-radius:0;padding:0;min-height:480px}.home-section-heading{display:flex;align-items:baseline;gap:24px;margin:8px 0 22px}.home-section-heading .section-title{font-size:26px;margin:0}.home-section-heading span{font-size:15px;color:#55514d}.section-title:before{background:#173e70;height:27px}.home-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.home-directory-card{display:grid;grid-template-columns:49% 51%;min-height:245px;overflow:hidden;border:1px solid #e5dbce;border-radius:14px;background:#fffaf4b8}.home-directory-intro{padding:22px 26px;position:relative;background:linear-gradient(135deg,#faf5ee 35%,#ede4d7 80%,#d8e1eb 100%)}.home-directory-icon{display:flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:13px;background:#eee7dd;color:#173e70;font-family:sans-serif;font-size:28px}.home-directory-intro h3{font-size:26px;line-height:1.3;margin:15px 0 10px}.home-directory-intro p{font-size:15px;line-height:1.75;color:#393a39;margin:0}.home-directory-links{padding:16px 25px;display:flex;flex-direction:column;justify-content:center}.home-directory-links button{min-height:43px;width:100%;padding:8px 4px;border:0;border-bottom:1px solid #dfd8cf;background:none;text-align:left;display:flex;justify-content:space-between;align-items:center;font-family:inherit;font-size:16px;color:#1b1b1a}.home-directory-links button:last-child{border-bottom:0}.home-directory-links button:hover{color:#173e70;background:#f4efe7}.home-directory-links button span:last-child{font-size:24px;line-height:1;color:#173e70}.home-shortcuts{display:flex;align-items:center;gap:0;margin-top:34px;padding:15px 18px;border:1px solid #e8ded2;border-radius:14px;background:#fffaf4aa;flex-wrap:wrap}.home-shortcuts strong{font-size:18px;margin-right:16px}.home-shortcuts button{border:0;border-left:1px solid #d9d1c8;background:none;padding:3px 18px;font-family:inherit;color:#222;font-size:14px}.home-shortcuts button:hover{color:#163b6c}footer{padding:0 4% 30px;margin:0 auto;max-width:1600px}.back,.file-actions a,.file-actions .preview-upload,.rename-title,.rename-cancel{color:#173e70}.primary{background:#173e70}.page-body h3::before{background:#173e70}.policy-library .section-title:before{background:#173e70}
+@media(max-width:1000px){body{margin-left:220px}aside{width:220px}.home-directory-card{grid-template-columns:1fr}.home-directory-intro{padding:18px}.home-directory-links{padding:10px 18px}.home-directory-intro h3{font-size:22px}.hero p{padding-right:0}.home-shortcuts button{padding:8px 12px}}
+@media(max-width:750px){body{margin-left:0}body:before{width:70vw;height:180px}header{top:12px;right:12px}.hero{padding:68px 18px 20px}.hero h1{font-size:32px}.hero p{font-size:14px}.layout{padding:0 16px;margin:0 0 30px}.layout aside{position:static;width:100%;height:auto;padding:8px 0;border:0;background:transparent;overflow:auto;margin-bottom:16px}.sidebar-title{display:none}nav{display:flex;width:max-content;gap:4px}nav button{font-size:14px;min-height:42px}.subnav{display:flex;flex-direction:row;position:static;padding:0;margin:0;border:0}.subnav button.subitem{min-height:42px}nav button span:last-child{display:none}main{padding:0}.home-section-heading{display:block}.home-section-heading .section-title{font-size:23px}.home-section-heading span{display:block;margin-top:8px}.home-directory{grid-template-columns:1fr}.home-directory-card{grid-template-columns:42% 58%;min-height:180px}.home-directory-intro h3{font-size:19px}.home-directory-intro p{font-size:13px}.home-directory-links{padding:10px 12px}.home-directory-links button{font-size:14px;min-height:40px}.home-directory-icon{width:42px;height:42px;font-size:22px}.home-shortcuts{gap:4px}.home-shortcuts button{font-size:13px}}
+.nav-label{display:flex;align-items:center;gap:13px}.nav-label i{font-family:Arial,sans-serif;font-size:21px;font-style:normal;color:#273b54;width:22px;text-align:center;flex:none}@media(max-width:750px){nav button .nav-label{display:flex}}/* 全站使用思源黑体，字体资源随站点提供。 */
+body,button,input,select,textarea,nav button,.home-directory-links button,.home-shortcuts button{font-family:'Noto Sans SC Variable','Microsoft YaHei','PingFang SC',sans-serif}.hero h1,.home-directory-intro h3,.home-section-heading .section-title,.sidebar-title{font-weight:700}nav button .nav-label i,.home-directory-icon{font-family:Arial,sans-serif}
+/* 按参考图细化纸雕背景、线条图标、色块与首页尺度。 */
+body{background:#fbf7f1}body:before{width:min(1000px,68vw);height:280px;background:url('./header-paper.png') top right/cover no-repeat;opacity:1;mask-image:linear-gradient(to right,transparent 0%,#000 28%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 28%)}aside{background:#faf5ef}.sidebar-title{display:flex;align-items:center;gap:12px;margin:8px 14px 34px}.sidebar-book{width:30px;height:30px;display:flex;color:#123d70}.line-icon{display:block;width:100%;height:100%;flex:none}.nav-label{display:flex;align-items:center;gap:15px}.nav-label .line-icon{width:24px;height:24px;color:#2b3034}nav button.active .line-icon{color:#153d6c}.hero{padding-top:27px;padding-bottom:26px}.hero h1{font-size:clamp(34px,3vw,48px);font-weight:700;letter-spacing:.01em}.hero p{font-size:16px}.search{height:58px;margin-top:27px;padding:4px;background:#fcf8f3d9}.search label{display:flex;align-items:center;padding:7px 16px}.search label .line-icon{width:27px;height:27px}.search button{min-width:123px}.home-section-heading{margin-top:17px;margin-bottom:21px}.home-section-heading .section-title{font-size:27px}.home-directory{gap:18px 20px}.home-directory-card{min-height:247px;background:#fbf6efb8;border-radius:13px}.home-directory-intro{background:#f8f1e8 url('./directory-paper.png') right bottom / 100% 100% no-repeat;padding:22px 34px}.home-directory-icon{width:67px;height:67px;border-radius:15px;background:#f0e9e0;color:#153e6d;padding:16px}.home-directory-intro h3{font-size:27px;margin:13px 0 9px}.home-directory-intro p{font-size:15px;line-height:1.7;max-width:245px}.home-directory-links{padding:16px 27px}.home-directory-links button{font-size:17px;min-height:42px}.home-shortcuts{min-height:68px;margin-top:34px;padding:10px 20px}.home-shortcuts strong,.home-shortcuts button{display:inline-flex;align-items:center;gap:10px}.home-shortcuts strong .line-icon{width:24px;height:24px;color:#153e6d}.home-shortcuts button .line-icon{width:23px;height:23px;color:#26323b}.home-shortcuts button{font-size:14px;padding:5px 15px}@media(max-width:1000px){.home-directory-intro{padding:18px}.home-directory-intro h3{font-size:21px}.home-directory-icon{width:50px;height:50px;padding:11px}.home-directory-card{min-height:0}}@media(max-width:750px){body:before{width:85vw;height:190px}.hero{padding-top:68px}.home-section-heading{margin-top:0}.home-directory-card{min-height:180px}.home-directory-intro{padding:16px}.home-directory-intro h3{font-size:19px}.home-directory-links button{font-size:14px}.home-directory-icon{width:44px;height:44px;padding:10px}.home-shortcuts{margin-top:20px}.home-shortcuts button{font-size:13px}}
+@media(min-width:751px){body:has(.home-directory) .hero{padding-bottom:14px}body:has(.home-directory) .home-shortcuts{margin-top:20px}}@media(min-width:1001px){body:has(.home-directory) .layout{margin-bottom:6px}body:has(.home-directory) aside{display:flex;flex-direction:column;padding-bottom:40px}body:has(.home-directory) nav{display:flex;flex:1 0 auto;flex-direction:column;justify-content:space-between;min-height:max-content}}
+/* 常用资料：对齐图标、文字与分隔线，保持现有入口。 */
+@media(min-width:1251px){
+ .home-shortcuts{display:grid;grid-template-columns:1fr 1.25fr 1.25fr 1.25fr 1.15fr 1.55fr;align-items:center;gap:0;padding:10px 18px}
+ .home-shortcuts strong,.home-shortcuts button{min-width:0;min-height:34px;display:flex;align-items:center;justify-content:center;gap:10px;margin:0;padding:3px 12px;white-space:nowrap}
+ .home-shortcuts strong{justify-content:flex-start;padding-left:16px}
+ .home-shortcuts button{border-left:1px solid #cec5b9}
+ .home-shortcuts button .line-icon,.home-shortcuts strong .line-icon{width:23px;height:23px;flex:none}
+}
+@media(min-width:751px) and (max-width:1250px){
+ .home-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px 16px}
+ .home-shortcuts strong,.home-shortcuts button{min-width:0;margin:0;padding:6px 8px;justify-content:flex-start}
+ .home-shortcuts button{border-left:0}
+}
+@media(max-width:750px){.home-shortcuts{column-gap:2px;row-gap:8px}.home-shortcuts strong,.home-shortcuts button{min-height:34px}}
+
+.category-grid .category-card-icon{display:flex;align-items:center;justify-content:center;width:54px;height:54px;padding:12px;border-radius:11px;background:#ede7df;color:#173e70;margin-bottom:15px}.category-grid .category-card-icon .line-icon{width:30px;height:30px}.category-grid .card{display:grid;grid-template-columns:54px minmax(0,1fr);grid-template-rows:auto auto;column-gap:18px;align-content:center;transition:border-color .18s ease,background-color .18s ease}.category-grid .card .category-card-icon{grid-row:1 / 3;margin-bottom:0;align-self:center}.category-grid .card strong{align-self:end;line-height:1.45}.category-grid .card small{align-self:start;margin-top:5px}.category-grid .card:hover{border-color:#d8d0c4;background:#f8f3ec}.category-grid .card:focus-visible{outline:2px solid #173e70;outline-offset:2px}
+
+/* 产品详情：与知识库首页保持一致的暖白与深蓝体系 */
+.product-detail{max-width:1200px;margin:0 auto;padding-bottom:28px;color:#292e36}
+.product-detail .back{color:#173e70;font-weight:500;margin:0 0 18px}
+.product-detail .detail-hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,4vw,52px);margin:0 0 40px;align-items:center}
+.product-detail .detail-hero>.product-photo-bg{background:#f2f0ed;border:1px solid #e9e2d9;border-radius:12px}
+.product-detail .detail-photo{height:360px;background:transparent}
+.product-detail .detail-hero>.detail-hydrogen{height:360px}
+.product-detail .detail-hydrogen .detail-photo{max-height:360px}
+.product-detail .detail-copy{padding:12px 4px}
+.product-detail .detail-tag{background:#e8edf4;color:#173e70;border-radius:6px;padding:7px 12px;margin-bottom:18px;font-size:14px}
+.product-detail .detail-copy h2{color:#173e70;font-size:clamp(26px,2.4vw,36px);line-height:1.3;margin:0 0 18px}
+.product-detail .detail-copy p{color:#4c5054;line-height:1.9}
+.product-detail .detail-section{margin:0 0 38px}
+.product-detail .detail-section h3,.product-detail .plate-specs h3{font-size:20px;color:#173e70;border-left:4px solid #173e70;padding-left:12px;margin:0 0 18px}
+.product-detail .text-feature,.product-detail .visual-feature{background:#f4f0ea;border:1px solid #e9e2d9;border-radius:10px;padding:20px}
+.product-detail .text-feature h4,.product-detail .visual-feature h4{color:#173e70;font-size:17px;line-height:1.5;margin:0 0 8px}
+.product-detail .text-feature p,.product-detail .visual-feature p{color:#555a60;font-size:14px;line-height:1.75}
+.product-detail .visual-feature img{height:190px;border-radius:7px}
+.product-detail .spec-table{border-collapse:separate;border-spacing:0;border:1px solid #e6ded5;border-radius:9px;overflow:hidden;background:#fbf8f3}
+.product-detail .spec-table th,.product-detail .spec-table td,.product-detail .plate-specs .spec-table th,.product-detail .plate-specs .spec-table td{padding:12px 16px;border-bottom:1px solid #e7e0d8;line-height:1.65}
+.product-detail .spec-table tr:last-child th,.product-detail .spec-table tr:last-child td{border-bottom:0}
+.product-detail .spec-table th,.product-detail .plate-specs .spec-table th,.product-detail .detail-section:not(.plate-specs) .spec-table th{background:#eee9e1;color:#374452;font-weight:500}
+.product-detail .detail-section:not(.plate-specs) .spec-table tbody tr:nth-child(odd){background:#f7f3ed}
+.product-detail .spec-list li{background:#f4f0ea}
+.product-detail .report-grid img{border-color:#e6ded5;border-radius:6px}
+.product-detail .report-grid figcaption{color:#34475d}
+.product-detail .application-card{background:#f4f0ea;border:1px solid #e9e2d9;border-radius:9px}
+.product-detail .application-symbol{border-color:#173e70;color:#173e70}.product-detail .application-symbol.elements span{border-color:#173e70}
+.product-detail .application-card h4{color:#173e70}.product-detail .application-card p,.product-detail .source-note{color:#62676c}
+.product-detail .transcript-notice{background:#f5efe3;color:#514a40}
+@media(max-width:750px){.product-detail .detail-hero{grid-template-columns:1fr;gap:18px;margin-bottom:30px}.product-detail .detail-photo,.product-detail .detail-hero>.detail-hydrogen{height:260px}.product-detail .detail-hydrogen .detail-photo{max-height:260px}.product-detail .detail-copy{padding:0}.product-detail .detail-section{margin-bottom:30px}.product-detail .spec-table th,.product-detail .spec-table td,.product-detail .plate-specs .spec-table th,.product-detail .plate-specs .spec-table td{padding:10px 12px}}
+@media(max-width:620px){.product-detail .visual-feature img{height:auto;max-height:230px}}
+
+/* 工艺知识与常见问题：统一首页的色彩与阅读布局 */
+.knowledge-section.process-faq{max-width:none;width:100%;margin:4px 0 32px}
+.process-faq .knowledge-intro{color:#666b70;line-height:1.8;margin:0 0 20px}
+.process-faq .knowledge-item{padding:22px 0;border-bottom:1px solid #e5ded5}
+.process-faq .knowledge-item h3{color:#173e70;font-size:17px;line-height:1.55;margin:0 0 10px}
+.process-faq .knowledge-item p{color:#343a40;font-size:15px;line-height:1.95;text-align:justify;text-align-last:left;overflow-wrap:anywhere;white-space:pre-line}
+.process-faq .knowledge-item p+p{margin-top:10px}
+.process-faq .source-note{color:#62676c;line-height:1.8;margin-top:22px}.process-faq .source-note a{color:#173e70}
+@media(max-width:750px){.process-faq .knowledge-item{padding:18px 0}.process-faq .knowledge-item p{text-align:left;line-height:1.85}}
+
+/* 行业资料与竞品研究：细节色彩呼应首页 */
+.policy-intro,.research-note,.policy-count{color:#666b70}
+.policy-controls input,.policy-controls select{border-color:#d8cfc3;background-color:#fffaf4}
+.policy-item{border-color:#e5ded5}
+.policy-item h3,.market-metric,.research-card h4{color:#173e70}
+
+.market-overview{margin:0 0 24px;color:#1b2c3c}
+.market-overview-scroll{max-width:100%;overflow-x:auto;border:1px solid #ded4c6;border-radius:10px;background:#fcfaf5}
+.market-overview-scroll:focus-visible,.market-overview a:focus-visible{outline:2px solid #173e70;outline-offset:2px}
+.market-overview-table{width:100%;min-width:850px;border-collapse:collapse;font-size:.9375rem;line-height:1.45;text-align:left}
+.market-overview-table th,.market-overview-table td{padding:10px 12px;text-align:left;vertical-align:middle;border-bottom:1px solid #e7dfd4}
+.market-overview-table thead th{background:#e8eef4;color:#173b62;font-weight:700;white-space:nowrap}
+.market-overview-table tbody tr:nth-child(even){background:#f7f2ea}
+.market-overview-table tbody tr:last-child>*{border-bottom:0}
+.market-overview-table tbody tr:hover,.market-overview-table tbody tr:focus-within{background:#eef3f7}
+.market-overview-table tbody th{font-weight:600}
+.market-overview-table a{color:#173e70;text-underline-offset:.2em}
+.market-overview-value{color:#173e70;font-weight:700;font-variant-numeric:tabular-nums}
+.market-overview-type{display:inline-block;padding:3px 8px;border-radius:4px;background:#f1e8d7;color:#604a2b;font-size:.875rem;white-space:nowrap}
+.market-overview-type[data-kind="实际数据"]{background:#e3eee9;color:#235344}
+.market-overview-type[data-kind="政策目标"]{background:#e7edf6;color:#244a76}
+.market-overview-hint{display:none;font-size:.875rem;margin:0 0 8px;color:#526272}
+.research-overview .market-overview-table td:first-child{white-space:nowrap}
+.research-overview .market-overview-table th[scope="row"]{min-width:15rem}
+.research-overview + div .market-entry{scroll-margin-top:12px}
+.market-entry:focus{outline:2px solid #a2b6cc;outline-offset:4px}
+@media(max-width:900px){.market-overview-hint{display:block}}
+
+.policy-meta,.policy-item a,.research-card a,.company-source a{color:#173e70}
+.policy-meta span,.research-tag{background:#e8edf3;color:#173e70}
+.research-note,.company-head,.company-source,.route-flow{background:#f4f0ea}
+.research-card{border-color:#e5dbce;background:#fffaf4b8}
+.company-head h2,.company-section h3{color:#173e70}
+.company-section h3{border-left-color:#173e70}
+/* 政策法规正文与行业解决方案的阅读宽度和对齐方式一致 */
+.policy-library{max-width:none;width:100%}
+.policy-library .policy-intro,.policy-library .policy-item p,.market-research-page .page-body .body-text,.competitor-research .research-note,.competitor-research .research-card p,.company-section p{text-align:justify;text-align-last:left;overflow-wrap:anywhere}
+@media(max-width:750px){.policy-library .policy-intro,.policy-library .policy-item p,.market-research-page .page-body .body-text,.competitor-research .research-note,.competitor-research .research-card p,.company-section p{text-align:left}}
+
+.product-catalog .product-photo-bg{background:#f2f0ed}
+/* 企业资质证书：与首页一致的暖白与深蓝体系 */
+.cert-section{max-width:none;width:100%;margin:4px 0 36px}
+.cert-intro{color:#666b70;line-height:1.8;margin:0 0 22px;max-width:860px}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.cert-card{background:#fffdf9;border:1px solid #e9e2d9;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.cert-card a{display:block;background:#f2f0ed;border-bottom:1px solid #e9e2d9}
+.cert-card img{width:100%;height:330px;object-fit:contain;display:block;transition:transform .25s ease}
+.cert-card a:hover img{transform:scale(1.02)}
+.cert-info{padding:16px 18px 18px}
+.cert-info h3{color:#173e70;font-size:17px;line-height:1.5;margin:0 0 8px}
+.cert-info p{color:#555a60;font-size:13.5px;line-height:1.75;margin:0 0 6px}
+.cert-info .cert-std{color:#173e70;font-weight:600}
+.cert-info p:last-child{margin-bottom:0}
+.cert-note{color:#8a8378;font-size:13px;line-height:1.8;margin:18px 0 0}
+.patent-section{container-type:inline-size}
+.patent-section .section-title{margin:0 0 8px}
+.patent-section .cert-intro{font-size:14px;margin-bottom:20px}
+.patent-section .cert-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.patent-section .cert-card a{cursor:zoom-in;overflow:hidden;padding:12px 0;background:#f3efe8}
+.patent-section .cert-card a:focus-visible{outline:3px solid #173e70;outline-offset:-3px}
+.patent-section .cert-info{display:flex;flex:1;flex-direction:column}
+.patent-section h3{margin-bottom:14px}
+.patent-section dl{margin:auto 0 0;padding-top:12px;border-top:1px solid #e9e2d9;display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:14px;line-height:1.6}
+.patent-section dt{color:#6b6964}
+.patent-section dd{margin:0;color:#333c46;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.honors-section .cert-card a{padding:12px}
+.honors-section h3,.honors-section dd{text-wrap:balance}
+.honors-section dl{margin:0;grid-template-columns:max-content minmax(0,1fr)}
+@container(max-width:895px){.patent-section .cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container(max-width:585px){.patent-section .cert-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.cert-grid{grid-template-columns:1fr}.cert-card img{height:300px}}
+.product-nav-group summary{cursor:pointer;list-style:none;padding:9px 16px;color:#4b5763;font-size:14px}.product-nav-group summary::before{content:'⌄';display:inline-block;width:18px}.product-nav-group .product-subitem{padding-left:35px}.product-library{margin:4px 0 36px}.product-search-label{display:block;margin:20px 0;font-size:14px;color:#555}.product-search-label input{display:block;width:100%;max-width:600px;margin-top:8px}.product-image-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}.product-image-grid figure{margin:0;border:1px solid #e9e2d9;border-radius:10px;overflow:hidden;background:#fffdf9}.product-image-grid img{display:block;width:100%;height:190px;object-fit:contain;background:#f3efe8}.product-image-grid figcaption{padding:12px 14px;font-size:14px}.product-resource-row{border-bottom:1px solid #e9e2d9}.product-resource-row>p{margin:14px 0 0;color:#686761;font-size:13px}.library-group{margin:26px 0}.library-group h3{color:#173e70}.parameter-products{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px;margin-top:20px}.parameter-products label{display:flex;gap:10px;align-items:flex-start;background:#fffdf9;border:1px solid #e9e2d9;border-radius:8px;padding:12px;cursor:pointer}.parameter-products input{margin-top:4px}.parameter-products small{display:block;color:#777;margin-top:6px}.product-comparison{overflow-x:auto}.product-comparison .spec-table{min-width:600px}.product-comparison th,.product-comparison td{vertical-align:top}
+
+.company-patents{margin-top:36px;padding-top:24px;border-top:1px solid #e9e2d9;scroll-margin-top:20px}.company-patents>.section-title{margin:0 0 24px}
+
+.competitor-research .research-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,284px),1fr));gap:16px}.competitor-research .research-card{padding:18px;border-radius:11px;background:#fffaf4d9}.research-card-head{display:grid;grid-template-columns:minmax(0,1fr) clamp(80px,40%,126px);align-items:start;gap:10px;margin-bottom:11px;padding-bottom:11px;border-bottom:1px solid #ebe2d7}.research-card-meta{min-width:0}.research-card .research-card-meta h4{margin:6px 0 0;font-size:18px;line-height:1.35;overflow-wrap:anywhere}.research-logo{box-sizing:border-box;align-self:start;width:100%;height:50px;display:grid;place-items:center;padding:6px 8px;background:#fff;border:1px solid #e9e1d8;border-radius:7px;overflow:hidden}.research-logo.dark{background:#26374a;border-color:#26374a}.research-logo img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain}@media(max-width:640px){.competitor-research .research-card{padding:14px}.research-card-head{grid-template-columns:minmax(0,1fr) clamp(76px,38%,110px);gap:8px}.research-card .research-card-meta h4{font-size:17px}.research-logo{height:45px;padding:5px 6px}}
+.product-docs-page{max-width:1100px}.product-docs-page>.product-docs-header{position:static;display:block;padding:18px 22px;margin:2px 0 20px;background:#f0f3f6;border:1px solid #dce4ec;border-radius:12px;color:#152537;box-shadow:none;z-index:auto}.product-docs-page>.product-docs-header h2{font-size:24px;line-height:1.35;margin:0 0 6px;color:#132c4a}.product-docs-page>.product-docs-header p{font-size:15px;line-height:1.55;margin:0;color:#4a5e70}.product-docs-page .product-search-label{display:block;margin:0 0 16px;font-size:14px;font-weight:600;color:#314960}.product-docs-page .product-search-label .catalog-search{box-sizing:border-box;margin:6px 0 0;max-width:620px;min-height:44px}.product-doc-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px 14px;flex-wrap:wrap}.product-doc-section-head h3{margin:0;color:#183a60;font-size:18px}.product-doc-packages{background:#f5f0e9;border:1px solid #e9e0d5;border-radius:9px;padding:11px 14px;margin:0 0 22px}.product-doc-packages .product-doc-section-head h3{font-size:15px}.product-doc-packages-status{font-size:14px;color:#625a51}.product-doc-count,.product-manual-group h4 span{background:#eaf0f6;color:#1c466d;border-radius:999px;padding:3px 9px;font-size:13px;font-weight:600;white-space:nowrap}.product-doc-results .product-doc-section-head{padding:0 0 9px;border-bottom:1px solid #e4dbd1}.product-manual-group{margin:16px 0 24px}.product-manual-group h4{display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px;margin:0 0 9px;color:#193b60;font-size:16px}.product-manual-cards{display:grid;gap:0}.product-manual-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 14px;padding:10px 2px;background:transparent;border:0;border-bottom:1px solid #e8dfd4;border-radius:0}.product-manual-info{display:flex;gap:10px;align-items:center;min-width:0}.product-manual-number{flex:0 0 2rem;color:#536b83;font-weight:650;font-variant-numeric:tabular-nums;font-size:14px}.product-manual-row h5{margin:0;font-size:15px;font-weight:600;line-height:1.35;color:#1e2d3c;overflow-wrap:anywhere}.product-manual-actions{display:flex;gap:6px;align-items:center;white-space:nowrap}.product-manual-action{display:inline-grid;place-items:center;box-sizing:border-box;min-height:36px;padding:4px 10px;border:1px solid #ced9e5;border-radius:6px;background:#fff;color:#173e70;font:inherit;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none}.product-manual-action:hover,.product-manual-action[aria-expanded=true]{background:#ebf2f9;color:#12355f}.product-manual-actions .product-manual-download{color:#fff;background:#173e70;border-color:#173e70}.product-manual-actions .product-manual-download:hover{background:#255583;color:#fff}.product-manual-action:focus-visible,.product-manual-full:focus-visible{outline:2px solid #275f96;outline-offset:2px}.product-manual-preview-panel{grid-column:1/-1;margin-top:9px;border-top:1px solid #e8dfd4;padding-top:9px;min-width:0}.product-manual-preview-panel[hidden]{display:none}.product-manual-preview{max-height:260px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 12px;margin:0 0 8px;background:#f5f7fa;border:1px solid #e5ebf0;border-radius:7px;color:#293a49;font:inherit;font-size:14px;line-height:1.55}.product-manual-full{font-size:14px;color:#173e70}.product-doc-empty{border:1px dashed #d9cfc2;background:#fffdf9;border-radius:8px;padding:12px;color:#5e6874}@media(max-width:620px){.product-docs-page>.product-docs-header{margin-bottom:14px;padding:13px}.product-docs-page>.product-docs-header h2{font-size:21px}.product-docs-page>.product-docs-header p{font-size:14px}.product-manual-row{grid-template-columns:minmax(0,1fr);row-gap:6px;padding:8px 2px}.product-manual-actions{justify-self:start;padding-left:40px}.product-manual-action{min-height:42px}.product-manual-preview-panel{margin-top:0}}
+
+/* Only the home view: reclaim space first; keep the original directory design. */
+/* Paint the cards in front of the decorative paper, without moving them. */
+.home-directory {position:relative;z-index:1}
+body:has(.home-directory) .hero-subtitle {display:none}
+body:has(.home-directory) #content {min-width:0;min-height:0}
+body:has(.home-directory) .search input {width:0;min-width:0}
+.home-directory .home-directory-intro,
+.home-directory .home-directory-links {min-width:0}
+.home-directory .home-directory-links button {min-width:0;gap:8px}
+.home-directory .home-directory-links button span:first-child {min-width:0;overflow-wrap:anywhere}
+@media (min-width:1001px) and (max-height:800px) {
+ body:has(.home-directory) .hero {padding-top:clamp(14px,2.5vh,24px);padding-bottom:14px}
+ body:has(.home-directory) .hero h1 {margin-bottom:0}
+ body:has(.home-directory) .search {height:51px;margin-top:14px}
+ body:has(.home-directory) .home-directory {row-gap:14px}
+ body:has(.home-directory) .home-directory-card {min-height:clamp(185px,calc((100vh - 270px) / 2),247px)}
+ body:has(.home-directory) .home-directory-intro {padding-block:12px}
+ body:has(.home-directory) .home-directory-intro h3 {margin-top:10px;margin-bottom:6px}
+ body:has(.home-directory) .home-directory-intro p {line-height:1.5}
+ body:has(.home-directory) .home-directory-links {padding-block:10px}
+ body:has(.home-directory) .home-directory-links button {
+   min-height:clamp(33px,5.1vh,42px);padding-block:4px
+ }
+ body:has(.home-directory) .home-shortcuts {min-height:0;margin-top:14px;padding-block:6px}
+}
+@media (min-width:1001px) and (max-width:1240px) {
+ body:has(.home-directory) .home-directory-intro,
+ body:has(.home-directory) .home-directory-links {padding-inline:16px}
+ body:has(.home-directory) .home-directory-intro h3 {font-size:clamp(21px,2vw,26px)}
+ body:has(.home-directory) .home-directory-links button {font-size:16px}
+}
+@media (min-width:1241px) and (max-width:1320px) and (max-height:800px) {
+ body:has(.home-directory) .home-directory-intro {padding-inline:15px}
+}
+@media (min-width:1001px) and (max-width:1240px) and (max-height:730px) {
+ body:has(.home-directory) .hero,
+ body:has(.home-directory) .layout {padding-inline:2.6%}
+ body:has(.home-directory) .home-directory-intro {padding-inline:10px}
+}
+@media (min-width:1001px) and (max-height:680px) {
+ body:has(.home-directory) .layout {margin-bottom:3px}
+ body:has(.home-directory) .hero {padding-top:12px;padding-bottom:10px}
+ body:has(.home-directory) .search {height:47px;margin-top:10px}
+ body:has(.home-directory) .search button {padding-block:5px}
+ body:has(.home-directory) .home-directory-intro,
+ body:has(.home-directory) .home-directory-links {padding-block:8px}
+ body:has(.home-directory) .home-directory-intro h3 {margin-top:6px;margin-bottom:4px}
+ body:has(.home-directory) .home-shortcuts {margin-top:8px;row-gap:3px;padding-block:4px}
+ body:has(.home-directory) .home-shortcuts :is(strong,button) {min-height:32px;padding-block:3px}
+}
+
+/* Center the icon and title on the same axis; enlarge only the glyph. */
+.home-directory .home-directory-intro {
+ display:flex;flex-direction:column;justify-content:center;align-items:center;
+ gap:clamp(9px,1vw,14px);text-align:center
+}
+/* Lift both pieces together without affecting either column's geometry. */
+.home-directory .home-directory-intro > :is(.home-directory-icon,h3) {
+ position:relative;inset-block-start:calc(-1 * clamp(6px,.75vw,10px))
+}
+.home-directory .home-directory-intro .home-directory-icon {flex:none;padding:0}
+.home-directory .home-directory-intro .home-directory-icon .line-icon {
+ width:70%;height:70%;flex:none
+}
+body:has(.home-directory) .home-directory .home-directory-intro h3 {
+ margin:0;max-inline-size:100%;overflow-wrap:anywhere;text-wrap:balance
+}
+@media (min-width:1241px) and (max-width:1480px) {
+ body:has(.home-directory) .home-directory .home-directory-intro {
+  padding-inline:clamp(14px,calc(6.5vw - 67px),29px)
+ }
+}
+
+/* Desktop home: let the directory absorb the remaining viewport height. */
+@media (min-width:1001px) {
+ body:has(.home-directory) {
+  min-height:100vh;min-height:100dvh;display:flex;flex-direction:column
+ }
+ body:has(.home-directory) > .hero,
+ body:has(.home-directory) > .layout {width:100%;margin:0 auto}
+ body:has(.home-directory) > .hero {flex:none}
+ body:has(.home-directory) > .layout {
+  flex:1 0 auto;display:flex;flex-direction:column;align-items:stretch;
+  padding-bottom:clamp(8px,1.65vh,18px)
+ }
+ body:has(.home-directory) > .layout > #content {
+  flex:1 0 auto;display:flex;flex-direction:column
+ }
+ body:has(.home-directory) .home-directory {
+  flex:1 0 auto;grid-auto-rows:1fr
+ }
+ body:has(.home-directory) .home-shortcuts {flex:none}
+}
+@media (min-width:1001px) and (max-height:680px) {
+ body:has(.home-directory) > .layout {padding-bottom:8px}
+}
+
+/* 资料页沿用侧栏及左右留白，展示区跟随可用窗口宽度。 */
+body:has(#content > :is(.details,.product-detail,.company-detail,.category-grid)) :is(.hero,.layout){width:100%;max-width:none}
+#content > :is(.details,.product-detail,.company-detail),
+#content .details :is(.product-docs-page,.pp-page,.product-catalog,.knowledge-section,.policy-library,.competitor-research,.cert-section){width:100%;max-width:none;min-width:0}
+#content .product-docs-page .product-search-label .catalog-search{width:100%;max-width:none;min-width:0}
+#content .details :is(.file-section,.product-resource-row) .row > :first-child{min-width:0;overflow-wrap:anywhere}
+#content .details .policy-controls :is(input,select){min-width:0;max-width:100%}
+#content .product-detail .spec-table :is(th,td){overflow-wrap:anywhere}
+.sales-nav-label{padding:8px 10px 3px;margin-top:6px;border-top:1px solid #e0dbd2;color:#665e55;font-size:12px;font-weight:650;white-space:nowrap}.sales-other-title{margin-top:24px}@media(max-width:750px){.sales-nav-label{align-self:center;border-top:0;border-left:1px solid #e0dbd2;padding:0 8px;margin:0}}
+.sales-cases{display:grid;max-width:1340px;grid-template-columns:minmax(180px,24%) minmax(0,1fr);gap:clamp(12px,2.1vw,25px);align-items:start}.sales-cases>.status-text{grid-column:1/-1}.sales-case-index{background:#f7f2e9;border:1px solid #e6ded1;border-radius:9px;padding:12px;min-width:0}.sales-case-index-title{color:#173e70;font-size:14px;font-weight:700;margin:0 0 10px 3px}.sales-case-pick{width:100%;display:grid;grid-template-columns:22px minmax(0,1fr) 10px;gap:8px;padding:11px 8px;align-items:start;color:#173e70;background:transparent;border:1px solid transparent;border-radius:6px;text-align:left;line-height:1.55;overflow-wrap:anywhere}.sales-case-pick + .sales-case-pick{margin-top:4px}.sales-case-pick:hover{background:#eee8de}.sales-case-pick[aria-pressed=true]{background:#e6edf4;border-color:#c8d8e8}.sales-case-pick-number{font-size:12px;font-variant-numeric:tabular-nums;color:#466380;padding-top:2px}.sales-case-arrow{text-align:right}.sales-case-detail{min-width:0;overflow-wrap:anywhere;scroll-margin-block:14px}.sales-case-detail:focus-visible,.sales-case-pick:focus-visible{outline:2px solid #173e70;outline-offset:2px}.sales-case-hero{padding:clamp(15px,2.4vw,27px);background:#f4efe6;border:1px solid #e5dccc;border-radius:9px}.sales-case-sample{display:inline-block;font-weight:700;font-size:12px;color:#173e70;background:#e5e9ef;border-radius:4px;padding:2px 8px}.sales-case-hero h3{margin:8px 0;color:#173e70;font-size:clamp(20px,2.4vw,32px);line-height:1.35}.sales-case-hero p,.sales-case-story p{margin:9px 0 0;color:#343a40;line-height:1.82}.sales-case-meta{display:flex;flex-wrap:wrap;gap:8px 19px;margin:13px 0 0}.sales-case-meta div{display:flex;flex-wrap:wrap;gap:4px 7px;font-size:13px}.sales-case-meta dt,.sales-case-kpis dt{color:#585d64}.sales-case-meta dd,.sales-case-kpis dd{margin:0}.sales-case-meta dd{font-weight:600}.sales-case-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0 22px}.sales-case-kpis>div{padding:11px 12px;background:#fffdf9;border:1px solid #e5ded5;border-radius:7px}.sales-case-kpis dt,.sales-case-kpis dd span{font-size:12px;line-height:1.5}.sales-case-kpis dd strong,.sales-case-kpis dd span{display:block}.sales-case-kpis dd strong{margin:2px 0;color:#173e70;font-size:clamp(17px,2vw,24px);line-height:1.3}.sales-case-timeline h4,.sales-case-story h4{margin:0 0 7px;font-size:16px;color:#173e70}.sales-case-timeline ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px;list-style:none;margin:0;padding:0}.sales-case-timeline li{border-top:2px solid #a0afc0;background:#f7f4ee;padding:9px 10px;border-radius:0 0 6px 6px}.sales-case-timeline li span{font-size:12px;color:#536b85}.sales-case-timeline h5{margin:4px 0;color:#173e70;font-size:14px}.sales-case-timeline li p{font-size:13px;line-height:1.6;margin:0;color:#343a40}.sales-case-story{width:100%;min-width:0;border-bottom:1px solid #e5ded5;padding:15px 0}.sales-case-story>p{text-align:justify;text-align-last:start;text-justify:inter-ideograph;overflow-wrap:anywhere}.sales-case-story:first-of-type{margin-top:5px}@media(max-width:960px){.sales-cases{grid-template-columns:minmax(0,1fr)}}@media(max-width:430px){.sales-case-kpis{grid-template-columns:minmax(0,1fr)}.sales-case-kpis>div{padding:8px 10px}}
+.sales-case-index-list{min-width:0}.sales-case-photo{margin:12px 0 2px;min-width:0}.sales-case-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center;border:1px solid #e5dccc;border-radius:8px;background:#ece8e1}.sales-case-photo figcaption{margin:5px 2px 0;color:#585d64;font-size:12px;line-height:1.5;text-align:right}@media(max-width:960px){.sales-case-index-list{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(155px,48%,224px);gap:6px;overflow-x:auto;padding:2px 2px 5px;scroll-snap-type:x proximity}.sales-case-index-list .sales-case-pick+.sales-case-pick{margin-top:0}.sales-case-index-list .sales-case-pick{height:100%;scroll-snap-align:start}.sales-case-photo img{aspect-ratio:3/2}}
+</style><link rel="stylesheet" href="./home-reference.css?v=2"><link rel="stylesheet" href="./product-parameters.css?v=2"><link rel="stylesheet" href="./product-videos.css?v=2"><link rel="stylesheet" href="./sales-docs.css?v=1"><link rel="stylesheet" href="./wechat-articles.css?v=3"><script src="./wechat-articles.js?v=3"></script><link rel="stylesheet" href="./video-topics.css?v=2"><script src="./video-topics.js?v=2"></script><link rel="stylesheet" href="./industry-insights.css?v=2"><script src="./industry-insights.js?v=3"></script><link rel="stylesheet" href="./media-contacts.css?v=2"><script src="./media-contacts.js?v=2"></script><link rel="stylesheet" href="./industry-exhibitions.css?v=1"><script src="./industry-exhibitions.js?v=1"></script><link rel="stylesheet" href="./activity-plans.css?v=4"><script src="./activity-plans.js?v=5"></script><link rel="stylesheet" href="./company-gallery/gallery.css"><script src="./company-gallery/gallery.js?v=2"></script>
+<link rel="stylesheet" href="./brand-graphics/page.css"><script src="./brand-graphics/page.js?v=4"></script>
+<link rel="stylesheet" href="./event-archive/page.css?v=5"><script src="./event-archive/page.js?v=5"></script>
+</head><body><header><span class="header-spacer" aria-hidden="true"></span><a class="admin-entry" id="admin-login" href="https://shuntian-assets-prototype.artfulhull1.chatgpt.site" target="_blank" rel="noopener noreferrer">打开原站</a></header><section class="hero"><h1>顺天装备知识库</h1><p class="hero-subtitle">汇聚企业、产品、技术、解决方案、行业与市场等核心资料，支持快捷检索与分类浏览，助力高效获取所需知识。</p><form class="search" id="search"><label for="query"><svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg></label><input id="query" placeholder="搜索资料、文档、案例、模板等" autocomplete="off"><button>搜索</button></form></section><div class="layout"><aside><div class="sidebar-title"><span class="sidebar-book" aria-hidden="true"><svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1 6-1 9 1v13c-3-2-6-2-9-1v-13ZM21 5.5c-3-1-6-1-9 1v13c3-2 6-2 9-1v-13Z"/><path d="M6 8c2-.4 3-.2 4 .4M18 8c-2-.4-3-.2-4 .4"/></svg></span> 知识库目录</div><nav id="nav" aria-label="资料分类"></nav></aside><main id="content" aria-live="polite"></main></div><script src="./product-parameters.js?v=4"></script><script src="./product-library.js?v=videos-2"></script><script>
+const groups=[
+['企业与品牌','公司简介|发展历程|业务范围|核心优势|企业愿景|资质荣誉|专利与知识产权'],
+['产品与技术','产品分类|全部产品文档|产品参数查询|高清图片库|视频素材库|应用案例|产品标准资料包|单品介绍|应用场景|技术参数|工艺知识|常见问题|产品图片|产品视频|产品应用案例'],
+['解决方案与案例','行业解决方案|客户需求|项目案例|选型指南|销售常见问题|客户画像|客户案例|投标资料|技术交流资料|竞品分析|报价支持'],
+['品牌传播','新闻稿|宣传册|已发布文章|公众号文章|视频选题|行业观点'],
+['视觉与模板','Logo源文件|VI视觉规范|PPT模板|品牌图形素材|企业形象图库'],
+['行业与市场','政策法规|市场规模数据|行业趋势|技术路线|竞争企业研究'],
+['渠道与活动','媒体联系人|行业展会|活动方案|活动物料|现场照片与视频|客户交流记录|活动复盘'],
+['使用帮助','查找资料|申请权限|反馈问题|维护联系人']].map(([name,items])=>({name,items:items.split('|')}));
+const descriptions={'企业与品牌':'统一企业基础资料和对外品牌口径。','产品与技术':'集中查看产品介绍、技术资料和产品素材。','解决方案与案例':'汇集行业方案、客户需求、项目案例及选型资料。','资质与荣誉':'集中管理企业资质、专利、荣誉和行业参与证明。','品牌传播':'积累传播内容、选题与可复用的文案。','视觉与模板':'查找品牌视觉规范、素材与工作模板。','行业与市场':'收录行业政策、市场与竞争研究资料。','渠道与活动':'整理传播渠道、展会和活动资料。','使用帮助':'了解如何查找资料及联系维护人员。'};
+let current='首页', activeItem='', expandedGroup='';const nav=document.querySelector('#nav'),content=document.querySelector('#content');
+const honors = [
+ {title:'高新技术企业证书',file:'high-tech-2023.jpg',facts:[
+  ['证书编号','GR202344000865'],
+  ['发证日期','2023年12月28日'],
+  ['有效期','三年'],
+  ['批准机关','广东省科学技术厅、广东省财政厅、国家税务总局广东省税务局']
+ ]},
+ {title:'专精特新中小企业',file:'specialized-sme-2024.jpg',facts:[
+  ['颁发单位','广东省工业和信息化厅'],
+  ['有效期','2024年1月6日 至 2027年1月5日']
+ ]},
+ {title:'广东省名优高新技术产品',file:'pem-2025.jpg',facts:[
+  ['获评产品','PEM电解水电堆组装设备'],
+  ['证书编号','20253066'],
+  ['发证日期','2025年12月'],
+  ['有效期','三年'],
+  ['颁发单位','广东省高新技术企业协会']
+ ]},
+ {title:'2024西部氢能创新大赛',award:'成长组三等奖',file:'hydrogen-2024.jpg',facts:[
+  ['颁发单位','中国汽车知识产权运用促进中心'],
+  ['颁发日期','2024年8月']
+ ]},
+ {title:'新能源及新能源汽车成长组',award:'优胜奖',file:'guangzhou-2023.png',facts:[
+  ['赛事名称','第十二届中国创新创业大赛（广东·广州赛区）暨2023年广州科技创新创业大赛常规赛'],
+  ['颁发单位','广州科技创新创业大赛组委会'],
+  ['颁发日期','2024年1月']
+ ]},
+ {title:'2024–2025液流电池年度大奖',award:'产业星辉奖',file:'flow-battery-2025.jpg',facts:[
+  ['颁发单位','全国液流电池产业发展大会组委会'],
+  ['颁发日期','2025年7月24日']
+ ]}
+];
+function honorName(h){return h.title+(h.award||'')}
+function honorsSection(){
+ const section=document.createElement('section');
+ section.className='cert-section patent-section honors-section';
+ section.setAttribute('aria-label','获奖与荣誉');
+ section.innerHTML=`<div class="cert-grid">${honors.map(h=>{
+   const {title,award,file,facts}=h;
+   const label=esc(honorName(h));
+   return `
+   <article class="cert-card">
+    <a href="./honors/${file}" target="_blank" rel="noopener noreferrer" aria-label="在新标签页查看${label}原图">
+     <img src="./honors/thumbs/${file.replace(/\.[^.]+$/,'.webp')}" alt="${label}" loading="lazy" decoding="async">
+    </a>
+    <div class="cert-info">
+     <h3>${esc(title)}${award?`<br>${esc(award)}`:''}</h3>
+     <dl>${facts.map(([label,value])=>`<dt>${esc(label)}</dt><dd>${esc(value)}</dd>`).join('')}</dl>
+    </div>
+   </article>`;
+  }).join('')}</div>`;
+ return section;
+}
+const honorItems=['资质荣誉','企业资质与认证','专利与知识产权','获奖与荣誉','参编行业标准'];function storageGroup(group,category){return group==='企业与品牌'&&honorItems.includes(category)?'资质与荣誉':group}
+const companyDownloadsItem='企业PPT下载';
+const mergedCompanySubitems=['发展历程','企业愿景'];
+const salesGroup='解决方案与案例';
+const competitorGroup='行业与市场',competitorItem='竞争企业研究';
+function isLegacyCompetitorFile(name,item,f){return name===competitorGroup&&item===competitorItem&&(f.group===salesGroup||f.group==='销售与客户')&&f.category==='竞品分析'}
+const salesContentKeys=['客户案例','投标资料','报价支持'];
+const salesPrimary=['销售常见问题','客户案例','投标资料','技术交流资料','报价支持'];
+const salesTechSources=['客户需求','选型指南','客户画像','行业解决方案'];
+const salesLabels={'销售常见问题':'客户常见问题FAQ','竞品分析':'竞品分析资料','客户案例':'客户案例库','投标资料':'投标资料库','报价支持':'报价支持资料'};
+function salesRoute(item){return item==='项目案例'?'客户案例':salesTechSources.includes(item)?'技术交流资料':item}
+const brandGroup='品牌传播';
+const brandPrimary=['公众号文章','视频选题','行业观点'];
+const brandLabels={'公众号文章':'公众号文章库','视频选题':'视频选题库','行业观点':'行业观点库'};
+function productCategoryItems(){return [...productLibraryLinks.map(([key])=>key),'工艺知识','常见问题']}
+function visibleItems(g){if(g.name===brandGroup)return brandPrimary;if(g.name===salesGroup)return salesPrimary;return g.name==='产品与技术'?productCategoryItems():g.name==='企业与品牌'?g.items.filter(item=>item!=='专利与知识产权'&&!mergedCompanySubitems.includes(item)).flatMap(item=>item==='资质荣誉'?[item,companyDownloadsItem]:[item]):g.items}function itemLabel(item,group){if(group===brandGroup)return brandLabels[item]||item;if(group===salesGroup)return salesLabels[salesRoute(item)]||item;return group==='产品与技术'?(productLibraryLinks.find(([key])=>key===item)?.[1]||item):item==='产品分类'?'产品目录':item}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}const iconPaths={
+ '首页':'<path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5M9.5 21v-7h5v7"/>',
+ '企业与品牌':'<path d="M4 21h16M7 21V3h9v18M16 9h3v12M10 7h2M10 11h2M10 15h2M10 19h2"/>',
+ '产品与技术':'<path d="m12 2.5 9 5v10l-9 5-9-5v-10l9-5Z"/><path d="m3 7.5 9 5 9-5M12 12.5v10"/>',
+ '解决方案与案例':'<path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/>',
+ '行业与市场':'<path d="M4 20v-6h3v6H4ZM10.5 20V9h3v11h-3ZM17 20V4h3v16h-3Z"/>',
+ '品牌传播':'<path d="m3 10 12-5v14L3 14v-4ZM15 8l4-2v12l-4-2M7 15l1 5h3l-1-4M21 10v4"/>',
+ '视觉与模板':'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m5 17 5-6 3 3 2-2 4 5M16 8h.01"/>',
+ '使用帮助':'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.9c-1 .8-1.7 1.3-1.7 2.6M12 17h.01"/>',
+ '渠道与活动':'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>',
+ '目录':'<path d="M3 5.5c3-1 6-1 9 1v13c-3-2-6-2-9-1v-13ZM21 5.5c-3-1-6-1-9 1v13c3-2 6-2 9-1v-13Z"/><path d="M6 8c2-.4 3-.2 4 .4M18 8c-2-.4-3-.2-4 .4"/>',
+ '书签':'<path d="M6 3h12v18l-6-4-6 4V3Z"/>',
+ '文档':'<path d="M5 3h9l5 5v13H5V3ZM14 3v5h5M8 12h8M8 16h8"/>',
+ '模板':'<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>',
+ '屏幕':'<rect x="3" y="4" width="18" height="13" rx="1"/><path d="M8 21h8M12 17v4"/>',
+ '搜索':'<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/>'
+};function lineIcon(name){return '<svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(iconPaths[name]||iconPaths['文档'])+'</svg>'}const groupDisplayNames={'企业与品牌':'企业基础资料库','产品与技术':'产品资料库','解决方案与案例':'销售支持资料库','品牌传播':'品牌传播资料库','视觉与模板':'企业视觉资产库','行业与市场':'行业研究资料库','渠道与活动':'媒体与渠道资产库'};function displayGroupName(name){return groupDisplayNames[name]||name}function navLabel(name){return '<span class="nav-label">'+lineIcon(name)+esc(displayGroupName(name))+'</span>'}function fileDownloadHref(id){return '/api/files?id='+encodeURIComponent(id)}function renderNav(){if((['#patents','#honors'].includes(location.hash)&&activeItem!=='资质荣誉')||(location.hash==='#company-downloads'&&activeItem!==companyDownloadsItem)||(location.hash==='#logo-files'&&activeItem!=='Logo源文件'))history.replaceState(history.state,'',location.pathname+location.search);nav.innerHTML=`<button type="button" class="${current==='首页'?'active':''}" data-nav="首页">${navLabel('首页')}<span>›</span></button>`+groups.map(g=>`<button type="button" class="${current===g.name?'active':''}" data-nav="${esc(g.name)}" aria-expanded="${expandedGroup===g.name}">${navLabel(g.name)}<span>${expandedGroup===g.name?'⌄':'›'}</span></button>${expandedGroup===g.name?`<div class="subnav">${g.name==='产品与技术'?productNav():ordinaryNav(g)}</div>`:''}`).join('')}
+function ordinaryNav(g){const buttons=items=>items.map(it=>`<button type="button" class="subitem ${activeItem===it?'subactive':''}" data-open="${esc(g.name)}" data-item="${esc(it)}" ${activeItem===it?'aria-current="page"':''}>${esc(itemLabel(it,g.name))}</button>`).join('');return buttons(visibleItems(g).filter(it=>g.name!=='渠道与活动'||!['现场照片与视频','客户交流记录'].includes(it)));}
+function productNav(){
+ const keys=productCategoryItems();
+ const button=(key,product)=>`<button type="button" class="subitem ${product?'product-subitem ':''}${activeItem===key?'subactive':''}" data-open="产品与技术" data-item="${esc(key)}" ${activeItem===key?'aria-current="page"':''}>${esc(itemLabel(key,'产品与技术'))}</button>`;
+ return '<div class="product-nav-group">'+keys.slice(0,productLibraryLinks.length).map(key=>button(key,true)).join('')+'</div>'+keys.slice(productLibraryLinks.length).map(key=>button(key,false)).join('');
+}
+const homeGroups=[
+ {name:'企业与品牌',description:'了解企业概况、业务布局与核心优势。',icon:'▤',items:[['公司简介','公司简介'],['业务范围','业务范围'],['核心优势','核心优势'],['资质与荣誉',null]]},
+ {name:'产品与技术',description:'查阅产品目录、制造工艺与视频资料。',icon:'⬡',items:[['产品目录','产品分类'],['工艺知识','工艺知识'],['常见问题','常见问题'],['产品视频','视频素材库']]},
+ {name:'解决方案与案例',description:'获取技术交流资料与常见客户问题解答。',icon:'◇',items:[['技术交流资料','技术交流资料'],[salesLabels['销售常见问题'],'销售常见问题']]},
+ {name:'行业与市场',description:'跟踪政策法规、市场数据与技术路线。',icon:'▥',items:[['政策法规','政策法规'],['市场规模数据','市场规模数据'],['行业趋势','行业趋势'],['技术路线','技术路线']]}
+];
+function home(){current='首页';activeItem='';expandedGroup='';renderNav();content.innerHTML=`<div class="home-section-heading home-reference-heading"><h2 class="section-title" id="home-browse-title">按栏目浏览</h2><span>按业务主题快速定位所需资料</span></div><div class="home-directory" role="region" aria-labelledby="home-browse-title">${homeGroups.map(g=>`<section class="home-directory-card"><div class="home-directory-intro"><span class="home-directory-icon" aria-hidden="true">${lineIcon(g.name)}</span><h3>${esc(displayGroupName(g.name))}</h3><p>${esc(g.description)}</p></div><div class="home-directory-links">${g.items.map(([label,item])=>item?`<button type="button" data-open="${esc(g.name)}" data-item="${esc(item)}"><span>${esc(label)}</span><span aria-hidden="true">›</span></button>`:`<button type="button" data-nav="${esc(g.name)}"><span>${esc(label)}</span><span aria-hidden="true">›</span></button>`).join('')}</div></section>`).join('')}</div><div class="home-shortcuts"><strong>${lineIcon('书签')}常用资料</strong><button type="button" data-open="企业与品牌" data-item="公司简介">${lineIcon('文档')}公司介绍</button><button type="button" data-open="产品与技术" data-item="全部产品文档">${lineIcon('解决方案与案例')}产品手册</button><button type="button" data-open="解决方案与案例" data-item="行业解决方案">${lineIcon('模板')}解决方案</button><button type="button" data-open="视觉与模板" data-item="PPT模板">${lineIcon('屏幕')}PPT模板</button></div>`}
+const categoryIconPaths={
+ profile:'<path d="M5 21V4h11v17M3 21h18M16 9h3v12M8 8h2M8 12h2M8 16h2M12 8h1M12 12h1M12 16h1"/>',
+ history:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2M3 4v4h4"/>',
+ scope:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.4 3.5 5.2 3.5 8.5s-1 6.1-3.5 8.5C9.5 18.1 8.5 15.3 8.5 12s1-6.1 3.5-8.5Z"/>',
+ advantage:'<path d="M12 3.5 14.2 8l5 .7-3.6 3.5.8 5-4.4-2.4-4.4 2.4.8-5-3.6-3.5 5-.7L12 3.5Z"/><path d="M8 20.5h8"/>',
+ brand:'<path d="M4 10 16 5v14L4 14v-4ZM16 8l4-2v12l-4-2M7 15l1 5h3l-1-4"/>',
+ certify:'<path d="M6 3h12v13H6zM9 7h6M9 10h6"/><path d="m9 16-1 5 4-2 4 2-1-5M10 13l1.5 1.5L15 11"/>',
+ patent:'<path d="M9 18h6M10 21h4M8.5 14.5a6 6 0 1 1 7 0c-.8.6-1.1 1.1-1.2 2h-4.6c-.1-.9-.4-1.4-1.2-2Z"/>',
+ honor:'<path d="M8 4h8v4c0 3-1.7 5-4 5S8 11 8 8V4ZM8 6H4v1c0 2 1.5 3.5 4 3.5M16 6h4v1c0 2-1.5 3.5-4 3.5M12 13v4M8 20h8M9 17h6"/>',
+ standard:'<path d="M12 3v18M7 6h10M5 21h14M6.5 6 3 12h7L6.5 6ZM17.5 6 14 12h7l-3.5-6Z"/>',
+ catalog:'<rect x="3" y="4" width="8" height="7" rx="1"/><rect x="13" y="4" width="8" height="7" rx="1"/><rect x="3" y="13" width="8" height="7" rx="1"/><rect x="13" y="13" width="8" height="7" rx="1"/>',
+ process:'<circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M5 8v4h7v4M19 8v4h-7"/>',
+ faq:'<circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 0 1 5 0c0 1.4-2.6 2-2.6 3.8M12 16.7h.01"/>',
+ video:'<rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3M8 9l4 3-4 3V9Z"/>',
+ case:'<rect x="3" y="6" width="18" height="14" rx="2"/><path d="M9 6V4h6v2M3 11h18M10 11v2h4v-2"/>',
+ package:'<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3ZM4 7.5l8 4.5 8-4.5M12 12v9"/>',
+ solution:'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/><path d="M7.5 6v3M6 7.5h3"/>',
+ needs:'<path d="M4 5h16v11H9l-5 4V5ZM8 9h8M8 12h5"/>',
+ guide:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/>',
+ users:'<circle cx="9" cy="8" r="3"/><path d="M3.5 19v-1.5a5.5 5.5 0 0 1 11 0V19M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V19"/>',
+ bidding:'<path d="M6 3h9l3 3v15H6zM15 3v4h4M9 11h6M9 15h6"/><path d="m4 9-1 1 1 1"/>',
+ research:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M8 11l1.5 1.5L13 9"/>',
+ price:'<path d="M3.5 12 12 3.5H20V11l-8.5 8.5L3.5 12ZM16.5 7h.01"/>',
+ article:'<rect x="5" y="3" width="14" height="18" rx="1"/><path d="M8 7h8M8 11h8M8 15h8M8 18h5"/>',
+ brochure:'<path d="M3 5c3-1 6-1 9 1v14c-3-2-6-2-9-1V5ZM21 5c-3-1-6-1-9 1v14c3-2 6-2 9-1V5Z"/>',
+ image:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m5 17 5-5 3 3 2-2 4 4"/>',
+ template:'<rect x="3" y="4" width="18" height="15" rx="1"/><path d="M3 8h18M8 8v11M6 6h.01M8 6h.01"/>',
+ trend:'<path d="M4 19h16M5 16l4-4 3 2 6-7M15 7h3v3"/>',
+ market:'<path d="M4 20v-6h3v6H4ZM10.5 20V9h3v11h-3ZM17 20V4h3v16h-3Z"/>',
+ calendar:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 13h3M13 13h3M8 16h3"/>',
+ mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>',
+ folder:'<path d="M3 6h7l2 2h9v11H3V6Z"/>',
+ lock:'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/>',
+ source:'<path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/>',
+ feedback:'<path d="M4 5h16v11H9l-5 4V5ZM8 9h8M8 12h5"/>',
+ contact:'<circle cx="12" cy="8" r="3"/><path d="M5 20v-1.5a7 7 0 0 1 14 0V20M4 5l2-1M20 5l-2-1"/>'
+};
+const categoryIconByLabel={
+ '公司简介':'profile',[companyDownloadsItem]:'folder','发展历程':'history','业务范围':'scope','核心优势':'advantage','企业愿景':'brand','资质荣誉':'certify','企业资质与认证':'certify','专利与知识产权':'patent','获奖与荣誉':'honor','参编行业标准':'standard',
+ '产品分类':'catalog','全部产品文档':'article','产品参数查询':'market','高清图片库':'image','视频素材库':'video','工艺知识':'process','常见问题':'faq','产品视频':'video','产品应用案例':'case','产品标准资料包':'package',
+ '行业解决方案':'solution','客户需求':'needs','项目案例':'case','选型指南':'guide','销售常见问题':'faq','客户画像':'users','客户案例':'case','投标资料':'bidding','技术交流资料':'process','竞品分析':'research','报价支持':'price',
+ '新闻稿':'article','宣传册':'brochure','已发布文章':'article','公众号文章':'article','视频选题':'video','行业观点':'research',
+ 'Logo源文件':'image','品牌图形素材':'image','企业形象图库':'image','VI视觉规范':'standard','PPT模板':'template',
+ '政策法规':'standard','市场规模数据':'market','行业趋势':'trend','技术路线':'process','竞争企业研究':'research',
+ '媒体联系人':'mail','行业展会':'calendar','活动方案':'solution','活动物料':'package','现场照片与视频':'image','客户交流记录':'feedback','活动复盘':'research',
+ '查找资料':'research','申请权限':'lock','反馈问题':'feedback','维护联系人':'contact'
+};
+function categoryIcon(label){const key=categoryIconByLabel[label]||'article';return '<svg class="line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+categoryIconPaths[key]+'</svg>'}
+function category(name){let g=groups.find(x=>x.name===name);if(!g)return home();current=name;activeItem='';expandedGroup=name;renderNav();const cards=items=>`<div class="cards category-grid">${items.map(it=>`<button class="card" data-open="${esc(name)}" data-item="${esc(it)}"><span class="card-icon category-card-icon">${categoryIcon(it)}</span><strong>${esc(itemLabel(it,name))}</strong><small>查看相关资料与说明 →</small></button>`).join('')}</div>`;content.innerHTML=`<div class="subhead"><h2 class="section-title">资料分类</h2></div>${cards(visibleItems(g))}`}
+function detail(name,item){current=name;activeItem=item;expandedGroup=name;renderNav();content.innerHTML=`<button class="back" data-nav="${esc(name)}">← 返回</button><div class="details"><div class="empty"><b>▤</b>暂无资料<br><small>正式接入后可在此查看和下载</small></div><div class="notice">示意页面：真实文件、权限、版本及下载功能将在后续建设阶段接入。</div></div>`}
+function results(q){
+ const term=q.trim().toLowerCase();
+ if(!term){home();return}
+ current='';activeItem='';expandedGroup='';renderNav();
+ const matches=groups.flatMap(g=>(g.name==='产品与技术'?['产品资料库',...productLibraryLinks.map(x=>x[0]),'工艺知识','常见问题']:g.name==='企业与品牌'?[...g.items,companyDownloadsItem]:g.name===salesGroup?[...salesPrimary,'项目案例',...salesTechSources]:g.name===brandGroup?g.items:visibleItems(g)).filter(i=>(i+itemLabel(i,g.name)+g.name+displayGroupName(g.name)+(g.name==='企业与品牌'&&i==='发展历程'?'企业发展历程':'')+(g.name===competitorGroup&&i===competitorItem?'竞品分析资料':'')).toLowerCase().includes(term)).map(i=>({g:g.name,i:g.name==='企业与品牌'&&mergedCompanySubitems.includes(i)?'公司简介':g.name===salesGroup?salesRoute(i):i}))).filter((hit,index,rows)=>rows.findIndex(x=>x.g===hit.g&&x.i===hit.i)===index);
+ const normalize=s=>s.toLowerCase().replace(/\s+/g,'').replace(/[–—]/g,'-');
+ const query=normalize(term);
+ const related={
+  '双极板':[{g:'产品与技术',i:'产品分类',titles:'查看液流电池极板与相关装备'},{g:'产品与技术',i:'全部产品文档',titles:'查看相关产品手册'},{g:'品牌传播',i:'公众号文章',titles:'查看双极板技术文章'}],
+  '膜电极':[{g:'产品与技术',i:'产品分类',titles:'查看膜电极工艺和设备'},{g:'产品与技术',i:'全部产品文档',titles:'查看相关产品手册'},{g:'产品与技术',i:'视频素材库',titles:'查看相关设备视频'}],
+  '资质证书':[{g:'企业与品牌',i:'资质荣誉',titles:'查看企业证书与资质'}]
+ };
+ for(const hit of related[query]||[]){if(!matches.some(x=>x.g===hit.g&&x.i===hit.i))matches.push(hit);}
+ const found=honors.filter(h=>[honorName(h),...h.facts.map(f=>f[1])].some(value=>normalize(value).includes(query)));
+ if(found.length&&!matches.some(x=>x.i==='资质荣誉')){
+  matches.push({g:'企业与品牌',i:'资质荣誉',titles:found.map(honorName).join('、')});
+ }
+ content.innerHTML=`<div class="eyebrow">资料中心 / 搜索</div><h2 class="main-title">搜索结果</h2><p class="intro">关键词：${esc(q)}　·　以下为匹配的资料分类</p>${matches.length?matches.map(x=>`<div class="row"><button data-open="${esc(x.g)}" data-item="${esc(x.i)}">${esc(itemLabel(x.i,x.g))}<small>${esc(displayGroupName(x.g))}${x.titles?' · '+esc(x.titles):''}</small></button><span class="arrow">›</span></div>`).join(''):'<div class="empty"><b>⌕</b>没有找到匹配的分类，请尝试其他关键词</div>'}`;
+}
+nav.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.open)detail(b.dataset.open,b.dataset.item);else if(b.dataset.nav){if(b.dataset.nav==='首页'){if(/^#activity-plans(?:=.*)?$/.test(location.hash))history.replaceState(history.state,'',location.pathname+location.search);home();}else if(expandedGroup===b.dataset.nav){expandedGroup='';renderNav()}else category(b.dataset.nav)}});content.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.nav)category(b.dataset.nav);else if(b.dataset.open)detail(b.dataset.open,b.dataset.item)});document.querySelector('#search').addEventListener('submit',e=>{e.preventDefault();results(document.querySelector('#query').value)});
+if(!['#honors','#patents','#company-downloads','#logo-files'].includes(location.hash))home();
+</script><script>
+let fileRows=[],conversionAvailable=false;
+const oldDetail=detail,oldHome=home;
+async function loadFiles(){return [];}
+function readableSize(n){return n<1024*1024?(n/1024).toFixed(1)+' KB':(n/1024/1024).toFixed(1)+' MB'}
+function rowFile(f,admin=false,staticPdf=""){if(!staticPdf)return '';const filename=f.filename||'PDF';return `<div class="row"><div><div class="file-name">${esc(filename)}</div><div class="item-meta">${readableSize(f.size)}</div></div><div class="file-actions"><a href="${esc(staticPdf)}" target="_blank" rel="noopener noreferrer">预览</a><a href="${esc(staticPdf)}" download="${esc(filename)}">下载</a></div></div>`;}
+function fileList(rows,admin=false){if(!rows.length)return '<div class="empty"><b>▤</b>暂无资料<br><small>此镜像未收录此类文件，请到原站查看</small></div>';const sections=new Map();for(const file of rows){const key=admin?JSON.stringify([file.group,file.category,file.name]):file.name;let section=sections.get(key);if(!section){section={title:file.name||'未命名资料',group:file.group,category:file.category,files:[]};sections.set(key,section)}section.files.push(file)}return Array.from(sections.values(),section=>`<section class="file-section" ${admin?`data-title="${esc(encodeURIComponent(section.files[0].name))}" data-group="${esc(encodeURIComponent(section.group))}" data-category="${esc(encodeURIComponent(section.category))}" data-ids="${esc(encodeURIComponent(JSON.stringify(section.files.map(f=>f.id))))}"`:''}><div class="file-heading"><h3 class="section-title">${esc(section.title)}</h3>${admin?'<button type="button" class="rename-title">修改小标题</button>':''}</div>${admin?`<div class="item-meta">${esc(section.group)} / ${esc(section.category)}</div>`:''}${section.files.map(f=>rowFile(f,admin)).join('')}</section>`).join('')}
+
+detail=function(name,item){oldDetail(name,item);const parent=content.querySelector('.details');const body=document.createElement('div');body.className='page-body';parent.prepend(body);loadDetailText(name,item).then(d=>{if(body.isConnected){let text=d.body;if(name==='产品与技术'&&item==='产品分类'){text=text.replace(/^##[ \t]+顺天装备产品分类（官网目录）[ \t]*\r?\n[\s\S]*?^来源[：:]\s*https?:\/\/www\.cnshuntian\.com\/\s*(?:\r?\n|$)/m,'')}renderPageBody(body,text)}}).catch(()=>{if(body.isConnected){body.textContent='页面文字暂时无法加载';body.classList.add('error-text')}});const area=content.querySelector('.empty');const notice=content.querySelector('.notice');if(notice)notice.remove();if(!area)return;area.outerHTML='<div id="files-in-category" class="empty">正在加载资料…</div>';const target=content.querySelector('#files-in-category');return loadFiles().then(rows=>{if(target.isConnected)target.outerHTML=`<div>${((name==='视觉与模板'&&['Logo源文件','VI视觉规范','品牌图形素材','企业形象图库'].includes(item)||name==='企业与品牌'&&['专利与知识产权','资质荣誉'].includes(item)||name==='使用帮助'||(name==='渠道与活动'&&['媒体联系人','行业展会','活动方案','活动物料','活动复盘'].includes(item))||name===brandGroup&&['公众号文章','视频选题','行业观点'].includes(item)||name==='产品与技术'&&['产品分类','工艺知识','常见问题'].includes(item)||name==='解决方案与案例'&&['技术交流资料','销售常见问题',...salesContentKeys].includes(item)||name==='行业与市场'&&['政策法规','市场规模数据','行业趋势','技术路线',competitorItem].includes(item))&&!rows.some(f=>isLegacyCompetitorFile(name,item,f)||(f.group===name||f.group===storageGroup(name,item))&&(f.category===item||(name===salesGroup&&((item==='客户案例'&&f.category==='项目案例')||(item==='技术交流资料'&&salesTechSources.includes(f.category))))||(item==='资质荣誉'&&['获奖与荣誉','企业资质与认证'].includes(f.category))||(item==='企业愿景'&&f.category==='品牌口径')||(item==='参编行业标准'&&f.category==='行业参与与标准'))))?'':fileList(rows.filter(f=>isLegacyCompetitorFile(name,item,f)||(f.group===name||f.group===storageGroup(name,item))&&(f.category===item||(name===salesGroup&&((item==='客户案例'&&f.category==='项目案例')||(item==='技术交流资料'&&salesTechSources.includes(f.category))))||(item==='资质荣誉'&&['获奖与荣誉','企业资质与认证'].includes(f.category))||(item==='企业愿景'&&f.category==='品牌口径')||(item==='参编行业标准'&&f.category==='行业参与与标准'))))}</div>`;return rows}).catch(e=>{if(target.isConnected)target.textContent=e.message;return []})};
+async function loadDetailText(name,item){
+ if(name===competitorGroup&&item===competitorItem){
+  const results=await Promise.allSettled([loadText(name,item),loadText(salesGroup,'竞品分析')]);
+  const texts=results.map(r=>r.status==='fulfilled'?r.value.body||'':'').filter(s=>s.trim());
+  return {body:[...new Set(texts)].join('\n\n')+(results.some(r=>r.status==='rejected')?(texts.length?'\n\n':'')+'部分页面文字暂时无法加载。':'')};
+ }
+ if(name!==salesGroup||item!=='客户案例')return loadText(name,item);
+ const keys=['客户案例','项目案例'],results=await Promise.allSettled(keys.map(key=>loadText(name,key)));
+ return {body:results.map((r,i)=>r.status==='fulfilled'?(r.value.body?.trim()?'## '+keys[i]+'\n'+r.value.body:''):'## '+keys[i]+'\n页面文字暂时无法加载。').filter(Boolean).join('\n\n')};
+}
+function productHeroImage(p){return (Array.isArray(p.photos)&&p.photos[0])||p.image||''}
+const companyProfileSources=[['公司简介','company-profile-intro'],['发展历程','company-profile-history'],['企业愿景','company-profile-vision']];
+function renderCompanyProfile(name,item){
+ oldDetail(name,'公司简介');
+ const parent=content.querySelector('.details');
+ const slots=companyProfileSources.map(([key,id])=>{
+  const section=document.createElement('section');section.className='page-body';section.id=id;section.tabIndex=-1;section.style.scrollMarginTop='20px';section.textContent='正在加载页面文字…';return [key,section];
+ });
+ parent.replaceChildren(...slots.map(([,section])=>section));
+ const textReady=Promise.all(slots.map(([key,section])=>loadText(name,key).then(data=>{
+  if(section.isConnected)renderPageBody(section,data.body||'## '+key+'\n暂无页面文字。');
+ }).catch(()=>{
+  if(!section.isConnected)return;
+  renderPageBody(section,'## '+key+'\n页面文字暂时无法加载');section.querySelector('.body-text')?.classList.add('error-text');
+ })));
+ if(item==='公司简介')window.scrollTo(0,0);
+ else{
+  const selected=slots.find(([key])=>key===item)?.[1];
+  if(selected)textReady.then(()=>requestAnimationFrame(()=>{if(selected.isConnected){selected.focus({preventScroll:true});selected.scrollIntoView({block:'start'});}}));
+ }
+ return textReady;
+}
+function loadCompanyFiles(name,downloads){
+ const fileCategories=['公司简介','企业宣传PPT','发展历程','企业发展历程','企业愿景','品牌口径'];
+ return loadFiles().then(rows=>{
+  if(downloads.isConnected){downloads.className='';downloads.innerHTML=fileList(rows.filter(file=>file.group===name&&fileCategories.includes(file.category)));}
+  return rows;
+ }).catch(error=>{if(downloads.isConnected)downloads.textContent=error.message;return [];});
+}
+function renderCompanyDownloads(name){
+ oldDetail(name,companyDownloadsItem);
+ if(location.hash!=='#company-downloads')history.replaceState(history.state,'',location.pathname+location.search+'#company-downloads');
+ const parent=content.querySelector('.details');
+ parent.innerHTML='<h2 class="section-title">'+esc(companyDownloadsItem)+'</h2><div class="empty">正在加载资料…</div>';
+ window.scrollTo(0,0);
+ const existing=parent.lastElementChild, extra=document.createElement('section');
+ extra.className='file-section';extra.setAttribute('aria-label','PDF 文件');extra.hidden=true;parent.insertBefore(extra,existing);
+ const originals=loadCompanyFiles(name,existing);
+ const additions=fetch('./company-downloads/new-files.json',{cache:'no-store'}).then(res=>{
+  if(!res.ok)throw Error();return res.json();
+ }).then(rows=>{
+  if(!Array.isArray(rows)||!rows.length||!rows.every(f=>f&&typeof f.filename==='string'&&/\.pdf$/i.test(f.filename)&&typeof f.url==='string'&&/^\.\/company-downloads\/[A-Za-z0-9_-]+\.pdf$/.test(f.url)&&Number.isSafeInteger(f.size)&&f.size>0)||new Set(rows.map(f=>f.url)).size!==rows.length)throw Error();
+  if(!extra.isConnected)return;
+  extra.innerHTML=rows.map(f=>rowFile(f,false,f.url)).join('');extra.hidden=false;
+ }).catch(()=>{if(extra.isConnected){extra.textContent='PDF 文件暂时无法加载，请刷新页面重试。';extra.hidden=false;}});
+ return Promise.all([originals,additions]).then(([rows])=>rows);
+}
+const salesArticleIntro={'行业解决方案':'根据不同产业的生产目标，结合关键工艺与设备，提供从单工位到生产线的方案规划。','客户需求':'按客户生产阶段和工艺问题整理，可用于需求沟通与设备选型。','选型指南':'从产品、工艺和生产目标出发，梳理设备选型所需信息。','销售常见问题':'围绕客户咨询整理参考答复，具体商务与技术条件以项目协议为准。','客户画像':'按业务相关的企业类型整理典型需求，用于客户理解和沟通，不代表具体客户或已发生合作。'};
+function salesArticleMarkup(rows){return rows.map(([title,...lines],i)=>`<article class="knowledge-item"><h3>${i+1}．${esc(title)}</h3>${lines.map(line=>{const k=line.indexOf('：');return k<0?`<p>${esc(line)}</p>`:`<p><strong>${esc(line.slice(0,k+1))}</strong>${esc(line.slice(k+1))}</p>`}).join('')}</article>`).join('')}
+function renderSalesTechSources(parent,openSolutions=false){
+ const container=document.createElement('div'), sourceKeys=['needs','guide','personas','solutions'];
+ const data=fetch('./solutions-needs.json').then(r=>{if(!r.ok)throw Error();return r.json()});
+ parent.querySelector('.page-body').insertAdjacentElement('afterend',container);
+ salesTechSources.forEach((key,i)=>{
+  const section=document.createElement('section');section.className='knowledge-section process-faq';
+  section.innerHTML='<h3 class="section-title">'+esc(key)+'</h3>'+(key==='行业解决方案'?'<p class="knowledge-intro">'+esc(salesArticleIntro[key])+'</p>':'')+'<div class="page-body" hidden></div><div class="knowledge-content">正在加载…</div>';container.append(section);
+  const body=section.querySelector('.page-body'),articles=section.querySelector('.knowledge-content');
+  loadText(salesGroup,key).then(r=>{if(body.isConnected&&r.body?.trim()){body.hidden=false;renderPageBody(body,r.body);}}).catch(()=>{if(body.isConnected){body.hidden=false;body.textContent='页面文字暂时无法加载';}});
+  data.then(rows=>{if(articles.isConnected)articles.innerHTML=salesArticleMarkup(rows[sourceKeys[i]]);}).catch(()=>{if(articles.isConnected)articles.textContent='内容加载失败，请刷新页面重试。';});
+  if(key==='行业解决方案'){
+   section.id='sales-industry-solutions';
+   if(openSolutions)requestAnimationFrame(()=>{if(section.isConnected)section.scrollIntoView({block:'start'});});
+  }
+ });
+}
+function renderSalesSupportContent(parent,item){
+ const view=document.createElement('div');view.className='sales-docs';
+ view.innerHTML='<p class="status-text" role="status">正在加载资料…</p>';
+ parent.querySelector('.page-body').insertAdjacentElement('afterend',view);
+ const validText=x=>typeof x==='string'&&x.trim().length>0;
+ const cells=values=>Array.isArray(values)&&values.length&&values.every(x=>typeof x==='string'||Number.isFinite(x));
+ const pairsOK=values=>Array.isArray(values)&&values.every(v=>Array.isArray(v)&&v.length===2&&v.every(validText));
+ const tableOK=t=>t&&Array.isArray(t.columns)&&t.columns.length&&t.columns.every(validText)&&Array.isArray(t.rows)&&t.rows.length&&t.rows.every(row=>cells(row)&&row.length===t.columns.length);
+ function tableMarkup(t,fallback){
+  const title=validText(t.caption)?t.caption:fallback;
+  const money=label=>/^(单价|小计|含税金额|金额（元）|含税增量|含税合计)$/.test(label);
+  const cell=(v,i)=>'<td'+(money(t.columns[i])?' class="sales-doc-amount"':'')+'>'+esc(v)+'</td>';
+  return '<div class="sales-doc-table" role="region" aria-label="'+esc(title)+'" tabindex="0"><table><caption>'+esc(title)+'</caption><thead><tr>'+t.columns.map(x=>'<th scope="col"'+(money(x)?' class="sales-doc-amount"':'')+'>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(row=>'<tr'+(row[0]==='合计'?' class="sales-doc-total"':'')+'>'+row.map(cell).join('')+'</tr>').join('')+'</tbody></table></div>';
+ }
+ fetch('./sales-support-content.json?format=docs-2').then(res=>{if(!res.ok)throw Error();return res.json();}).then(all=>{
+  if(!view.isConnected)return;
+  const docs=all?.[item];
+  if(!Array.isArray(docs)||!docs.length||!docs.every(d=>d&&typeof d.id==='string'&&/^[a-z0-9-]+$/.test(d.id)&&validText(d.title)&&validText(d.type)&&validText(d.navTitle)&&validText(d.kind)&&pairsOK(d.meta)&&pairsOK(d.highlights)&&Array.isArray(d.sections)&&d.sections.length&&d.sections.every(sec=>sec&&validText(sec.title)&&(sec.paragraphs===undefined||(Array.isArray(sec.paragraphs)&&sec.paragraphs.every(validText)))&&(sec.tables===undefined||(Array.isArray(sec.tables)&&sec.tables.every(tableOK)))))||new Set(docs.map(d=>d.id)).size!==docs.length)throw Error();
+  view.innerHTML='<div class="sales-doc-directory"><div class="sales-doc-directory-head"><h3>文档目录</h3><span>'+docs.length+' 份资料</span></div><div class="sales-doc-picks" role="group" aria-label="选择文档">'+docs.map((d,i)=>'<button type="button" class="sales-doc-pick" data-doc="'+esc(d.id)+'" aria-controls="sales-doc-current" aria-pressed="false"><span class="sales-doc-pick-kind">'+String(i+1).padStart(2,'0')+' <span>'+esc(d.kind)+'</span></span><strong>'+esc(d.navTitle)+'</strong></button>').join('')+'</div></div><article class="sales-doc" id="sales-doc-current" aria-labelledby="sales-doc-title" tabindex="-1"></article>';
+  const panel=view.querySelector('.sales-doc');
+  const cleanTitle=title=>title.replace(/^(?:第[一二三四五六七八九十]+章\s*|[一二三四五六七八九十]+、\s*|\d{2}\s+)/,'');
+  const pairList=(values,cl)=>values.length?'<dl class="'+cl+'">'+values.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>':'';
+  function show(d,focus){
+   view.querySelectorAll('button[data-doc]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.doc===d.id)));
+   panel.innerHTML='<div class="sales-doc-head"><span class="sales-doc-type">'+esc(d.type)+'</span><h3 id="sales-doc-title">'+esc(d.title)+'</h3>'+(validText(d.intro)?'<p class="sales-doc-intro">'+esc(d.intro)+'</p>':'')+pairList(d.highlights,'sales-doc-highlights')+pairList(d.meta,'sales-doc-meta')+'</div><div class="sales-doc-body"><nav class="sales-doc-outline" aria-label="本文目录"><p>本文目录</p><ol>'+d.sections.map((sec,i)=>'<li><a href="#sales-doc-'+d.id+'-'+i+'" data-doc-section="'+i+'">'+esc(cleanTitle(sec.title))+'</a></li>').join('')+'</ol></nav><div class="sales-doc-chapters">'+d.sections.map((sec,i)=>'<section class="sales-doc-section" id="sales-doc-'+d.id+'-'+i+'" tabindex="-1" aria-labelledby="sales-doc-heading-'+i+'"><h4 id="sales-doc-heading-'+i+'"><span>'+String(i+1).padStart(2,'0')+'</span>'+esc(cleanTitle(sec.title))+'</h4>'+(sec.paragraphs||[]).map(x=>'<p>'+esc(x)+'</p>').join('')+(sec.tables||[]).map((t,j)=>tableMarkup(t,sec.title+'（表 '+(j+1)+'）')).join('')+'</section>').join('')+'</div></div>';
+   if(focus){panel.focus({preventScroll:true});if(panel.getBoundingClientRect().top>window.innerHeight*0.64)panel.scrollIntoView({block:'start'});}
+  }
+  view.addEventListener('click',e=>{
+   const button=e.target.closest('button[data-doc]');
+   if(button){const d=docs.find(x=>x.id===button.dataset.doc);if(d&&button.getAttribute('aria-pressed')!=='true')show(d,true);return;}
+   const link=e.target.closest('a[data-doc-section]');
+   if(!link)return;
+   const target=panel.querySelector(link.getAttribute('href'));
+   if(target){e.preventDefault();target.focus({preventScroll:true});target.scrollIntoView({block:'start'});}
+  });
+  show(docs[0],false);
+ }).catch(()=>{if(view.isConnected)view.innerHTML='<p class="status-text error-text" role="status">资料暂时无法加载，请刷新页面重试。</p>';});
+}
+function renderSalesClientCases(parent){
+ const root=document.createElement('div');root.className='sales-cases';
+ root.innerHTML='<p class="status-text" role="status">正在加载案例…</p>';
+ parent.querySelector('.page-body').insertAdjacentElement('afterend',root);
+ const text=x=>typeof x==='string'&&x.trim().length>0;
+ const ok=d=>d&&typeof d.id==='string'&&/^[a-z0-9-]+$/.test(d.id)&&text(d.title)&&text(d.summary)&&d.photo&&text(d.photo.alt)&&['./sales-case-photos/'+d.id+'.webp','./sales-case-photos/'+d.id+'.jpg'].includes(d.photo.url)&&Array.isArray(d.meta)&&d.meta.length&&d.meta.every(x=>Array.isArray(x)&&x.length===2&&x.every(text))&&Array.isArray(d.outcomes)&&d.outcomes.length===3&&d.outcomes.every(x=>x&&text(x.label)&&text(x.value)&&(!x.note||text(x.note)))&&Array.isArray(d.sections)&&d.sections.length&&d.sections.every(x=>x&&text(x.title)&&Array.isArray(x.paragraphs)&&x.paragraphs.length&&x.paragraphs.every(text))&&Array.isArray(d.timeline)&&d.timeline.length&&d.timeline.every(x=>x&&text(x.label)&&text(x.title)&&text(x.body));
+ fetch('./sales-client-cases.json?v=cases-3').then(res=>{if(!res.ok)throw Error();return res.json()}).then(rows=>{
+  if(!root.isConnected)return;
+  if(!Array.isArray(rows)||!rows.length||!rows.every(ok)||new Set(rows.map(d=>d.id)).size!==rows.length)throw Error();
+  root.innerHTML='<div class="sales-case-index" role="navigation" aria-label="案例目录"><p class="sales-case-index-title">案例目录</p><div class="sales-case-index-list">'+rows.map((d,i)=>'<button type="button" class="sales-case-pick" data-case="'+d.id+'" aria-controls="sales-case-detail" aria-pressed="false"><span class="sales-case-pick-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+esc(d.title)+'</strong><span aria-hidden="true" class="sales-case-arrow">›</span></button>').join('')+'</div></div><article class="sales-case-detail" id="sales-case-detail" aria-labelledby="sales-case-title" tabindex="-1"></article>';
+  const panel=root.querySelector('.sales-case-detail'),index=root.querySelector('.sales-case-index');
+  function show(d,focus){
+   index.querySelectorAll('button[data-case]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.case===d.id)));
+   const metadata='<dl class="sales-case-meta">'+d.meta.map(([key,value])=>'<div><dt>'+esc(key)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>';
+   const stats='<dl class="sales-case-kpis" aria-label="关键成果">'+d.outcomes.map(o=>'<div><dt>'+esc(o.label)+'</dt><dd><strong>'+esc(o.value)+'</strong>'+(o.note?'<span>'+esc(o.note)+'</span>':'')+'</dd></div>').join('')+'</dl>';
+   const stages='<section class="sales-case-timeline"><h4>项目进程</h4><ol>'+d.timeline.map(t=>'<li><span>'+esc(t.label)+'</span><h5>'+esc(t.title)+'</h5><p>'+esc(t.body)+'</p></li>').join('')+'</ol></section>';
+   const narrative=d.sections.map(s=>'<section class="sales-case-story"><h4>'+esc(s.title)+'</h4>'+s.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</section>').join('');
+   const photo='<figure class="sales-case-photo"><img src="'+esc(d.photo.url)+'" alt="'+esc(d.photo.alt)+'" decoding="async"><figcaption>场景示意图</figcaption></figure>';
+   panel.innerHTML='<div class="sales-case-hero"><h3 id="sales-case-title">'+esc(d.title)+'</h3><p>'+esc(d.summary)+'</p>'+metadata+'</div>'+photo+stats+stages+narrative;
+   if(focus){panel.focus({preventScroll:true});panel.scrollIntoView({block:'nearest'});}
+  }
+  index.addEventListener('click',event=>{const trigger=event.target.closest('button[data-case]');const selected=trigger&&rows.find(d=>d.id===trigger.dataset.case);if(selected)show(selected,true);});
+  show(rows[0],false);
+ }).catch(()=>{if(root.isConnected)root.innerHTML='<p class="status-text error-text" role="status">案例暂时无法加载，请刷新页面重试。</p>';});
+}
+function renderLogoSource(parent){
+ if(location.hash!=='#logo-files')history.replaceState(history.state,'',location.pathname+location.search+'#logo-files');
+ const section=document.createElement('section');
+ section.className='file-section';
+ section.innerHTML=`<div class="file-heading"><h2 class="section-title">顺天装备 Logo</h2></div>
+ <figure style="max-width:660px;margin:0 0 14px;padding:clamp(14px,3vw,30px);background:#fffdf9;border:1px solid #e4d9c8;border-radius:10px">
+  <img src="./brand-assets/shuntian-logo.png" alt="顺天装备 Logo" width="2048" height="632" style="display:block;width:100%;height:auto">
+ </figure>
+ <div class="row"><div><div class="file-name">顺天装备logo.cdr</div><div class="item-meta">CorelDRAW 可编辑源文件</div></div><div class="file-actions"><a href="./brand-assets/shuntian-logo.cdr" download="顺天装备logo.cdr">下载 CDR</a></div></div>
+ <div class="row"><div><div class="file-name">顺天装备logo.png</div><div class="item-meta">透明背景 · 2048 × 632</div></div><div class="file-actions"><a href="./brand-assets/shuntian-logo.png" target="_blank" rel="noopener">预览 PNG</a><a href="./brand-assets/shuntian-logo.png" download="顺天装备logo.png">下载 PNG</a></div></div>`;
+ parent.insertBefore(section,parent.querySelector('#files-in-category')||null);
+ window.scrollTo(0,0);
+}
+function renderPptTemplate(parent){
+ const section=document.createElement('section');section.className='file-section';
+ section.innerHTML='<h2 class="section-title">PPT模板</h2><div class="row"><div><div class="file-name">顺天装备PPT模版</div><div class="item-meta">PPTX · 29 页 · 由原站提供下载</div></div><div class="file-actions"><a href="https://shuntian-assets-prototype.artfulhull1.chatgpt.site/#ppt-template" target="_blank" rel="noopener noreferrer">到原站下载</a></div></div>';
+ parent.insertBefore(section,parent.querySelector('#files-in-category')||null);
+}
+function renderVisualIdentityManual(parent){
+ const section=document.createElement('section');
+ section.className='file-section';
+ section.innerHTML=`<div class="file-heading"><h2 class="section-title">VI视觉规范</h2></div>
+ <div class="row"><div><div class="file-name">顺天装备品牌及视觉识别手册</div><div class="item-meta">V1.6.4 讨论稿 · PDF · 67 页</div></div>
+ <div class="file-actions"><a href="./brand-assets/shuntian-vi-manual-v1.6.4.pdf" target="_blank" rel="noopener">预览 PDF</a></div></div>`;
+ parent.insertBefore(section,parent.querySelector('#files-in-category')||null);
+ window.scrollTo(0,0);
+}
+const baseDetail=detail;
+detail=function(name,item){
+ if(name==='产品与技术'&&['应用案例','产品应用案例'].includes(item))item='产品分类';
+ if(name==='企业与品牌'&&item===companyDownloadsItem)return renderCompanyDownloads(name);
+ if(name==='企业与品牌'&&companyProfileSources.some(([key])=>key===item))return renderCompanyProfile(name,item);
+ if(name===salesGroup&&item==='竞品分析'){name=competitorGroup;item=competitorItem;}
+ const openSolutions=name===salesGroup&&item==='行业解决方案';
+ if(name===salesGroup)item=salesRoute(item);
+ const openPatents=name==='企业与品牌'&&item==='专利与知识产权';
+ if(openPatents)item='资质荣誉';
+ const categoryFiles=baseDetail(name,item);
+ if(name==='视觉与模板'&&item==='Logo源文件')renderLogoSource(content.querySelector('.details'));
+ if(name==='视觉与模板'&&item==='PPT模板')renderPptTemplate(content.querySelector('.details'));
+ if(name==='视觉与模板'&&item==='VI视觉规范')renderVisualIdentityManual(content.querySelector('.details'));
+ if(name==='视觉与模板'&&item==='品牌图形素材')renderBrandGraphics(content.querySelector('.details'));
+ if(name==='视觉与模板'&&item==='企业形象图库')renderCompanyGallery(content.querySelector('.details'));
+ if(name===salesGroup&&item==='客户案例')renderSalesClientCases(content.querySelector('.details'));
+ else if(name===salesGroup&&salesContentKeys.includes(item))renderSalesSupportContent(content.querySelector('.details'),item);
+ if(name===salesGroup&&item==='技术交流资料')renderSalesTechSources(content.querySelector('.details'),openSolutions);
+ if((name===salesGroup&&['客户案例','投标资料','报价支持'].includes(item))||(name===brandGroup&&brandPrimary.includes(item))){
+  const heading=document.createElement('h2');heading.className='section-title';heading.textContent=itemLabel(item,name);content.querySelector('.details').prepend(heading);
+ }
+ if(name===brandGroup&&item==='公众号文章')renderWechatArticles(content.querySelector('.details'));
+ if(name===brandGroup&&item==='视频选题')renderVideoTopics(content.querySelector('.details'));
+ if(name===brandGroup&&item==='行业观点')renderIndustryInsights(content.querySelector('.details'));
+ if(name==='渠道与活动'&&item==='媒体联系人')renderMediaContacts(content.querySelector('.details'));
+ if(name==='渠道与活动'&&item==='行业展会')renderIndustryExhibitions(content.querySelector('.details'));
+ if(name==='渠道与活动'&&item==='活动方案')renderActivityPlans(content.querySelector('.details'));
+ if(name==='渠道与活动'&&item==='活动物料')renderEventArchive(content.querySelector('.details'),'materials');
+ if(name==='渠道与活动'&&item==='活动复盘')renderEventArchive(content.querySelector('.details'),'reviews');
+ if(name==='产品与技术'&&productLibraryPages.includes(item)){renderProductLibrary(item);return}
+ if(name==='行业与市场'&&item==='竞争企业研究')content.querySelector('.details')?.classList.add('market-research-page');
+ if(name==='使用帮助'&&['查找资料','申请权限','反馈问题','维护联系人'].includes(item)){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='knowledge-section process-faq';box.innerHTML='<h2 class="section-title">'+esc(item)+'</h2><p class="knowledge-intro">帮助您查找和使用顺天装备知识库的资料。</p><div class="knowledge-content">正在加载…</div>';parent.prepend(box);
+  fetch('./usage-help.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(!box.isConnected)return;box.querySelector('.knowledge-content').innerHTML=d[item].map(([title,body],i)=>`<article class="knowledge-item"><h3>${i+1}．${esc(title)}</h3><p>${esc(body)}</p></article>`).join('')}).catch(()=>{if(box.isConnected)box.querySelector('.knowledge-content').textContent='内容加载失败，请刷新页面重试。'});return;
+ }
+ if(name==='行业与市场'&&item==='市场规模数据'){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='policy-library';box.innerHTML='<section class="market-overview" aria-labelledby="market-overview-title"><h2 class="section-title" id="market-overview-title">市场规模数据总览</h2><div class="market-overview-content" aria-live="polite">正在加载…</div></section><div class="market-list"></div><p class="policy-intro">使用说明：装机容量、订单、出货规模和整车保有量分别反映不同环节，不能直接换算为生产装备采购金额。预测基于研究机构当时的假设，实际发展可能有所变化。</p>';parent.prepend(box);
+  const overview=box.querySelector('.market-overview-content'),target=box.querySelector('.market-list');
+  overview.addEventListener('click',e=>{
+   const link=e.target.closest('a[data-market-entry]');
+   if(!link||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+   const entry=document.getElementById(link.dataset.marketEntry);if(!entry)return;
+   e.preventDefault();entry.focus({preventScroll:true});entry.scrollIntoView({block:'start'});
+  });
+  fetch('./market-size-data.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{
+   if(!box.isConnected)return;
+   if(!rows.length){overview.textContent='暂无市场数据。';return;}
+   overview.innerHTML=`<p class="market-overview-hint" id="market-overview-hint">可横向滑动查看全部列。</p><div class="market-overview-scroll" tabindex="0" role="region" aria-labelledby="market-overview-title"><table class="market-overview-table" aria-labelledby="market-overview-title"><thead><tr>${['领域','指标','统计周期','地区','规模 / 数值','数据类型'].map(label=>`<th scope="col">${label}</th>`).join('')}</tr></thead><tbody>${rows.map((p,i)=>`<tr><td>${esc(p.group)}</td><th scope="row"><a href="#market-entry-${i+1}" data-market-entry="market-entry-${i+1}">${esc(p.title)}</a></th><td>${esc(p.period)}</td><td>${esc(p.region)}</td><td class="market-overview-value">${esc(p.metric)}</td><td><span class="market-overview-type" data-kind="${esc(p.kind)}">${esc(p.kind)}</span></td></tr>`).join('')}</tbody></table></div>`;
+   target.innerHTML=rows.map((p,i)=>`<article class="policy-item market-entry" id="market-entry-${i+1}" tabindex="-1" aria-labelledby="market-entry-title-${i+1}"><div class="policy-meta"><span>${esc(p.group)}</span><span>${esc(p.kind)}</span><span>${esc(p.period)}</span></div><h3 id="market-entry-title-${i+1}">${esc(p.title)}</h3><p class="market-metric">${esc(p.metric)}</p><p><b>数据说明：</b>${esc(p.detail)}</p><p><b>统计地区：</b>${esc(p.region)}</p><p><b>指标、单位与关键假设：</b>${esc(p.measurement)}</p><p><b>统计口径：</b>${esc(p.scope)}</p><p><b>来源发布时间：</b>${esc(p.sourceDate)}</p><p><b>资料核对日期：</b>${esc(p.checkedDate)}</p><p><b>业务关联（分析判断）：</b>${esc(p.business)}</p><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">查看来源：${esc(p.source)}</a></article>`).join('');
+  }).catch(()=>{if(box.isConnected)overview.textContent='市场数据加载失败，请刷新页面重试。'});return;
+ }
+ if(name==='行业与市场'&&item==='行业趋势'){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='policy-library';box.innerHTML='<h2 class="section-title">行业趋势</h2><div class="trend-list">正在加载…</div><p class="policy-intro">业务关联为基于顺天产品范围的分析，不代表已经获得相关项目或订单；市场预测与政策目标不等同于已实现数据。</p>';parent.prepend(box);
+  fetch('./industry-trends.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{if(!box.isConnected)return;const target=box.querySelector('.trend-list');target.innerHTML=rows.length?rows.map(p=>`<article class="policy-item"><div class="policy-meta"><span>${esc(p.group)}</span></div><h3>${esc(p.title)}</h3>${p.evidenceParts.map(e=>`<p><b>${esc(e[0])}：</b>${esc(e[1])}</p>`).join('')}<p><b>行业解读（分析判断）：</b>${esc(p.analysis)}</p><p><b>业务关联（分析判断）：</b>${esc(p.business)}</p><div class="trend-sources"><b>参考资料：</b>${p.sources.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a>`).join('　')}</div></article>`).join(''):'<p>暂无行业趋势资料。</p>';renderResearchOverview(box,target,'industry-trends','行业趋势',["趋势判断", "主要依据", "行业解读"],rows.map(p=>[p.group,p.title,p.evidenceParts.map(e=>e[0]).join("、"),p.analysis]))}).catch(()=>{if(box.isConnected)box.querySelector('.trend-list').textContent='行业趋势加载失败，请刷新页面重试。'});return;
+ }
+ if(name==='行业与市场'&&item==='技术路线'){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='policy-library';box.innerHTML='<h2 class="section-title">技术路线</h2><div class="route-list">正在加载…</div>';parent.prepend(box);
+  fetch('./technology-routes.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{if(!box.isConnected)return;const target=box.querySelector('.route-list');target.innerHTML=rows.length?rows.map(p=>`<article class="policy-item"><div class="policy-meta"><span>${esc(p.group)}</span></div><h3>${esc(p.title)}</h3><p><b>基本原理（资料整理）：</b>${esc(p.principle)}</p><p class="route-flow"><b>典型工艺（示意）：</b>${esc(p.flow)}</p><p><b>关键关注点（分析判断）：</b>${esc(p.focus)}</p><p><b>顺天对应产品（业务关联）：</b>${esc(p.equipment)}</p><div class="trend-sources"><b>参考资料：</b>${p.sources.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener noreferrer">${esc(s[0])}</a>`).join('　')}</div></article>`).join(''):'<p>暂无技术路线资料。</p>';renderResearchOverview(box,target,'technology-routes','技术路线',["技术路线", "典型工艺流程"],rows.map(p=>[p.group,p.title,p.flow]))}).catch(()=>{if(box.isConnected)box.querySelector('.route-list').textContent='技术路线加载失败，请刷新页面重试。'});return;
+ }
+ if(name==='行业与市场'&&item==='政策法规'){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='policy-library policy-page';box.innerHTML='<h2 class="section-title">政策法规</h2><div class="policy-list">正在加载…</div>';parent.prepend(box);
+  fetch('./policies-2024-2026.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{if(!box.isConnected)return;const target=box.querySelector('.policy-list');target.innerHTML=rows.length?rows.map(p=>`<article class="policy-item"><div class="policy-meta"><span>${esc(p.topic)}</span><span>${esc(p.type)}</span><span>${esc(p.dateLabel)}：${esc(p.date)}</span></div><h3>${esc(p.title)}</h3><p><b>发布部门：</b>${esc(p.issuer)}</p><p><b>文件编号：</b>${esc(p.number)}</p><p><b>政策内容：</b>${esc(p.summary)}</p>${p.target?`<p><b>政策目标：</b>${esc(p.target)}</p>`:''}<p><b>适用范围：</b>${esc(p.scope)}</p><p><b>业务关联（分析判断）：</b>${esc(p.relevance.replace(/^业务关联：/,''))}</p><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">查看政府原文</a></article>`).join(''):'<p>暂无政策资料。</p>';renderResearchOverview(box,target,'policy-regulations','政策法规',["文件名称", "类型", "发布部门", "文件日期"],rows.map(p=>[p.topic,p.title,p.type,p.issuer,p.dateLabel+"："+p.date]))}).catch(()=>{if(box.isConnected)box.querySelector('.policy-list').textContent='政策资料加载失败，请刷新页面重试。'});return;
+ }
+ if(name===salesGroup&&item==='销售常见问题'){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='knowledge-section process-faq';box.innerHTML='<h2 class="section-title">'+esc(itemLabel(item,name))+'</h2>'+'<div class="knowledge-content">正在加载…</div>';parent.prepend(box);
+  fetch('./solutions-needs.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(!box.isConnected)return;const rows=d.sales;box.querySelector('.knowledge-content').innerHTML=salesArticleMarkup(rows)}).catch(()=>{if(box.isConnected)box.querySelector('.knowledge-content').textContent='内容加载失败，请刷新页面重试。'});return;
+ }
+ if(name==='产品与技术'&&(item==='工艺知识'||item==='常见问题')){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='knowledge-section process-faq';box.innerHTML='<h2 class="section-title">'+(item==='工艺知识'?'产品工艺知识':'产品与设备常见问题')+'</h2><div class="knowledge-content">正在加载…</div>';parent.prepend(box);
+  fetch('./process-faq.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(!box.isConnected)return;const rows=item==='工艺知识'?d.process:d.faq;box.querySelector('.knowledge-content').innerHTML=rows.map(([title,body],i)=>`<article class="knowledge-item"><h3>${i+1}．${esc(title)}</h3><p>${esc(body)}</p></article>`).join('')}).catch(()=>{if(box.isConnected)box.querySelector('.knowledge-content').textContent='内容加载失败，请刷新页面重试。'});return;
+ }
+ const competitorLogos={'先导智能':['lead.png','先导智能'],'先导智能 / 氢导智能':['lead.png','先导智能'],'中科摩通':['casmt.png','中科摩通','dark'],'世椿新能源':['second.png','世椿智能'],'魔方氢能源':['cube.png','魔方氢能源'],'大连融科':['rongke.png','融科储能','dark'],'纬景储能':['weview.svg','纬景储能','dark'],'北京普能':['vrb.png','北京普能'],'上海电气储能':['shanghai.jpg','上海电气集团'],'星辰新能':['sne.webp','星辰新能'],'利元亨':['lyric.jpg','利元亨'],'金辰股份':['jinchen.png','金辰股份','dark'],'科威尔':['kewell.png','科威尔'],'亿华通':['sinohytec.png','亿华通','dark'],'重塑能源':['refire.png','重塑能源','dark'],'国鸿氢能':['sinosynergy.png','国鸿氢能'],'未势能源':['ftxt.png','未势能源'],'先特智能':['cemt.png','先特智能'],'捷氢科技':['shpt.png','捷氢科技']};
+ if(name===competitorGroup&&item===competitorItem){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='competitor-research';box.innerHTML='<h2 class="section-title">竞争企业研究</h2><div class="research-content">正在加载企业资料…</div>';parent.prepend(box);
+  fetch('./competitor-research.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{if(!box.isConnected)return;const target=box.querySelector('.research-content');target.innerHTML=['液流储能','氢燃料电池'].map(ind=>`<h3 class="section-title">${ind==='液流储能'?'储能液流电池行业':'氢能燃料电池行业'}</h3><div class="research-grid">${rows.filter(x=>x[0]===ind).map(x=>`<article class="research-card"><div class="research-card-head"><div class="research-card-meta"><span class="research-tag">${esc(x[1])}</span><h4>${esc(x[2])}</h4></div>${competitorLogos[x[2]]?`<div class="research-logo ${competitorLogos[x[2]][2]||''}"><img src="./company-logos/${esc(competitorLogos[x[2]][0])}" alt="${esc(competitorLogos[x[2]][1])}标识" width="126" height="50" decoding="async"></div>`:''}</div><p><b>业务介绍：</b>${esc(x[3])}</p><p><b>与顺天装备的关联：</b>${esc(x[4])}</p><a class="research-open" href="#competitor=${encodeURIComponent(x[0]+'|'+x[2])}">查看详细分析 →</a><br><a href="${esc(x[5])}" target="_blank" rel="noopener noreferrer">查看资料来源 ↗</a></article>`).join('')}</div>`).join('')}).catch(()=>{if(box.isConnected)box.querySelector('.research-content').textContent='企业资料加载失败，请刷新后重试。'});return;
+ }
+ function companyPatentsSection(){
+  const patents=[
+   ["电堆组装用卧式压力机","ZL 2021 1 1179726.2","CN 114171768 B","2021-10-11","2024-04-09"],
+   ["一种电堆组装用限位工装","ZL 2023 1 0969821.5","CN 116722191 B","2023-08-03","2023-12-05"],
+   ["一种冷模压装成型装置及其热冷模压装生产线","ZL 2023 1 0431104.7","CN 116175940 B","2023-04-21","2023-07-25"],
+   ["一种基于真空静电复合吸盘的机械手、机器人及其吸持转运方法","ZL 2023 1 0420826.2","CN 116141362 B","2023-04-19","2023-07-18"],
+   ["一种电堆压装打包机","ZL 2021 1 1125516.5","CN 113782800 B","2021-09-26","2023-05-16"],
+   ["一种拉杆固定锁紧装置及固定锁紧方法","ZL 2021 1 1179648.6","CN 114046299 B","2021-10-11","2023-05-12"]
+  ];
+  const section=document.createElement('section');
+  section.className='cert-section patent-section';
+  section.innerHTML=`<h3 class="section-title">发明专利</h3>
+   <div class="cert-grid">${patents.map(([title,number,publication,applied,granted])=>{
+    const image='./patents/'+publication.replaceAll(' ','').toLowerCase()+'.jpg';
+    return `<article class="cert-card">
+     <a href="${image}" target="_blank" rel="noopener noreferrer" aria-label="在新标签页查看《${esc(title)}》证书首页原图">
+      <img src="${image.replace('./patents/','./patents/thumbs/').replace(/\.jpg$/,'.webp')}" alt="《${esc(title)}》发明专利证书首页" loading="lazy" decoding="async">
+     </a>
+     <div class="cert-info">
+      <h3>${esc(title)}</h3>
+      <dl>
+       <dt>专利号</dt><dd>${number}</dd>
+       <dt>授权公告号</dt><dd>${publication}</dd>
+       <dt>申请日</dt><dd>${applied}</dd>
+       <dt>授权公告日</dt><dd>${granted}</dd>
+      </dl>
+     </div>
+    </article>`;
+   }).join('')}</div>`;
+  const utilities=[["一种用于冷热压机的物料填取装置","ZL 2024 2 1497696.9","CN 222987673 U","2024-06-27","2025-06-17","./patents/utility-202421497696.jpg"],["一种伺服压力机用电缸","ZL 2022 2 0829196.5","./patents/utility-202220829196.jpg"],["一种电堆打包用钢带剪切折弯机","ZL 2021 2 2324652.9","./patents/utility-202122324652.jpg"],["一种电堆打包用折弯拉紧装置","ZL 2021 2 2324510.2","./patents/utility-202122324510.jpg"],["一种电堆组装伺服压机用工作台","ZL 2022 2 0265528.1","CN 216928655 U","2022-02-07","2022-07-08","./patents/utility-202220265528.jpg"],["一种电堆组装伺服压机用压装结构","ZL 2022 2 0252599.8","CN 217452853 U","2022-02-07","2022-09-20","./patents/utility-202220252599.jpg"],["一种角度可调的电堆压装打包机","ZL 2021 2 2324656.7","CN 216015439 U","2021-09-26","2022-03-11","./patents/utility-202122324656.jpg"],["一种冷热压一体机","ZL 2024 2 1968978.2","CN 223030434 U","2024-08-14","2025-06-27","./patents/utility-202421968978.jpg"],["一种热压成型机用加热板及其加热装置","ZL 2021 2 3041379.5","CN 216544693 U","2021-12-06","2022-05-17","./patents/utility-202123041379.jpg"],["一种石墨极板成型模具的冷却系统","ZL 2024 2 2971405.1","CN 223419915 U","2024-12-03","2025-10-10","./patents/utility-202422971405.jpg"],["一种液流电池储液罐自动安装设备","ZL 2024 2 0476507.3","CN 222029118 U","2024-03-12","2024-11-19","./patents/utility-202420476507.jpg"],["一种用于自动拆装集装箱盖板设备的自动抓取装置","ZL 2024 2 0570287.0","CN 222137951 U","2024-03-22","2024-12-10","./patents/utility-202420570287.jpg"],["一种真空热压成型机","ZL 2023 2 0882441.3","CN 219405379 U","2023-04-19","2023-07-25","./patents/utility-202320882441.jpg"],["一种WIFI性能自动化吸盘测试平台","ZL 2025 2 0898601.2","CN 224190144 U","2025-05-08","2026-05-01","./patents/utility-202520898601.jpg"]];
+  const utilitySection=document.createElement('section');
+  utilitySection.className='cert-section patent-section';
+  utilitySection.innerHTML=`<h3 class="section-title">实用新型专利</h3><div class="cert-grid">${utilities.map(row=>{
+   const [title,number]=row, image=row[row.length-1];
+   const publication=row.length>3?row[2]:'', applied=row.length>4?row[3]:'', granted=row.length>5?row[4]:'';
+   return `<article class="cert-card"><a href="${image}" target="_blank" rel="noopener noreferrer" aria-label="在新标签页查看《${esc(title)}》证书原图"><img src="${image.replace('./patents/','./patents/thumbs/').replace(/\.jpg$/,'.webp')}" alt="《${esc(title)}》实用新型专利证书" loading="lazy" decoding="async"></a><div class="cert-info"><h3>${esc(title)}</h3><dl><dt>专利号</dt><dd>${esc(number)}</dd>${publication?`<dt>授权公告号</dt><dd>${esc(publication)}</dd>`:''}${applied?`<dt>申请日</dt><dd>${esc(applied)}</dd>`:''}${granted?`<dt>授权公告日</dt><dd>${esc(granted)}</dd>`:''}</dl></div></article>`;
+  }).join('')}</div>`;
+  const designs=[["石墨复合双极板（叉指式单面流道）","ZL 2025 3 0620571.4","CN 309936266 S","2025-10-22","2026-04-21","Bn250655","./patents/design-2025306205714.png","./patents/thumbs/design-2025306205714.webp","./patents/design-2025306205714-alternate.jpg"],["石墨复合双极板（叉指式双面流道）","ZL 2025 3 0620570.X","CN 309936265 S","2025-10-22","2026-04-21","Bn250656","./patents/design-202530620570.png","./patents/thumbs/design-202530620570.webp","./patents/design-202530620570-alternate.jpg"],["石墨复合双极板（蛇形双面流道）","ZL 2025 3 0620569.7","CN 309936264 S","2025-10-22","2026-04-21","Bn250657","./patents/design-2025306205697.png","./patents/thumbs/design-2025306205697.webp","./patents/design-2025306205697-alternate.jpg"],["石墨复合双极板（蛇形单面流道）","ZL 2025 3 0620568.2","CN 309936263 S","2025-10-22","2026-04-21","Bn250658","./patents/design-2025306205682.png","./patents/thumbs/design-2025306205682.webp","./patents/design-2025306205682-alternate.jpg"],["热压机","ZL 2023 3 0383621.2","CN 308359191 S","2023-06-21","2023-12-05","","./patents/design-2023303836212.jpg","./patents/thumbs/design-2023303836212.webp",""],["热冷模压成型设备","ZL 2023 3 0036477.5","CN 308041967 S","2023-02-07","2023-05-16","","./patents/design-2023300364775.jpg","./patents/thumbs/design-2023300364775.webp",""],["伺服压力机","ZL 2022 3 0277823.4","CN 307599521 S","2022-05-12","2022-10-18","","./patents/design-2022302778234.jpg","./patents/thumbs/design-2022302778234.webp",""],["热压机加热装置","ZL 2021 3 0820961.8","CN 307391265 S","2021-12-13","2022-06-07","","./patents/design-2021308209618.jpg","./patents/thumbs/design-2021308209618.webp",""],["电堆组装伺服压机","ZL 2021 3 0856338.8","CN 307370377 S","2021-12-24","2022-05-27","","./patents/design-2021308563388.jpg","./patents/thumbs/design-2021308563388.webp",""],["双动伺服压力机","ZL 2021 3 0820936.X","CN 307256981 S","2021-12-13","2022-04-12","","./patents/design-202130820936.jpg","./patents/thumbs/design-202130820936.webp",""],["锁紧装置","ZL 2021 3 0820933.6","CN 307252263 S","2021-12-13","2022-04-12","","./patents/design-2021308209336.jpg","./patents/thumbs/design-2021308209336.webp",""],["真空热压成型机","ZL 2021 3 0820937.4","CN 307224390 S","2021-12-13","2022-04-01","","./patents/design-2021308209374.jpg","./patents/thumbs/design-2021308209374.webp",""],["伺服热压成型机","ZL 2021 3 0684079.5","CN 307203822 S","2021-10-19","2022-03-25","","./patents/design-2021306840795.jpg","./patents/thumbs/design-2021306840795.webp",""],["伺服压机","ZL 2021 3 0555007.0","CN 307089081 S","2021-08-25","2022-01-28","","./patents/design-2021305550070.jpg","./patents/thumbs/design-2021305550070.webp",""]];
+  const designSection=document.createElement('section');
+  designSection.className='cert-section patent-section';
+  designSection.innerHTML=`<h3 class="section-title">外观设计专利</h3><div class="cert-grid">${designs.map(([title,number,publication,applied,granted,unused,image,thumb])=>`<article class="cert-card"><a href="${image}" target="_blank" rel="noopener noreferrer" aria-label="查看《${esc(title)}》证书原图"><img src="${thumb}" alt="《${esc(title)}》外观设计专利证书" loading="lazy" decoding="async"></a><div class="cert-info"><h3>${esc(title)}</h3><dl><dt>专利号</dt><dd>${esc(number)}</dd><dt>授权公告号</dt><dd>${esc(publication)}</dd><dt>申请日</dt><dd>${esc(applied)}</dd><dt>授权公告日</dt><dd>${esc(granted)}</dd></dl></div></article>`).join('')}</div>`;
+  const panel=document.createElement('section');
+  panel.id='patents';panel.className='company-patents';panel.setAttribute('aria-label','专利与知识产权');
+  const body=document.createElement('div');body.className='page-body';
+  const files=document.createElement('div');
+  panel.append(section,utilitySection,designSection,body,files);
+  loadText('企业与品牌','专利与知识产权').then(d=>{if(body.isConnected)renderPageBody(body,d.body)}).catch(()=>{if(body.isConnected){body.textContent='页面文字暂时无法加载';body.classList.add('error-text')}});
+  categoryFiles?.then(rows=>{
+   if(!files.isConnected)return;
+   const patentFiles=rows.filter(f=>['企业与品牌','资质与荣誉'].includes(f.group)&&f.category==='专利与知识产权');
+   if(patentFiles.length)files.innerHTML=fileList(patentFiles);
+  });
+  return panel;
+ }
+ if(name==='企业与品牌'&&item==='资质荣誉'){
+  const parent=content.querySelector('.details'),box=document.createElement('section');box.className='cert-section';
+  const certs=[
+   ['质量管理体系认证','GB/T 19001-2016 / ISO 9001:2015','注册号 03825Q05028R1S · 北京世标认证中心有限公司','2025年5月30日发证 · 有效期至 2028年5月25日','认证范围：航天相关设备（氢能电池生产线、膜电极生产线、电堆组装伺服压机）设计、制造及销售','./certificates/quality-iso9001.jpg'],
+   ['环境管理体系认证','GB/T 24001-2016 / ISO 14001:2015','注册号 03823E49609R0S · 北京世标认证中心有限公司','2023年10月9日发证 · 有效期至 2026年10月8日','','./certificates/environment-iso14001.jpg'],
+   ['职业健康安全管理体系认证','GB/T 45001-2020 / ISO 45001:2018','注册号 03823S49610R0S · 北京世标认证中心有限公司','2023年10月9日发证 · 有效期至 2026年10月8日','','./certificates/occupational-iso45001.jpg'],
+   ['能源管理体系认证','GB/T 23331-2020 / ISO 50001:2018 · RB/T 119-2015','注册号 03826EN0158R0S · 北京世标认证中心有限公司','2026年1月21日换证 · 有效期至 2027年3月5日','认证范围：氢能电池生产线、膜电极生产线、电堆组装伺服压机相关能源管理活动','./certificates/energy-enms.jpg'],
+   ['知识产权管理体系认证','GB/T 29490-2023《企业知识产权合规管理体系 要求》','注册号 W23IPMS0449R0S','2024年9月25日换证 · 有效期至 2026年10月7日','','./certificates/ip-management.jpg'],
+   ['知识产权合规管理体系认证证书','GB/T 29490-2023《企业知识产权合规管理体系 要求》','注册号 03825IPMS10731R0S · 北京世标认证中心有限公司','2025年11月6日换证 · 有效期至 2026年10月7日','','./certificates/ip-compliance.jpg'],
+   ['高新技术企业证书','编号 GR202344000865','发证机关：广东省科学技术厅、广东省财政厅、国家税务总局广东省税务局','2023年12月28日发证 · 有效期三年','','./certificates/high-tech-enterprise.jpg'],
+   ['创新型中小企业','广东省工业和信息化厅','有效期：2023年8月18日 至 2026年8月17日','','','./certificates/innovative-sme.jpg']
+  ];
+  box.innerHTML='<h2 class="section-title">企业资质证书</h2><div class="cert-grid">'+certs.map(c=>`<article class="cert-card"><a href="${c[5]}" target="_blank" rel="noopener noreferrer" aria-label="查看${esc(c[0])}大图"><img src="${c[5]}" loading="lazy" alt="${esc(c[0])}证书图片"></a><div class="cert-info"><h3>${esc(c[0])}</h3><p class="cert-std">${esc(c[1])}</p><p>${esc(c[2])}</p><p>${esc(c[3])}</p>${c[4]?`<p>${esc(c[4])}</p>`:''}</div></article>`).join('')+'</div>';
+  const heading=document.createElement('h2');
+  heading.id='honors';heading.className='section-title';heading.textContent='资质荣誉';
+  parent.prepend(heading,honorsSection(),box);
+  const patents=companyPatentsSection();parent.append(patents);
+  const hash=openPatents?'#patents':'#honors';
+  if(location.hash!==hash)history.replaceState(history.state,'',location.pathname+location.search+hash);
+  if(openPatents)requestAnimationFrame(()=>{if(patents.isConnected&&location.hash===hash)patents.scrollIntoView({block:'start'})});
+  else window.scrollTo(0,0);
+  return;
+ } if(name!=='产品与技术'||item!=='产品分类')return;
+ const parent=content.querySelector('.details');if(!parent)return;
+ const box=document.createElement('section');box.className='product-catalog';box.setAttribute('aria-label','产品目录');
+ box.innerHTML='<div class="catalog-content">正在加载产品资料…</div>';
+ parent.insertBefore(box,parent.firstChild);
+ const list=box.querySelector('.catalog-content');let products=[];
+ function paint(){const groups=[['storage','储能液流电池行业装备'],['hydrogen','氢能燃料电池行业装备']];list.innerHTML=groups.map(([key,title])=>{const rows=products.filter(p=>p.kind===key);return `<section class="catalog-group"><h3 class="section-title">${esc(title)}</h3>${rows.length?`<div class="product-list">${rows.map(p=>`<article class="product-item"><a class="product-link" href="#product=${encodeURIComponent(p.id)}" aria-label="查看${esc(p.name)}详情"><h4>${esc(p.name)}</h4><div class="product-photo-bg ${p.kind==='hydrogen'?'hydrogen-photo':''}"><img src="${esc(productHeroImage(p))}" loading="lazy" alt="${esc(p.name)}产品图片"></div></a></article>`).join('')}</div>`:'<p class="muted">暂无产品。</p>'}</section>`}).join('')}
+ fetch('./brochure-products/products.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{if(!box.isConnected)return;products=data;paint()}).catch(()=>{if(box.isConnected)list.textContent='产品资料加载失败，请刷新页面重试。'});
+};
+async function showProductDetail(id){
+ current='产品与技术';activeItem='产品分类';expandedGroup='产品与技术';renderNav();
+ content.innerHTML='<div class="empty">正在加载产品详情…</div>';
+ try{
+  const response=await fetch('./brochure-products/products.json');if(!response.ok)throw Error('资料加载失败');
+  const data=await response.json();const p=data.find(x=>x.id===id);if(!p)throw Error('未找到该产品');
+  const label=p.kind==='storage'?'储能液流电池行业装备':'氢能燃料电池行业装备';
+  const photos=p.photos||[];
+  const issue=p.kind==='hydrogen'&&p.page===15?'<p class="transcript-notice">原册说明：本页标题和选型要点为气密检测设备，产品概述却描述重型工件压装。以上保留宣传册原文，适用内容需向资料提供方核实。</p>':'';
+  const specs=(p.verifiedSpecs||[]).map(row=>`<tr><th scope="row">${esc(row[0])}</th><td>${esc(row[1])}</td></tr>`).join('');
+  const rows=(p.chineseDetails||[]).filter(line=>line&&!line.includes('□')&&line!==p.name);
+  const specContent=specs?`<table class="spec-table"><tbody>${specs}</tbody></table>`:rows.length?`<ul class="spec-list">${rows.map(line=>`<li>${esc(line)}</li>`).join('')}</ul>`:'<p>详细参数与配置请查看宣传册原页。</p>';
+  const notes=p.hasUncertainParameters&&!specs?'<p class="source-note">部分数值需核对宣传册原页，项目配置以技术协议为准。</p>':'';
+  const visualFeatures=p.id==='storage-3-0'&&photos.length>=5;
+  const features=(p.features||[]).length?`<section class="detail-section"><h3>产品特点</h3><div class="feature-grid ${visualFeatures?'visual-features':'text-features'}">${p.features.map((t,i)=>{const parts=t.split('：');const heading=parts.shift();if(!visualFeatures)return `<article class="text-feature"><h4>${esc(heading)}</h4><p>${esc(parts.join('：'))}</p></article>`;return `<article class="visual-feature"><h4>${esc(heading)}</h4><p>${esc(parts.join('：'))}</p><img src="${esc(photos[i+1])}" alt="${esc(heading)}" loading="lazy"></article>`}).join('')}</div></section>`:'';
+  const isFlowPlate=p.id==='storage-3-0';
+  const reports=isFlowPlate?`<section class="detail-section"><h3>检测报告</h3><div class="report-grid"><figure><a href="./product-photos/storage-3-report-xian.jpg" target="_blank" rel="noopener noreferrer"><img src="./product-photos/storage-3-report-xian.jpg" alt="西安交通大学全国重点实验室检测报告"></a><figcaption>西安交通大学全国重点实验室检测报告</figcaption></figure><figure class="report-pair"><div class="report-pages"><a href="./product-photos/storage-3-report-shanghai-1.jpg" target="_blank" rel="noopener noreferrer"><img src="./product-photos/storage-3-report-shanghai-1.jpg" alt="上海机动车检测认证技术研究中心检测报告第1页"></a><a href="./product-photos/storage-3-report-shanghai-3.jpg" target="_blank" rel="noopener noreferrer"><img src="./product-photos/storage-3-report-shanghai-3.jpg" alt="上海机动车检测认证技术研究中心检测报告第3页"></a></div><figcaption>上海机动车检测认证技术研究中心检测报告</figcaption></figure></div></section>`:'';
+  const application=isFlowPlate?`<section class="detail-section"><h3>应用领域</h3><div class="application-grid"><article class="application-card"><span class="application-symbol" aria-hidden="true">V</span><div><h4>全钒液流电池</h4><p>主要配套应用。</p></div></article><article class="application-card"><span class="application-symbol elements" aria-hidden="true"><span>Fe</span><span>Cr</span><span>Zn</span><span>Br</span></span><div><h4>铁铬、锌溴液流电池</h4><p>材料与密封适配按技术协议评估。</p></div></article></div></section>`:p.application?`<section class="detail-section"><h3>应用领域</h3><p>${esc(p.application)}</p></section>`:'';
+  const gallery=photos.length>1&&!visualFeatures?`<section class="detail-section"><h3>产品图片</h3><div class="detail-gallery">${photos.slice(1).map((src,i)=>`<a href="${esc(src)}" target="_blank" rel="noopener noreferrer"><img src="${esc(src)}" loading="lazy" alt="${esc(p.name)}产品图片${i+2}"></a>`).join('')}</div></section>`:'';
+  content.innerHTML=`<div class="product-detail"><button class="back" type="button" id="product-back">← 返回</button><div class="detail-hero"><div class="product-photo-bg ${p.kind==='hydrogen'?'hydrogen-photo detail-hydrogen':''}"><img class="detail-photo" src="${esc(productHeroImage(p))}" alt="${esc(p.name)}产品图片"></div><div class="detail-copy"><span class="detail-tag">${esc(label)}</span><h2>${esc(p.name)}</h2><p>${esc(p.description)}</p></div></div>${issue}${features}<section class="detail-section ${isFlowPlate?'plate-specs':''}"><h3>${isFlowPlate?'技术规格与参数':'技术参数与选型要点'}</h3>${specContent}${notes}${isFlowPlate?'<p class="source-note">参数依据用户提供的技术规格表整理。</p>':''}</section>${reports}${application}${gallery}</div>`;
+  content.querySelector('#product-back').addEventListener('click',()=>{history.replaceState(null,'',location.pathname+location.search);detail('产品与技术','产品分类');window.scrollTo(0,0)});window.scrollTo(0,0);
+ }catch(error){content.textContent='产品详情暂时无法加载，请返回后重试。'}
+}
+function openProductFromHash(){const match=location.hash.match(/^#product=([A-Za-z0-9-]+)$/);if(match)showProductDetail(match[1])}
+window.addEventListener('hashchange',openProductFromHash);openProductFromHash();
+home=function(){oldHome();const empty=content.querySelector('.empty');if(!empty)return;loadFiles().then(rows=>{if(empty.isConnected&&rows.length)empty.outerHTML=`<div>${fileList(rows.slice(0,5))}</div>`}).catch(()=>{})};
+function appendFormattedText(element,text){let last=0;const pattern=/\*\*([^*\n]+)\*\*/g;for(const match of text.matchAll(pattern)){element.append(document.createTextNode(text.slice(last,match.index)));const strong=document.createElement('strong');strong.textContent=match[1];element.append(strong);last=match.index+match[0].length}element.append(document.createTextNode(text.slice(last)))}
+function renderPageBody(container,text){container.replaceChildren();for(const line of text.split('\n')){const match=line.match(/^##[ \t]+(.+?)\s*$/);if(match){const h=document.createElement('h3');appendFormattedText(h,match[1]);container.append(h)}else if(line.trim()){const p=document.createElement('p');p.className='body-text';appendFormattedText(p,line);container.append(p)}}}
+let staticText;
+async function loadText(group,category){
+ group=storageGroup(group,category);
+ category=category==='参编行业标准'?'行业参与与标准':category;
+ category=group==='企业与品牌'&&category==='发展历程'?'企业发展历程':category;
+ staticText??=fetch('./export-text.json').then(r=>{if(!r.ok)throw Error('无法读取迁移快照');return r.json()});
+ return (await staticText)[group]?.[category]||{body:'',revision:0,updatedAt:null};
+}
+function openCompanySection(){
+ if(location.hash==='#company-downloads')detail('企业与品牌',companyDownloadsItem);
+ if(location.hash==='#patents')detail('企业与品牌','专利与知识产权');
+ if(location.hash==='#honors')detail('企业与品牌','资质荣誉');
+}
+window.addEventListener('hashchange',openCompanySection);
+
+const researchOverviewPages={
+ 'policy-regulations':'政策法规',
+ 'industry-trends':'行业趋势',
+ 'technology-routes':'技术路线'
+};
+function renderResearchOverview(box,target,key,title,columns,rows){
+ const articles=Array.from(target.querySelectorAll('article.policy-item'));
+ if(!rows.length||articles.length!==rows.length)return;
+ const overview=document.createElement('section');
+ const titleId=key+'-overview-title';
+ overview.className='market-overview research-overview';
+ overview.setAttribute('aria-labelledby',titleId);
+ const heads=['领域',columns[0],...columns.slice(1)];
+ overview.innerHTML=`<h2 class="section-title" id="${titleId}">${esc(title)}总览</h2><p class="market-overview-hint">可横向滑动查看全部列。</p><div class="market-overview-scroll" tabindex="0" role="region" aria-labelledby="${titleId}"><table class="market-overview-table" aria-labelledby="${titleId}"><thead><tr>${heads.map(label=>`<th scope="col">${esc(label)}</th>`).join('')}</tr></thead><tbody>${rows.map(([group,name,...values],i)=>{
+  const entry=articles[i],entryId=key+'-entry-'+(i+1);
+  entry.id=entryId;entry.tabIndex=-1;entry.classList.add('market-entry');
+  const heading=entry.querySelector('h3');heading.id=entryId+'-title';entry.setAttribute('aria-labelledby',heading.id);
+  return `<tr><td>${esc(group)}</td><th scope="row"><a href="#${entryId}" data-research-entry="${entryId}">${esc(name)}</a></th>${values.map(v=>`<td>${esc(v)}</td>`).join('')}</tr>`;
+ }).join('')}</tbody></table></div>`;
+ overview.addEventListener('click',e=>{
+  const link=e.target.closest('a[data-research-entry]');
+  if(!link||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+  const entry=document.getElementById(link.dataset.researchEntry);if(!entry)return;
+  e.preventDefault();entry.focus({preventScroll:true});entry.scrollIntoView({block:'start'});
+ });
+ const existingHeading=box.querySelector(':scope > h2.section-title');
+ if(existingHeading)existingHeading.replaceWith(overview);else box.prepend(overview);
+}
+
+window.addEventListener('hashchange',()=>{if(location.hash==='#ppt-template')detail('视觉与模板','PPT模板');});
+function openLogoSection(){if(location.hash==='#logo-files')detail('视觉与模板','Logo源文件');}
+window.addEventListener('hashchange',openLogoSection);
+window.addEventListener('hashchange',()=>{const key=location.hash.slice(1);if(Object.hasOwn(researchOverviewPages,key))detail('行业与市场',researchOverviewPages[key]);});
+window.addEventListener('hashchange',()=>{if(/^#activity-plans(?:=(?:shanghai-ldes|weinan-launch))?$/.test(location.hash))detail('渠道与活动','活动方案');});
+function openEventArchiveHash(){const m=location.hash.match(/^#activity-(materials|reviews)(?:=(?:shanghai-ldes|weinan-launch))?$/);if(!m)return false;detail('渠道与活动',m[1]==='materials'?'活动物料':'活动复盘');return true;}
+window.addEventListener('hashchange',openEventArchiveHash);
+if(openEventArchiveHash()){}
+else if(['#patents','#honors','#company-downloads'].includes(location.hash))openCompanySection();
+else if(location.hash==='#logo-files')openLogoSection();
+else if(location.hash==='#ppt-template')detail('视觉与模板','PPT模板');
+else if(location.hash==='#vi-guidelines')detail('视觉与模板','VI视觉规范');
+else if(location.hash==='#brand-graphics')detail('视觉与模板','品牌图形素材');
+else if(location.hash==='#company-gallery')detail('视觉与模板','企业形象图库');
+else if(location.hash==='#market-size')detail('行业与市场','市场规模数据');
+else if(Object.hasOwn(researchOverviewPages,location.hash.slice(1)))detail('行业与市场',researchOverviewPages[location.hash.slice(1)]);
+else if (/^#activity-plans(?:=(?:shanghai-ldes|weinan-launch))?$/.test(location.hash))detail('渠道与活动','活动方案');
+else if (!location.hash.startsWith('#product=') && !location.hash.startsWith('#competitor=')) home();
+</script><script src="./competitor-detail.js?v=market-route-1"></script></body></html>

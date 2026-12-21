@@ -1,0 +1,11 @@
+.product-videos-page .library-content{margin-top:16px}
+.product-video-group{margin:0 0 28px}
+.product-video-group h3{display:flex;align-items:center;flex-wrap:wrap;gap:10px;color:#173d64;font-size:1rem;margin:0 0 14px;padding-bottom:9px;border-bottom:1px solid #e1d7c7}
+.product-video-group h3 span{padding:3px 8px;border-radius:999px;background:#e8eef4;font-size:.78rem;font-weight:600}
+.product-video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
+.product-video-card{min-width:0;overflow:hidden;border:1px solid #e1d7c7;border-radius:11px;background:#fffbf7}
+.product-video-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#eeebe5}
+.product-video-card-info{padding:12px 14px}
+.product-video-card h4{margin:0 0 8px;color:#173d64;font-size:1rem;overflow-wrap:anywhere}
+.product-video-card a{color:#173d64;text-decoration:underline;text-underline-offset:3px;font-size:.875rem}
+.product-video-card .product-video-fallback{margin-left:12px}

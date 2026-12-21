@@ -1,0 +1,65 @@
+/* Layout changes belong to the homepage content only; sidebar and detail pages keep their styles. */
+body:has(.home-reference-heading) .hero-subtitle {
+  display:block;max-width:75ch;margin:8px 0 0;padding:0;color:#49453f;
+  font-size:clamp(14px,1.15vw,16px);line-height:1.65;
+}
+body:has(.home-reference-heading) .search {margin-top:clamp(12px,2.5vh,26px)}
+#content > .home-reference-heading {
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 22px;
+  flex:none;margin:clamp(6px,1.4vh,16px) 0 clamp(12px,2vh,20px);
+}
+#content > .home-reference-heading .section-title {margin:0;font-size:clamp(21px,2vw,27px)}
+#content > .home-reference-heading span {margin:0;color:#5a5148;font-size:14px}
+.home-reference-heading + .home-directory {
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.25vw,20px);
+}
+.home-reference-heading + .home-directory .home-directory-card {
+  grid-template-columns:minmax(0,49fr) minmax(0,51fr);
+  min-height:clamp(184px,calc((100dvh - 375px) / 2),246px);
+  background:#faf6ef;border-color:#e2d8c8;
+}
+body:has(.home-reference-heading) .home-directory .home-directory-intro {
+  align-items:flex-start;justify-content:center;text-align:left;gap:9px;
+  padding:clamp(14px,1.8vh,26px) clamp(16px,2vw,34px);
+  background-size:cover;
+}
+.home-reference-heading + .home-directory .home-directory-intro > :is(.home-directory-icon,h3) {
+  inset-block-start:auto;
+}
+.home-reference-heading + .home-directory .home-directory-intro .home-directory-icon {
+  display:flex;align-items:center;justify-content:center;width:clamp(45px,6.5vh,64px);height:clamp(45px,6.5vh,64px);
+}
+.home-reference-heading + .home-directory .home-directory-intro .home-directory-icon .line-icon {
+  width:clamp(32px,4.75vh,46px);height:clamp(32px,4.75vh,46px);
+}
+body:has(.home-reference-heading) .home-directory .home-directory-intro h3 {
+  margin:2px 0 0;text-wrap:wrap;line-height:1.26;font-size:clamp(18px,1.65vw,27px);
+}
+.home-reference-heading + .home-directory .home-directory-intro p {
+  max-width:19em;margin:0;color:#403933;font-size:clamp(13px,1vw,15px);line-height:1.6;
+}
+body:has(.home-reference-heading) .home-directory .home-directory-links {
+  padding:8px clamp(12px,1.65vw,28px);
+}
+body:has(.home-reference-heading) .home-directory .home-directory-links button {
+  padding-inline:4px;min-height:clamp(35px,4.4vh,43px);font-size:clamp(14px,1.05vw,17px);
+}
+body:has(.home-reference-heading) .home-shortcuts {
+  grid-template-columns:repeat(5,minmax(0,1fr));min-height:52px;
+}
+body:has(.home-reference-heading) :is(.home-directory-links,.home-shortcuts) button:focus-visible {
+  outline:2px solid #193e6d;outline-offset:-2px;border-radius:4px;
+}
+@media(max-width:980px) {
+  .home-reference-heading + .home-directory {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:750px) {
+  body:has(.home-reference-heading) .home-shortcuts {grid-template-columns:repeat(3,minmax(0,1fr))}
+  body:has(.home-reference-heading) .search button {min-width:0;padding-inline:18px}
+  body:has(.home-reference-heading) .home-directory .home-directory-intro {padding-inline:16px}
+}
+@media(max-width:400px) {
+  .home-reference-heading + .home-directory .home-directory-card {grid-template-columns:minmax(0,1fr)}
+  body:has(.home-reference-heading) .home-directory .home-directory-intro {background-position:right 74%}
+  body:has(.home-reference-heading) .home-shortcuts {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
